@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+logs/
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Databases & Local Storage
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+database/*.db
+backend/*.db
+
+# MLflow & Saved Artifacts (keep directory structure)
+mlflow/mlruns/*
+!mlflow/mlruns/.gitkeep
+mlflow/artifacts/*
+!mlflow/artifacts/.gitkeep
+ml_models/saved_models/*
+!ml_models/saved_models/.gitkeep
+mlruns/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

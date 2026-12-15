@@ -1,0 +1,14 @@
+{
+  "name": "mlflow-experiment-tracking-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack MLflow Experiment Tracking Platform with FastAPI, React, MLflow, and Scikit-learn",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:frontend": "npm --prefix frontend install",
+    "dev:backend": "uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000",
+    "dev:mlflow": "python -m mlflow server --backend-store-uri sqlite:///mlflow/mlflow_backend.db --default-artifact-root ./mlflow/artifacts --serve-artifacts --workers 1 --host 127.0.0.1 --port 5000",
+    "test:backend": "pytest backend/tests -v"
+  }
+}
