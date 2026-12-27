@@ -36,12 +36,18 @@ def check_mlflow_server(tracking_uri: Optional[str] = None, timeout: float = 1.0
 
 def get_effective_tracking_uri(override_uri: Optional[str] = None) -> str:
     """Return HTTP tracking URI when reachable, else local SQLite MLflow backend store."""
+    from pathlib import Path
+
     target = override_uri or settings.MLFLOW_TRACKING_URI
     status = check_mlflow_server(target)
     if status["connected"]:
         return target
-    logger.info(f"Using fallback MLflow store: {settings.MLFLOW_BACKEND_STORE_URI}")
-    return settings.MLFLOW_BACKEND_STORE_URI
+    Path(settings.MLFLOW_ARTIFACT_ROOT).mkdir(parents=True, exist_ok=True)
+    fb = settings.MLFLOW_BACKEND_STORE_URI
+    if fb.startswith("sqlite:///"):
+        Path(fb.replace("sqlite:///", "")).parent.mkdir(parents=True, exist_ok=True)
+    logger.info(f"Using fallback MLflow store: {fb}")
+    return fb
 
 
 def get_mlflow_client(override_uri: Optional[str] = None) -> MlflowClient:

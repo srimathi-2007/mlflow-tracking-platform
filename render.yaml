@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: mlflow-tracking-platform
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: MLFLOW_TRACKING_URI
+        value: sqlite:///./mlflow/mlflow_backend.db
+      - key: DATABASE_URL
+        value: sqlite:///./database/mlflow_platform.db

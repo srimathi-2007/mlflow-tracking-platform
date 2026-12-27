@@ -10,9 +10,12 @@ def test_health_and_root():
     assert resp.status_code == 200
     assert resp.json()["status"] == "ok"
 
-    root_resp = client.get("/")
+    root_resp = client.get("/api")
     assert root_resp.status_code == 200
     assert "MLflow" in root_resp.json()["name"]
+
+    home_resp = client.get("/")
+    assert home_resp.status_code == 200
 
 
 def test_auth_login_and_profile():

@@ -23,9 +23,6 @@ from backend.app.database.schemas import (
 from backend.app.mlflow.experiment_tracker import get_tracking_uri_for_training
 from backend.app.services.experiment_service import get_or_create_experiment_record
 from backend.app.utils.helpers import serialize_run
-from ml_models.experiments.experiment_01_classification import run_classification_experiment
-from ml_models.experiments.experiment_02_regression import run_regression_experiment
-from ml_models.experiments.experiment_03_clustering import run_clustering_experiment
 
 
 def _resolve_dataset_csv(db: Session, dataset_id: Optional[int]) -> Optional[str]:
@@ -126,6 +123,8 @@ def _persist_run_results(
 def execute_classification_training(
     db: Session, payload: ClassificationTrainRequest, user_id: Optional[int] = None
 ) -> Dict[str, Any]:
+    from ml_models.experiments.experiment_01_classification import run_classification_experiment
+
     exp = get_or_create_experiment_record(
         db, payload.experiment_id, payload.experiment_name, "classification", user_id
     )
@@ -169,6 +168,8 @@ def execute_classification_training(
 def execute_regression_training(
     db: Session, payload: RegressionTrainRequest, user_id: Optional[int] = None
 ) -> Dict[str, Any]:
+    from ml_models.experiments.experiment_02_regression import run_regression_experiment
+
     exp = get_or_create_experiment_record(
         db, payload.experiment_id, payload.experiment_name, "regression", user_id
     )
@@ -211,6 +212,8 @@ def execute_regression_training(
 def execute_clustering_training(
     db: Session, payload: ClusteringTrainRequest, user_id: Optional[int] = None
 ) -> Dict[str, Any]:
+    from ml_models.experiments.experiment_03_clustering import run_clustering_experiment
+
     exp = get_or_create_experiment_record(
         db, payload.experiment_id, payload.experiment_name, "clustering", user_id
     )

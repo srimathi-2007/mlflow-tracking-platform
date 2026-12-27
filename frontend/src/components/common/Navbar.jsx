@@ -33,15 +33,17 @@ export default function Navbar({ onToggleSidebar }) {
       </div>
 
       <div className="flex items-center gap-2 sm:gap-3">
-        <a
-          href={MLFLOW_UI_URL}
-          target="_blank"
-          rel="noreferrer"
-          className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-        >
-          MLflow UI
-          <ExternalLink className="w-3.5 h-3.5" />
-        </a>
+        {MLFLOW_UI_URL && (
+          <a
+            href={MLFLOW_UI_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          >
+            MLflow UI
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        )}
 
         <button
           onClick={toggleTheme}
