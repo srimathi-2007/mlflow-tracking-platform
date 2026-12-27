@@ -98,6 +98,7 @@ def run_clustering_experiment(
             sk_model=model,
             name="model",
             serialization_format="cloudpickle",
+            pip_requirements=["scikit-learn", "joblib", "cloudpickle"],
         )
 
         log_text = (

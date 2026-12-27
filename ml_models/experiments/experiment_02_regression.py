@@ -53,7 +53,7 @@ def run_regression_experiment(
         "random_forest_regressor": (
             "Random Forest Regressor",
             lambda: RandomForestRegressor(
-                n_estimators=n_estimators, max_depth=max_depth, random_state=random_state, n_jobs=-1
+                n_estimators=n_estimators, max_depth=max_depth, random_state=random_state, n_jobs=1
             ),
             {"n_estimators": n_estimators, "max_depth": str(max_depth)},
         ),
@@ -112,6 +112,7 @@ def run_regression_experiment(
                 sk_model=model,
                 name="model",
                 serialization_format="cloudpickle",
+                pip_requirements=["scikit-learn", "joblib", "cloudpickle"],
             )
 
             log_text = (

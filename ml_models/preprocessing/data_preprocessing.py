@@ -71,17 +71,25 @@ def prepare_regression_data(
         X = X_df.to_numpy(dtype=float)
         dataset_name = Path(csv_path).stem
     else:
-        try:
-            housing = fetch_california_housing(as_frame=True)
-            df = housing.frame.head(2000).copy()
+        bundled_housing = Path(__file__).resolve().parents[1] / "datasets" / "housing_regression.csv"
+        if bundled_housing.exists():
+            df = clean_dataframe(pd.read_csv(bundled_housing))
             X = df.drop(columns=["MedHouseVal"]).to_numpy(dtype=float)
             y = df["MedHouseVal"].to_numpy(dtype=float)
-            feature_names = list(housing.feature_names)
+            feature_names = [c for c in df.columns if c != "MedHouseVal"]
             dataset_name = "California Housing Dataset"
-        except Exception:
-            X, y = make_regression(n_samples=1000, n_features=8, noise=10.0, random_state=random_state)
-            feature_names = [f"feature_{i+1}" for i in range(8)]
-            dataset_name = "Synthetic Housing Regression"
+        else:
+            try:
+                housing = fetch_california_housing(as_frame=True)
+                df = housing.frame.head(2000).copy()
+                X = df.drop(columns=["MedHouseVal"]).to_numpy(dtype=float)
+                y = df["MedHouseVal"].to_numpy(dtype=float)
+                feature_names = list(housing.feature_names)
+                dataset_name = "California Housing Dataset"
+            except Exception:
+                X, y = make_regression(n_samples=1000, n_features=8, noise=10.0, random_state=random_state)
+                feature_names = [f"feature_{i+1}" for i in range(8)]
+                dataset_name = "Synthetic Housing Regression"
 
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=test_size, random_state=random_state
