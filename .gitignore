@@ -38,7 +38,9 @@ mlflow/artifacts/*
 ml_models/saved_models/*
 !ml_models/saved_models/.gitkeep
 mlruns/
-outputs/*_*
+outputs/*
+!outputs/feature_importance.png
+!outputs/scored_leads.csv
 submission_files/
 testing/pytest_results.txt
 
