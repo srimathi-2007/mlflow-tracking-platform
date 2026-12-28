@@ -9,6 +9,7 @@ from backend.app.database.models import User
 from backend.app.database.schemas import (
     ClassificationTrainRequest,
     ClusteringTrainRequest,
+    LeadScoringTrainRequest,
     RegressionTrainRequest,
     RunCompareRequest,
 )
@@ -16,6 +17,7 @@ from backend.app.services.tracking_service import (
     compare_runs,
     execute_classification_training,
     execute_clustering_training,
+    execute_lead_scoring_training,
     execute_regression_training,
     get_run_by_run_id,
     list_runs,
@@ -80,3 +82,13 @@ def train_clustering(
 ):
     user_id = current_user.id if current_user else None
     return execute_clustering_training(db, payload, user_id=user_id)
+
+
+@router.post("/api/ml/train/lead-scoring")
+def train_lead_scoring(
+    payload: LeadScoringTrainRequest,
+    db: Session = Depends(get_db),
+    current_user: Optional[User] = Depends(get_optional_user),
+):
+    user_id = current_user.id if current_user else None
+    return execute_lead_scoring_training(db, payload, user_id=user_id)

@@ -140,6 +140,17 @@ class ClusteringTrainRequest(BaseModel):
     dataset_id: Optional[int] = None
 
 
+class LeadScoringTrainRequest(BaseModel):
+    experiment_id: Optional[int] = None
+    experiment_name: str = "CRM_Lead_Scoring_Experiment"
+    algorithms: List[str] = Field(default=["logistic_regression", "random_forest"])
+    test_size: float = Field(default=0.2, ge=0.1, le=0.5)
+    random_state: int = 42
+    n_estimators: int = Field(default=120, ge=10, le=500)
+    max_depth: Optional[int] = Field(default=8, ge=1, le=50)
+    dataset_id: Optional[int] = None
+
+
 # ---------------------------------------------------------------------------
 # Model Registry Schemas
 # ---------------------------------------------------------------------------

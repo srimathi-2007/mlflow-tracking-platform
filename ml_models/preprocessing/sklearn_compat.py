@@ -15,12 +15,13 @@ from sklearn.base import BaseEstimator, ClassifierMixin, RegressorMixin
 
 
 class _FallbackNode:
-    def __init__(self, feature=None, threshold=None, left=None, right=None, value=None):
+    def __init__(self, feature=None, threshold=None, left=None, right=None, value=None, proba=None):
         self.feature = feature
         self.threshold = threshold
         self.left = left
         self.right = right
         self.value = value
+        self.proba = proba
 
 
 class _NumpyDecisionTreeClassifier(BaseEstimator, ClassifierMixin):
@@ -75,15 +76,21 @@ class _NumpyDecisionTreeClassifier(BaseEstimator, ClassifierMixin):
 
         return (best_feat, best_thresh) if best_gain > 0 else (None, None)
 
+    def _leaf_node(self, y):
+        vals, counts = np.unique(y, return_counts=True)
+        proba = np.zeros(len(self.classes_), dtype=float)
+        for v, c in zip(vals, counts):
+            idx = int(np.where(self.classes_ == v)[0][0])
+            proba[idx] = c / len(y)
+        return _FallbackNode(value=vals[int(np.argmax(counts))], proba=proba)
+
     def _build(self, X, y, depth, rng):
         max_d = self.max_depth if self.max_depth is not None else 20
         if depth >= max_d or len(np.unique(y)) <= 1 or len(y) < self.min_samples_split:
-            vals, counts = np.unique(y, return_counts=True)
-            return _FallbackNode(value=vals[int(np.argmax(counts))])
+            return self._leaf_node(y)
         feat, thresh = self._best_split(X, y, rng)
         if feat is None:
-            vals, counts = np.unique(y, return_counts=True)
-            return _FallbackNode(value=vals[int(np.argmax(counts))])
+            return self._leaf_node(y)
         mask = X[:, feat] <= thresh
         return _FallbackNode(
             feature=feat,
@@ -96,20 +103,38 @@ class _NumpyDecisionTreeClassifier(BaseEstimator, ClassifierMixin):
         X = np.asarray(X, dtype=float)
         y = np.asarray(y)
         self.classes_ = np.unique(y)
+        self.n_features_in_ = X.shape[1]
         rng = np.random.RandomState(self.random_state)
         self.tree_ = self._build(X, y, 0, rng)
+        self.feature_importances_ = self._compute_importances()
         return self
 
-    def _pred_one(self, row, node):
+    def _compute_importances(self):
+        counts = np.zeros(self.n_features_in_, dtype=float)
+        def walk(node):
+            if node is None or node.feature is None:
+                return
+            counts[node.feature] += 1.0
+            walk(node.left)
+            walk(node.right)
+        walk(self.tree_)
+        total = counts.sum()
+        return counts / total if total > 0 else np.ones(self.n_features_in_) / self.n_features_in_
+
+    def _pred_node(self, row, node):
         if node.value is not None:
-            return node.value
+            return node
         if row[node.feature] <= node.threshold:
-            return self._pred_one(row, node.left)
-        return self._pred_one(row, node.right)
+            return self._pred_node(row, node.left)
+        return self._pred_node(row, node.right)
 
     def predict(self, X):
         X = np.asarray(X, dtype=float)
-        return np.array([self._pred_one(row, self.tree_) for row in X])
+        return np.array([self._pred_node(row, self.tree_).value for row in X])
+
+    def predict_proba(self, X):
+        X = np.asarray(X, dtype=float)
+        return np.array([self._pred_node(row, self.tree_).proba for row in X])
 
 
 class _NumpyRandomForestClassifier(BaseEstimator, ClassifierMixin):
@@ -138,16 +163,16 @@ class _NumpyRandomForestClassifier(BaseEstimator, ClassifierMixin):
             )
             tree.fit(X[idx], y[idx])
             self.estimators_.append(tree)
+        self.feature_importances_ = np.mean([t.feature_importances_ for t in self.estimators_], axis=0)
         return self
 
-    def predict(self, X):
+    def predict_proba(self, X):
         X = np.asarray(X, dtype=float)
-        preds = np.array([est.predict(X) for est in self.estimators_])
-        out = []
-        for col in range(X.shape[0]):
-            vals, counts = np.unique(preds[:, col], return_counts=True)
-            out.append(vals[int(np.argmax(counts))])
-        return np.array(out)
+        return np.mean([est.predict_proba(X) for est in self.estimators_], axis=0)
+
+    def predict(self, X):
+        probs = self.predict_proba(X)
+        return self.classes_[np.argmax(probs, axis=1)]
 
 
 class _NumpyDecisionTreeRegressor(BaseEstimator, RegressorMixin):

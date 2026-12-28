@@ -134,6 +134,17 @@ def seed_builtin_datasets(db: Session) -> None:
         description="Synthetic multi-cluster dataset generated with make_blobs (500 samples, 4 features).",
     )
 
+    crm_path = Path(settings.DATASETS_DIR) / "crm_leads.csv"
+    if crm_path.exists():
+        crm_df = pd.read_csv(crm_path)
+        _save_builtin_dataset(
+            db,
+            name="CRM Lead Scoring Dataset",
+            filename="crm_leads.csv",
+            df=crm_df,
+            description="B2B CRM lead-scoring dataset (1,500 leads with engagement, budget, seniority & conversion target).",
+        )
+
 
 def seed_database(db: Session) -> None:
     """Create tables and seed initial user & datasets."""

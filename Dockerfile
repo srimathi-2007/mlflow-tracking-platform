@@ -23,6 +23,8 @@ COPY backend /app/backend
 COPY ml_models /app/ml_models
 COPY database /app/database
 COPY mlflow /app/mlflow
+COPY notebooks /app/notebooks
+COPY outputs /app/outputs
 COPY --from=frontend-builder /frontend/dist /app/frontend/dist
 
 RUN mkdir -p /app/mlflow/artifacts /app/mlflow/mlruns /app/ml_models/saved_models /app/logs \

@@ -1,0 +1,1501 @@
+lead_id,lead_source,industry,company_size,budget_tier,job_title_seniority,email_opens,website_visits,time_on_site_mins,demo_requested,whitepaper_downloads,days_since_last_activity,converted
+LD-10000,Cold Email,EdTech,51-200,Low,Manager,1.0,5.0,4.46,0,3,40.0,0
+LD-10001,Organic Search,EdTech,201-1000,Medium,IC,6.0,8.0,30.52,1,0,10.0,1
+LD-10002,Referral,Manufacturing,11-50,Medium,IC,1.0,3.0,8.6,0,0,4.0,1
+LD-10003,Cold Email,Manufacturing,51-200,High,Director,8.0,9.0,5.55,1,0,27.0,1
+LD-10004,Inbound Demo,EdTech,1000+,Medium,Director,6.0,7.0,6.17,1,1,15.0,1
+LD-10005,Webinar,Healthcare,51-200,Medium,VP/C-Level,5.0,2.0,5.93,0,1,41.0,1
+LD-10006,Cold Email,E-Commerce,1000+,Medium,Manager,3.0,7.0,4.77,0,1,43.0,0
+LD-10007,Cold Email,Healthcare,201-1000,Medium,Manager,7.0,2.0,12.42,1,0,1.0,1
+LD-10008,Inbound Demo,E-Commerce,1-10,Enterprise,Manager,,4.0,5.75,1,0,9.0,0
+LD-10009,Organic Search,EdTech,11-50,Low,IC,8.0,6.0,13.5,0,3,27.0,1
+LD-10010,Organic Search,Healthcare,51-200,Enterprise,Director,3.0,12.0,9.59,0,2,15.0,1
+LD-10011,Webinar,E-Commerce,1000+,Medium,Manager,2.0,6.0,13.7,1,5,1.0,1
+LD-10012,LinkedIn Ads,SaaS,11-50,Low,IC,2.0,4.0,6.65,0,0,,0
+LD-10013,Referral,EdTech,1-10,Low,VP/C-Level,4.0,1.0,6.46,0,0,28.0,0
+LD-10014,Organic Search,Healthcare,51-200,Low,Manager,2.0,5.0,11.75,0,1,44.0,0
+LD-10015,Organic Search,Healthcare,1-10,High,IC,7.0,3.0,6.83,1,2,19.0,1
+LD-10016,LinkedIn Ads,E-Commerce,201-1000,Medium,Manager,1.0,3.0,5.39,0,1,35.0,1
+LD-10017,Inbound Demo,FinTech,51-200,Medium,VP/C-Level,8.0,6.0,6.25,0,0,20.0,1
+LD-10018,Referral,E-Commerce,51-200,High,VP/C-Level,5.0,5.0,13.77,0,2,30.0,1
+LD-10019,LinkedIn Ads,EdTech,201-1000,High,Manager,3.0,8.0,7.04,0,1,43.0,0
+LD-10020,Cold Email,Healthcare,51-200,Enterprise,VP/C-Level,3.0,9.0,4.31,0,2,36.0,0
+LD-10021,Organic Search,SaaS,51-200,Enterprise,VP/C-Level,3.0,6.0,3.06,0,1,31.0,1
+LD-10022,Webinar,Healthcare,201-1000,High,Director,3.0,5.0,24.61,0,1,37.0,1
+LD-10023,Referral,FinTech,201-1000,High,VP/C-Level,6.0,3.0,10.48,0,3,9.0,1
+LD-10024,Cold Email,Healthcare,201-1000,High,Manager,1.0,6.0,9.96,0,0,36.0,0
+LD-10025,Inbound Demo,E-Commerce,1-10,Medium,Director,3.0,3.0,16.19,0,2,44.0,1
+LD-10026,LinkedIn Ads,SaaS,51-200,High,Manager,7.0,6.0,16.29,0,0,43.0,1
+LD-10027,Inbound Demo,EdTech,11-50,Low,Director,3.0,10.0,2.81,0,2,12.0,0
+LD-10028,Inbound Demo,FinTech,201-1000,High,IC,2.0,4.0,4.14,0,2,19.0,0
+LD-10029,Cold Email,Manufacturing,51-200,Enterprise,Director,1.0,4.0,1.21,1,1,31.0,1
+LD-10030,Cold Email,EdTech,11-50,Low,VP/C-Level,6.0,1.0,5.52,0,1,4.0,1
+LD-10031,Webinar,FinTech,1-10,High,Manager,11.0,3.0,10.3,1,2,30.0,1
+LD-10032,Organic Search,E-Commerce,11-50,Enterprise,VP/C-Level,6.0,5.0,13.01,0,4,13.0,1
+LD-10033,Organic Search,SaaS,51-200,Low,Manager,2.0,4.0,7.7,0,0,38.0,0
+LD-10034,LinkedIn Ads,SaaS,11-50,Medium,IC,7.0,6.0,19.67,0,4,28.0,1
+LD-10035,Inbound Demo,Manufacturing,1-10,Enterprise,IC,4.0,7.0,7.89,0,1,18.0,1
+LD-10036,Inbound Demo,EdTech,201-1000,Enterprise,Director,8.0,3.0,10.99,0,2,3.0,1
+LD-10037,LinkedIn Ads,SaaS,201-1000,Low,Manager,6.0,1.0,4.8,1,2,31.0,1
+LD-10038,Organic Search,FinTech,1-10,Medium,Manager,5.0,3.0,6.52,0,0,24.0,1
+LD-10039,Cold Email,FinTech,11-50,High,Manager,3.0,7.0,7.8,0,0,28.0,0
+LD-10040,Organic Search,Healthcare,1000+,Low,Manager,5.0,4.0,10.41,0,1,1.0,1
+LD-10041,Referral,FinTech,51-200,Medium,Manager,3.0,2.0,8.82,1,1,20.0,1
+LD-10042,Cold Email,FinTech,51-200,Low,VP/C-Level,8.0,1.0,10.6,0,1,34.0,0
+LD-10043,Organic Search,E-Commerce,11-50,Low,Director,3.0,9.0,18.44,0,1,41.0,0
+LD-10044,Referral,FinTech,11-50,Medium,Director,1.0,2.0,5.11,0,1,16.0,1
+LD-10045,Cold Email,Manufacturing,1-10,High,Manager,8.0,3.0,25.74,1,0,12.0,1
+LD-10046,Organic Search,EdTech,51-200,High,VP/C-Level,7.0,8.0,9.78,1,2,32.0,1
+LD-10047,Organic Search,EdTech,1-10,High,IC,0.0,3.0,8.14,0,1,10.0,0
+LD-10048,Cold Email,FinTech,1-10,Medium,IC,,4.0,8.75,0,0,40.0,0
+LD-10049,Inbound Demo,EdTech,51-200,Medium,IC,4.0,4.0,7.08,1,4,28.0,1
+LD-10050,Inbound Demo,Manufacturing,1000+,Low,Manager,1.0,6.0,13.22,0,0,41.0,0
+LD-10051,Inbound Demo,FinTech,201-1000,Low,Manager,5.0,6.0,11.53,0,2,,1
+LD-10052,Cold Email,EdTech,11-50,Medium,Director,4.0,3.0,10.37,0,2,4.0,0
+LD-10053,Cold Email,Healthcare,51-200,Low,Manager,2.0,5.0,7.22,0,1,37.0,0
+LD-10054,Cold Email,EdTech,11-50,Low,IC,2.0,3.0,12.29,0,1,13.0,0
+LD-10055,Cold Email,Healthcare,11-50,Low,Director,5.0,3.0,8.97,0,3,15.0,1
+LD-10056,Organic Search,EdTech,51-200,High,VP/C-Level,5.0,6.0,2.59,1,1,12.0,1
+LD-10057,LinkedIn Ads,SaaS,11-50,High,IC,4.0,8.0,13.58,0,0,19.0,1
+LD-10058,Inbound Demo,,51-200,Enterprise,IC,3.0,4.0,16.85,0,2,40.0,1
+LD-10059,Inbound Demo,FinTech,201-1000,High,IC,,3.0,5.83,0,2,31.0,0
+LD-10060,Cold Email,FinTech,1000+,Medium,Manager,2.0,9.0,7.16,1,2,4.0,1
+LD-10061,LinkedIn Ads,FinTech,1-10,Low,IC,7.0,5.0,13.96,0,0,39.0,0
+LD-10062,LinkedIn Ads,Healthcare,11-50,Medium,Manager,5.0,10.0,17.59,0,3,20.0,1
+LD-10063,Cold Email,SaaS,1-10,Low,Director,8.0,5.0,7.97,0,0,31.0,0
+LD-10064,LinkedIn Ads,EdTech,11-50,Medium,Manager,4.0,4.0,11.36,0,2,17.0,1
+LD-10065,LinkedIn Ads,E-Commerce,11-50,Medium,Manager,5.0,6.0,13.3,0,1,5.0,1
+LD-10066,LinkedIn Ads,EdTech,1-10,Medium,IC,0.0,6.0,11.23,0,4,19.0,0
+LD-10067,Organic Search,EdTech,201-1000,Medium,VP/C-Level,3.0,5.0,11.67,0,0,15.0,1
+LD-10068,Inbound Demo,SaaS,51-200,High,Manager,1.0,9.0,13.13,0,2,1.0,1
+LD-10069,Organic Search,SaaS,1000+,High,Manager,5.0,2.0,2.26,1,1,34.0,1
+LD-10070,Inbound Demo,Healthcare,1-10,High,IC,7.0,4.0,7.18,0,2,38.0,1
+LD-10071,Organic Search,Healthcare,1-10,High,Director,1.0,5.0,8.54,0,0,40.0,0
+LD-10072,Referral,FinTech,11-50,Medium,VP/C-Level,7.0,12.0,5.49,1,0,11.0,1
+LD-10073,Organic Search,EdTech,1-10,Low,IC,4.0,7.0,7.68,1,1,28.0,0
+LD-10074,Inbound Demo,E-Commerce,11-50,High,IC,4.0,2.0,10.08,0,0,24.0,1
+LD-10075,Organic Search,EdTech,1000+,Medium,IC,5.0,8.0,15.81,0,3,27.0,1
+LD-10076,Organic Search,SaaS,11-50,Medium,Manager,10.0,6.0,8.63,0,0,36.0,1
+LD-10077,Cold Email,EdTech,1-10,Medium,VP/C-Level,4.0,5.0,12.06,0,3,17.0,1
+LD-10078,LinkedIn Ads,FinTech,51-200,Enterprise,Manager,6.0,9.0,8.17,0,2,13.0,1
+LD-10079,Cold Email,Healthcare,51-200,High,Manager,1.0,3.0,19.12,0,3,22.0,0
+LD-10080,Cold Email,Healthcare,51-200,Medium,Director,4.0,6.0,4.3,0,2,30.0,0
+LD-10081,Organic Search,EdTech,11-50,High,Director,4.0,2.0,10.73,0,1,20.0,1
+LD-10082,Cold Email,FinTech,201-1000,Medium,IC,3.0,5.0,3.34,0,1,14.0,0
+LD-10083,Inbound Demo,FinTech,1-10,Medium,IC,3.0,5.0,12.68,1,1,3.0,1
+LD-10084,Inbound Demo,Healthcare,11-50,Medium,Manager,7.0,5.0,4.03,0,0,26.0,1
+LD-10085,Inbound Demo,Healthcare,51-200,Medium,Director,5.0,3.0,7.48,0,0,1.0,1
+LD-10086,Cold Email,FinTech,201-1000,High,Director,4.0,4.0,6.88,0,0,21.0,0
+LD-10087,LinkedIn Ads,FinTech,11-50,Low,Director,6.0,6.0,29.76,0,0,28.0,1
+LD-10088,Inbound Demo,FinTech,51-200,High,Director,3.0,7.0,5.36,1,0,21.0,1
+LD-10089,LinkedIn Ads,Healthcare,1-10,Medium,IC,2.0,2.0,15.88,1,1,23.0,0
+LD-10090,Inbound Demo,Healthcare,1-10,High,Manager,3.0,4.0,1.09,0,1,13.0,1
+LD-10091,Cold Email,Healthcare,1-10,High,IC,1.0,5.0,9.25,0,1,11.0,0
+LD-10092,Organic Search,EdTech,51-200,High,VP/C-Level,3.0,4.0,19.63,0,0,38.0,1
+LD-10093,Organic Search,FinTech,11-50,High,Manager,4.0,8.0,2.27,1,1,40.0,1
+LD-10094,Organic Search,Manufacturing,51-200,Enterprise,IC,,3.0,15.46,0,1,8.0,0
+LD-10095,LinkedIn Ads,EdTech,1-10,Medium,IC,8.0,6.0,8.21,0,2,10.0,1
+LD-10096,Organic Search,FinTech,201-1000,High,Director,2.0,3.0,1.47,0,1,16.0,0
+LD-10097,Inbound Demo,FinTech,201-1000,High,Director,5.0,9.0,16.83,0,1,31.0,1
+LD-10098,Inbound Demo,FinTech,1-10,Low,Director,1.0,6.0,13.07,0,1,3.0,1
+LD-10099,Webinar,FinTech,1-10,Medium,IC,2.0,6.0,4.82,1,1,35.0,1
+LD-10100,Referral,Healthcare,1-10,Medium,VP/C-Level,4.0,6.0,13.57,0,2,1.0,1
+LD-10101,Cold Email,SaaS,201-1000,Medium,Director,7.0,5.0,2.43,0,2,37.0,1
+LD-10102,Organic Search,SaaS,11-50,Medium,Director,1.0,8.0,5.98,0,1,2.0,1
+LD-10103,Webinar,Healthcare,51-200,Medium,Director,4.0,5.0,9.1,0,1,37.0,0
+LD-10104,Cold Email,EdTech,11-50,High,VP/C-Level,3.0,3.0,8.79,1,3,42.0,1
+LD-10105,Cold Email,FinTech,201-1000,Low,VP/C-Level,5.0,4.0,11.82,1,0,35.0,0
+LD-10106,Organic Search,Manufacturing,51-200,High,Manager,8.0,2.0,29.32,1,1,44.0,1
+LD-10107,Organic Search,Healthcare,51-200,Medium,Manager,4.0,2.0,3.99,1,1,21.0,1
+LD-10108,Inbound Demo,Manufacturing,1000+,High,Manager,3.0,3.0,10.27,0,1,29.0,1
+LD-10109,Referral,FinTech,1-10,Low,Director,4.0,8.0,10.45,0,1,28.0,1
+LD-10110,Organic Search,E-Commerce,201-1000,Medium,Director,1.0,5.0,17.79,0,3,1.0,1
+LD-10111,Inbound Demo,EdTech,1-10,Low,IC,6.0,7.0,8.75,1,1,38.0,1
+LD-10112,Organic Search,SaaS,11-50,High,IC,6.0,2.0,1.95,1,2,32.0,1
+LD-10113,LinkedIn Ads,Manufacturing,201-1000,Medium,VP/C-Level,4.0,4.0,9.61,0,1,19.0,1
+LD-10114,Inbound Demo,Healthcare,51-200,Enterprise,VP/C-Level,3.0,6.0,1.72,0,1,10.0,1
+LD-10115,Referral,Healthcare,51-200,Medium,VP/C-Level,3.0,6.0,16.77,0,3,30.0,1
+LD-10116,Cold Email,E-Commerce,11-50,Medium,Manager,1.0,4.0,9.02,0,1,44.0,0
+LD-10117,Cold Email,E-Commerce,11-50,Medium,Director,5.0,3.0,11.52,0,2,8.0,1
+LD-10118,Organic Search,SaaS,11-50,High,Director,6.0,5.0,4.36,0,1,41.0,0
+LD-10119,LinkedIn Ads,Manufacturing,51-200,Medium,Manager,2.0,2.0,4.52,0,1,25.0,0
+LD-10120,LinkedIn Ads,E-Commerce,11-50,Medium,IC,7.0,7.0,12.96,0,1,35.0,1
+LD-10121,LinkedIn Ads,Manufacturing,11-50,Low,VP/C-Level,3.0,6.0,7.46,1,0,7.0,1
+LD-10122,Inbound Demo,Healthcare,11-50,Low,IC,3.0,5.0,5.39,1,2,5.0,1
+LD-10123,Organic Search,E-Commerce,11-50,Low,Manager,3.0,10.0,19.63,0,3,30.0,0
+LD-10124,Inbound Demo,Healthcare,11-50,Enterprise,Director,1.0,3.0,9.77,0,2,13.0,1
+LD-10125,LinkedIn Ads,Manufacturing,1-10,Medium,Director,1.0,5.0,5.94,0,0,17.0,0
+LD-10126,Organic Search,EdTech,201-1000,Low,IC,7.0,6.0,10.16,0,0,28.0,0
+LD-10127,Inbound Demo,Manufacturing,51-200,Enterprise,Director,4.0,4.0,6.71,0,4,11.0,1
+LD-10128,Inbound Demo,E-Commerce,1-10,Low,IC,0.0,7.0,12.28,1,3,16.0,1
+LD-10129,LinkedIn Ads,EdTech,51-200,Medium,Director,6.0,4.0,4.16,1,0,16.0,1
+LD-10130,Inbound Demo,Healthcare,201-1000,High,IC,6.0,5.0,16.94,0,2,16.0,1
+LD-10131,Webinar,Healthcare,11-50,Enterprise,Director,2.0,6.0,6.7,1,1,31.0,1
+LD-10132,LinkedIn Ads,EdTech,1-10,High,Director,4.0,3.0,3.25,0,3,7.0,1
+LD-10133,Organic Search,SaaS,1-10,Medium,IC,6.0,3.0,3.58,1,2,40.0,1
+LD-10134,LinkedIn Ads,EdTech,1-10,Enterprise,IC,2.0,4.0,7.83,0,1,32.0,0
+LD-10135,Inbound Demo,SaaS,201-1000,Low,Director,6.0,8.0,5.42,1,2,1.0,1
+LD-10136,Webinar,E-Commerce,1000+,Enterprise,IC,5.0,8.0,2.76,0,2,25.0,0
+LD-10137,LinkedIn Ads,Healthcare,1-10,High,IC,7.0,6.0,2.89,0,2,8.0,1
+LD-10138,Cold Email,Healthcare,201-1000,Enterprise,Manager,3.0,6.0,9.08,0,2,7.0,1
+LD-10139,Inbound Demo,Healthcare,1-10,Medium,VP/C-Level,2.0,4.0,10.54,1,1,32.0,0
+LD-10140,LinkedIn Ads,Healthcare,51-200,Low,Manager,4.0,2.0,9.5,1,2,11.0,1
+LD-10141,LinkedIn Ads,Healthcare,201-1000,High,Manager,5.0,5.0,19.28,0,2,26.0,1
+LD-10142,Webinar,Healthcare,11-50,Medium,VP/C-Level,7.0,4.0,11.52,1,1,13.0,1
+LD-10143,LinkedIn Ads,E-Commerce,1-10,Medium,Manager,2.0,3.0,5.89,0,2,15.0,1
+LD-10144,LinkedIn Ads,EdTech,51-200,Enterprise,Manager,1.0,3.0,40.74,1,3,30.0,1
+LD-10145,Organic Search,E-Commerce,1000+,High,Manager,7.0,5.0,4.67,1,1,29.0,1
+LD-10146,Organic Search,E-Commerce,11-50,Medium,Manager,2.0,5.0,2.48,0,1,1.0,0
+LD-10147,LinkedIn Ads,,1-10,Medium,Manager,7.0,8.0,13.4,0,1,39.0,0
+LD-10148,Organic Search,Manufacturing,1-10,Low,Director,3.0,4.0,24.77,0,2,26.0,0
+LD-10149,Inbound Demo,SaaS,51-200,Low,IC,6.0,4.0,15.15,0,0,12.0,0
+LD-10150,Referral,EdTech,51-200,Low,Director,2.0,4.0,7.52,0,2,5.0,0
+LD-10151,Referral,FinTech,201-1000,High,IC,2.0,8.0,5.06,1,2,22.0,1
+LD-10152,Inbound Demo,FinTech,201-1000,High,Manager,4.0,4.0,12.82,1,1,31.0,1
+LD-10153,LinkedIn Ads,EdTech,201-1000,Medium,IC,2.0,7.0,7.81,0,2,1.0,0
+LD-10154,Inbound Demo,SaaS,201-1000,Medium,Manager,5.0,9.0,7.24,1,0,13.0,1
+LD-10155,Cold Email,Manufacturing,11-50,High,Director,7.0,4.0,20.23,1,0,42.0,0
+LD-10156,Organic Search,EdTech,51-200,High,Manager,1.0,8.0,2.01,0,1,5.0,0
+LD-10157,LinkedIn Ads,Manufacturing,11-50,Enterprise,IC,6.0,7.0,11.15,1,1,36.0,1
+LD-10158,Cold Email,EdTech,11-50,Medium,IC,5.0,3.0,5.33,1,1,11.0,0
+LD-10159,Cold Email,Manufacturing,1000+,High,Director,3.0,4.0,8.83,0,1,23.0,1
+LD-10160,Inbound Demo,SaaS,51-200,Medium,IC,6.0,4.0,4.56,1,2,34.0,1
+LD-10161,Referral,,1000+,Medium,Director,0.0,3.0,7.81,0,1,44.0,0
+LD-10162,Organic Search,SaaS,11-50,Enterprise,Manager,3.0,3.0,32.68,0,1,27.0,1
+LD-10163,Inbound Demo,FinTech,51-200,Medium,IC,3.0,3.0,14.27,0,4,10.0,1
+LD-10164,LinkedIn Ads,SaaS,51-200,Medium,Director,5.0,4.0,12.81,1,0,4.0,1
+LD-10165,Organic Search,Healthcare,1-10,Medium,Manager,8.0,4.0,8.99,1,0,33.0,1
+LD-10166,Referral,EdTech,11-50,Medium,IC,9.0,5.0,8.47,0,1,26.0,0
+LD-10167,Cold Email,FinTech,51-200,Medium,VP/C-Level,7.0,4.0,9.39,0,2,34.0,0
+LD-10168,Organic Search,EdTech,1-10,High,IC,6.0,7.0,11.99,0,1,44.0,1
+LD-10169,Webinar,E-Commerce,1000+,Medium,Manager,2.0,7.0,14.44,1,1,37.0,1
+LD-10170,Organic Search,E-Commerce,1-10,Low,Manager,5.0,2.0,26.58,0,0,23.0,0
+LD-10171,LinkedIn Ads,Manufacturing,1-10,Enterprise,Manager,3.0,5.0,7.5,0,2,31.0,0
+LD-10172,Organic Search,Healthcare,201-1000,Medium,Director,4.0,4.0,19.93,0,0,28.0,1
+LD-10173,Webinar,Healthcare,1-10,Enterprise,IC,5.0,9.0,26.76,0,1,9.0,1
+LD-10174,Inbound Demo,Manufacturing,1000+,Low,VP/C-Level,5.0,6.0,15.12,1,5,14.0,1
+LD-10175,Inbound Demo,E-Commerce,51-200,Medium,Director,,5.0,8.37,1,1,5.0,1
+LD-10176,Organic Search,E-Commerce,1-10,Medium,VP/C-Level,7.0,4.0,15.18,0,2,17.0,1
+LD-10177,Webinar,FinTech,51-200,High,Director,5.0,5.0,2.65,1,1,8.0,1
+LD-10178,Referral,FinTech,51-200,Low,VP/C-Level,6.0,3.0,24.05,1,1,40.0,1
+LD-10179,Cold Email,FinTech,201-1000,Enterprise,Manager,8.0,5.0,16.02,0,1,38.0,1
+LD-10180,Referral,FinTech,201-1000,Medium,Manager,5.0,6.0,8.14,0,4,,1
+LD-10181,Referral,FinTech,51-200,Medium,Manager,3.0,3.0,7.74,1,1,18.0,1
+LD-10182,LinkedIn Ads,EdTech,51-200,Medium,Director,4.0,6.0,3.18,0,2,1.0,1
+LD-10183,Organic Search,SaaS,11-50,Low,Manager,4.0,4.0,17.53,0,0,25.0,0
+LD-10184,Cold Email,E-Commerce,51-200,Medium,Director,4.0,9.0,,0,1,2.0,1
+LD-10185,Cold Email,Manufacturing,1000+,Medium,IC,4.0,6.0,25.32,1,2,2.0,1
+LD-10186,Organic Search,EdTech,51-200,Medium,Director,4.0,5.0,2.61,0,2,7.0,1
+LD-10187,Inbound Demo,Healthcare,51-200,High,IC,2.0,5.0,4.63,0,0,22.0,0
+LD-10188,Cold Email,SaaS,11-50,Medium,VP/C-Level,4.0,6.0,4.24,0,0,33.0,1
+LD-10189,Organic Search,Manufacturing,201-1000,Low,IC,4.0,6.0,1.0,0,2,19.0,0
+LD-10190,Webinar,SaaS,1000+,Low,IC,5.0,1.0,13.43,1,1,35.0,0
+LD-10191,Organic Search,EdTech,1-10,Low,Director,8.0,4.0,3.72,1,0,24.0,1
+LD-10192,Inbound Demo,EdTech,11-50,Low,Director,8.0,4.0,4.65,0,0,40.0,1
+LD-10193,Referral,FinTech,51-200,High,Director,1.0,3.0,3.9,0,2,17.0,1
+LD-10194,Inbound Demo,EdTech,51-200,Low,VP/C-Level,4.0,4.0,6.78,0,0,14.0,1
+LD-10195,Inbound Demo,FinTech,51-200,Enterprise,IC,1.0,8.0,22.3,0,2,4.0,1
+LD-10196,LinkedIn Ads,FinTech,1-10,Low,Director,4.0,3.0,11.99,1,0,10.0,1
+LD-10197,Referral,EdTech,11-50,Low,Manager,1.0,8.0,10.05,0,1,2.0,1
+LD-10198,Inbound Demo,Manufacturing,51-200,Enterprise,Manager,5.0,3.0,8.84,1,0,,1
+LD-10199,Organic Search,FinTech,51-200,Medium,Manager,5.0,5.0,6.04,0,2,42.0,0
+LD-10200,Cold Email,Manufacturing,51-200,Medium,IC,7.0,3.0,6.11,0,1,24.0,0
+LD-10201,Webinar,,51-200,Enterprise,Manager,6.0,7.0,9.73,0,2,27.0,1
+LD-10202,LinkedIn Ads,EdTech,51-200,Enterprise,Director,4.0,4.0,20.82,1,1,,1
+LD-10203,Inbound Demo,SaaS,201-1000,High,IC,4.0,8.0,5.73,0,2,29.0,1
+LD-10204,Inbound Demo,FinTech,51-200,Low,VP/C-Level,3.0,6.0,16.33,1,1,25.0,1
+LD-10205,Organic Search,EdTech,51-200,Medium,Manager,7.0,6.0,4.03,1,1,41.0,1
+LD-10206,Inbound Demo,,51-200,Enterprise,IC,4.0,7.0,13.37,0,1,36.0,1
+LD-10207,Cold Email,EdTech,1-10,Enterprise,Director,4.0,4.0,20.32,0,1,25.0,1
+LD-10208,Inbound Demo,Healthcare,11-50,Low,IC,3.0,9.0,8.39,0,2,35.0,0
+LD-10209,LinkedIn Ads,FinTech,51-200,Medium,IC,5.0,6.0,6.07,0,1,28.0,0
+LD-10210,Cold Email,Manufacturing,201-1000,Medium,Director,2.0,5.0,13.33,0,1,44.0,0
+LD-10211,LinkedIn Ads,FinTech,51-200,Low,IC,3.0,4.0,23.78,0,1,24.0,1
+LD-10212,Inbound Demo,Healthcare,1-10,High,IC,7.0,6.0,15.88,0,0,38.0,0
+LD-10213,Cold Email,Manufacturing,51-200,Medium,Director,4.0,6.0,,0,0,8.0,1
+LD-10214,Cold Email,E-Commerce,11-50,Medium,IC,4.0,4.0,8.94,0,1,8.0,0
+LD-10215,Cold Email,FinTech,51-200,Low,Director,3.0,2.0,8.58,0,3,14.0,1
+LD-10216,Inbound Demo,SaaS,201-1000,Medium,Director,1.0,7.0,,1,1,37.0,0
+LD-10217,Inbound Demo,Healthcare,51-200,Low,IC,2.0,3.0,5.89,1,1,39.0,0
+LD-10218,Webinar,Manufacturing,51-200,Medium,Manager,5.0,2.0,8.15,1,3,18.0,1
+LD-10219,Organic Search,Healthcare,11-50,Low,IC,2.0,6.0,8.71,0,2,20.0,1
+LD-10220,Organic Search,EdTech,11-50,Enterprise,Director,4.0,3.0,13.18,0,3,22.0,1
+LD-10221,LinkedIn Ads,FinTech,201-1000,Low,IC,3.0,4.0,6.33,0,0,9.0,0
+LD-10222,Cold Email,EdTech,51-200,Medium,VP/C-Level,3.0,6.0,6.6,1,0,24.0,0
+LD-10223,Webinar,,51-200,Low,IC,7.0,7.0,28.43,0,0,37.0,0
+LD-10224,Organic Search,E-Commerce,11-50,Low,Director,5.0,3.0,1.05,0,2,34.0,0
+LD-10225,Webinar,EdTech,1-10,Low,IC,5.0,7.0,1.4,0,3,4.0,1
+LD-10226,Inbound Demo,E-Commerce,1-10,Low,IC,7.0,3.0,4.53,0,0,16.0,1
+LD-10227,LinkedIn Ads,Healthcare,1-10,Low,Manager,2.0,2.0,1.33,0,1,29.0,0
+LD-10228,LinkedIn Ads,EdTech,11-50,Medium,Manager,3.0,4.0,1.65,0,0,27.0,0
+LD-10229,Inbound Demo,Manufacturing,1000+,High,VP/C-Level,3.0,6.0,6.89,0,2,31.0,1
+LD-10230,Inbound Demo,Manufacturing,51-200,Low,IC,3.0,5.0,10.91,1,2,33.0,1
+LD-10231,Organic Search,FinTech,11-50,Medium,IC,6.0,6.0,6.71,0,0,14.0,1
+LD-10232,Webinar,EdTech,1-10,Medium,Manager,5.0,5.0,11.33,0,0,21.0,0
+LD-10233,LinkedIn Ads,SaaS,11-50,Low,Manager,4.0,15.0,14.49,1,1,8.0,1
+LD-10234,Webinar,E-Commerce,201-1000,Medium,VP/C-Level,5.0,4.0,10.11,1,0,32.0,1
+LD-10235,Cold Email,E-Commerce,11-50,Low,VP/C-Level,4.0,4.0,11.31,0,3,20.0,0
+LD-10236,LinkedIn Ads,Healthcare,201-1000,Low,VP/C-Level,3.0,8.0,7.32,0,1,16.0,0
+LD-10237,Cold Email,Manufacturing,201-1000,Medium,IC,11.0,9.0,6.32,0,1,34.0,1
+LD-10238,Inbound Demo,Manufacturing,1-10,Enterprise,Manager,8.0,6.0,1.22,0,2,42.0,1
+LD-10239,Inbound Demo,SaaS,51-200,Enterprise,Director,3.0,1.0,14.95,1,0,40.0,1
+LD-10240,Referral,FinTech,1000+,Enterprise,Manager,4.0,5.0,9.81,0,0,6.0,1
+LD-10241,Cold Email,FinTech,11-50,Medium,Director,10.0,2.0,10.77,1,1,36.0,1
+LD-10242,Organic Search,Manufacturing,1-10,Low,IC,5.0,7.0,2.73,0,1,25.0,0
+LD-10243,LinkedIn Ads,E-Commerce,1000+,Medium,Manager,4.0,5.0,4.74,1,1,5.0,1
+LD-10244,LinkedIn Ads,EdTech,201-1000,Low,VP/C-Level,7.0,4.0,7.05,0,0,18.0,1
+LD-10245,Referral,EdTech,51-200,Low,IC,0.0,6.0,3.7,1,0,10.0,1
+LD-10246,LinkedIn Ads,EdTech,51-200,Low,VP/C-Level,4.0,8.0,10.01,0,0,12.0,1
+LD-10247,Organic Search,SaaS,11-50,Medium,Manager,5.0,7.0,9.56,0,0,28.0,0
+LD-10248,Organic Search,SaaS,201-1000,Medium,IC,11.0,6.0,9.17,0,0,18.0,1
+LD-10249,Organic Search,Healthcare,51-200,Low,IC,7.0,3.0,14.81,0,2,32.0,1
+LD-10250,LinkedIn Ads,Healthcare,1-10,High,IC,2.0,6.0,10.16,0,3,36.0,0
+LD-10251,Referral,EdTech,51-200,Medium,Manager,6.0,5.0,19.32,0,4,1.0,1
+LD-10252,Organic Search,SaaS,1000+,Enterprise,IC,0.0,2.0,10.39,0,3,37.0,0
+LD-10253,Organic Search,Healthcare,201-1000,Low,Director,5.0,3.0,5.47,0,2,7.0,0
+LD-10254,Organic Search,FinTech,11-50,Medium,VP/C-Level,4.0,7.0,8.6,0,0,1.0,1
+LD-10255,Cold Email,FinTech,1-10,Low,Manager,3.0,3.0,0.75,1,1,5.0,0
+LD-10256,Cold Email,FinTech,1000+,Medium,IC,2.0,6.0,10.85,0,1,3.0,1
+LD-10257,Inbound Demo,FinTech,1000+,Low,Manager,4.0,5.0,4.85,0,0,16.0,0
+LD-10258,Inbound Demo,E-Commerce,51-200,Low,Director,4.0,5.0,9.41,0,3,37.0,1
+LD-10259,LinkedIn Ads,Healthcare,51-200,High,Manager,1.0,5.0,5.41,0,0,30.0,0
+LD-10260,Inbound Demo,Healthcare,11-50,Medium,IC,7.0,5.0,3.7,1,0,20.0,1
+LD-10261,Referral,Healthcare,11-50,Low,Manager,6.0,3.0,23.01,0,4,42.0,0
+LD-10262,Organic Search,EdTech,1-10,Enterprise,Manager,5.0,8.0,5.34,1,0,22.0,1
+LD-10263,Inbound Demo,Manufacturing,1-10,Low,Manager,7.0,3.0,4.65,1,1,4.0,1
+LD-10264,Webinar,E-Commerce,11-50,Medium,IC,3.0,7.0,13.53,1,2,1.0,0
+LD-10265,Inbound Demo,E-Commerce,201-1000,Medium,VP/C-Level,3.0,8.0,6.89,0,1,23.0,1
+LD-10266,Organic Search,EdTech,1-10,Medium,IC,5.0,4.0,5.05,0,2,10.0,1
+LD-10267,Inbound Demo,EdTech,11-50,Medium,IC,8.0,7.0,13.77,1,1,17.0,1
+LD-10268,Inbound Demo,SaaS,51-200,Low,IC,4.0,3.0,8.43,1,4,14.0,1
+LD-10269,Inbound Demo,Manufacturing,11-50,High,Manager,5.0,5.0,14.92,1,0,18.0,1
+LD-10270,Inbound Demo,SaaS,1-10,Low,Manager,5.0,3.0,19.73,1,0,43.0,1
+LD-10271,Inbound Demo,Healthcare,51-200,Low,IC,5.0,5.0,6.77,1,3,3.0,1
+LD-10272,Inbound Demo,E-Commerce,11-50,Medium,Manager,2.0,8.0,13.06,1,0,5.0,1
+LD-10273,LinkedIn Ads,Healthcare,51-200,Enterprise,Director,7.0,3.0,20.29,0,2,13.0,1
+LD-10274,Cold Email,FinTech,1000+,High,IC,6.0,6.0,23.6,0,2,33.0,1
+LD-10275,Organic Search,Manufacturing,1-10,Enterprise,VP/C-Level,2.0,4.0,5.81,0,1,12.0,1
+LD-10276,Organic Search,SaaS,1000+,High,Manager,4.0,5.0,16.26,1,1,11.0,1
+LD-10277,LinkedIn Ads,FinTech,1000+,High,IC,7.0,4.0,1.42,0,2,32.0,0
+LD-10278,Referral,Manufacturing,201-1000,Medium,VP/C-Level,6.0,7.0,10.3,0,1,27.0,1
+LD-10279,Referral,EdTech,51-200,Enterprise,Director,4.0,10.0,3.04,1,2,29.0,1
+LD-10280,Inbound Demo,SaaS,51-200,Medium,Manager,7.0,5.0,6.77,0,0,30.0,0
+LD-10281,Inbound Demo,EdTech,51-200,Medium,VP/C-Level,4.0,4.0,29.93,0,2,28.0,1
+LD-10282,Organic Search,Manufacturing,51-200,High,Manager,5.0,6.0,15.1,1,0,25.0,1
+LD-10283,Organic Search,SaaS,1-10,Medium,Manager,2.0,5.0,3.1,0,1,23.0,1
+LD-10284,LinkedIn Ads,Healthcare,1000+,Low,Director,5.0,1.0,3.94,0,3,34.0,0
+LD-10285,Organic Search,Healthcare,51-200,Medium,Director,5.0,4.0,17.26,0,2,16.0,1
+LD-10286,Inbound Demo,SaaS,201-1000,Medium,IC,8.0,2.0,16.91,1,1,15.0,1
+LD-10287,Organic Search,FinTech,11-50,High,Manager,4.0,7.0,17.47,0,0,11.0,1
+LD-10288,LinkedIn Ads,FinTech,1-10,Medium,Manager,6.0,4.0,10.27,0,0,37.0,0
+LD-10289,Inbound Demo,FinTech,51-200,High,IC,2.0,5.0,15.06,0,0,1.0,0
+LD-10290,Referral,Healthcare,51-200,Medium,VP/C-Level,6.0,6.0,7.0,1,1,10.0,1
+LD-10291,Inbound Demo,Healthcare,11-50,High,Manager,0.0,5.0,6.78,0,0,7.0,1
+LD-10292,Webinar,FinTech,11-50,Low,Manager,4.0,6.0,9.9,0,0,17.0,1
+LD-10293,Inbound Demo,FinTech,11-50,Enterprise,Manager,4.0,4.0,4.99,1,0,10.0,0
+LD-10294,Referral,FinTech,51-200,Medium,Manager,5.0,8.0,4.4,1,2,23.0,0
+LD-10295,Referral,EdTech,11-50,Medium,IC,2.0,4.0,12.55,0,0,43.0,0
+LD-10296,Webinar,FinTech,1000+,Low,VP/C-Level,,8.0,13.25,0,1,19.0,0
+LD-10297,Cold Email,Manufacturing,1-10,Medium,Director,2.0,6.0,4.49,1,0,43.0,0
+LD-10298,Cold Email,E-Commerce,11-50,Medium,Director,3.0,2.0,5.84,0,1,14.0,1
+LD-10299,LinkedIn Ads,EdTech,11-50,High,Manager,6.0,7.0,11.45,1,2,,1
+LD-10300,Cold Email,E-Commerce,51-200,Enterprise,IC,4.0,6.0,10.84,0,0,7.0,0
+LD-10301,Inbound Demo,FinTech,51-200,High,IC,5.0,3.0,10.27,0,0,27.0,1
+LD-10302,LinkedIn Ads,E-Commerce,51-200,Medium,Manager,4.0,5.0,4.65,0,4,34.0,0
+LD-10303,LinkedIn Ads,FinTech,1000+,Medium,IC,4.0,7.0,32.36,0,0,30.0,1
+LD-10304,Referral,SaaS,11-50,High,Director,5.0,5.0,6.37,1,1,42.0,1
+LD-10305,LinkedIn Ads,FinTech,51-200,High,VP/C-Level,6.0,6.0,11.75,0,1,27.0,1
+LD-10306,Organic Search,FinTech,1-10,Medium,Manager,3.0,10.0,3.69,1,0,26.0,1
+LD-10307,LinkedIn Ads,SaaS,11-50,Enterprise,Manager,5.0,4.0,8.43,1,0,,1
+LD-10308,Organic Search,SaaS,11-50,Medium,Director,5.0,5.0,4.41,0,1,16.0,0
+LD-10309,Inbound Demo,Manufacturing,1-10,High,IC,4.0,4.0,6.19,1,0,10.0,1
+LD-10310,LinkedIn Ads,E-Commerce,51-200,Enterprise,VP/C-Level,6.0,6.0,10.4,1,0,40.0,1
+LD-10311,Organic Search,Healthcare,51-200,High,Manager,6.0,4.0,19.11,0,2,43.0,1
+LD-10312,Organic Search,,201-1000,Low,IC,9.0,8.0,5.74,1,2,41.0,1
+LD-10313,Organic Search,FinTech,51-200,Medium,IC,3.0,3.0,10.07,1,0,34.0,0
+LD-10314,Organic Search,Healthcare,51-200,Low,VP/C-Level,4.0,1.0,11.65,0,0,10.0,0
+LD-10315,Organic Search,Manufacturing,11-50,High,IC,8.0,5.0,13.63,0,0,11.0,1
+LD-10316,Organic Search,E-Commerce,1-10,Medium,Director,0.0,6.0,1.87,0,2,14.0,0
+LD-10317,Cold Email,Healthcare,1-10,High,IC,2.0,6.0,14.88,1,1,23.0,0
+LD-10318,Organic Search,FinTech,51-200,Enterprise,IC,7.0,6.0,11.74,1,2,11.0,1
+LD-10319,Webinar,SaaS,1000+,Low,VP/C-Level,3.0,2.0,10.26,1,2,35.0,1
+LD-10320,Referral,SaaS,1-10,Medium,IC,5.0,5.0,31.1,1,2,4.0,1
+LD-10321,LinkedIn Ads,SaaS,51-200,High,IC,3.0,3.0,5.25,0,3,41.0,0
+LD-10322,Organic Search,EdTech,201-1000,Medium,Manager,10.0,6.0,10.86,1,0,20.0,1
+LD-10323,LinkedIn Ads,E-Commerce,201-1000,Low,VP/C-Level,5.0,2.0,27.22,0,2,17.0,0
+LD-10324,Referral,Healthcare,51-200,Low,Manager,1.0,5.0,17.83,1,1,20.0,1
+LD-10325,LinkedIn Ads,EdTech,51-200,Medium,IC,5.0,8.0,6.75,0,2,22.0,1
+LD-10326,Cold Email,SaaS,51-200,High,VP/C-Level,6.0,5.0,10.17,0,2,,1
+LD-10327,LinkedIn Ads,FinTech,201-1000,Medium,Director,7.0,2.0,10.37,0,1,14.0,0
+LD-10328,LinkedIn Ads,Healthcare,1-10,Low,VP/C-Level,3.0,4.0,7.45,0,0,14.0,0
+LD-10329,Organic Search,Manufacturing,1000+,Medium,Director,,5.0,3.19,0,2,17.0,1
+LD-10330,Cold Email,E-Commerce,1-10,Medium,Director,4.0,9.0,6.83,0,2,7.0,1
+LD-10331,Inbound Demo,Manufacturing,201-1000,Medium,Manager,5.0,4.0,12.29,0,1,11.0,1
+LD-10332,Cold Email,FinTech,1-10,High,Manager,6.0,1.0,6.72,1,4,19.0,1
+LD-10333,Referral,Manufacturing,1-10,Medium,Director,4.0,1.0,8.43,0,1,2.0,1
+LD-10334,Inbound Demo,SaaS,1-10,Medium,Director,6.0,6.0,19.25,0,5,19.0,1
+LD-10335,LinkedIn Ads,FinTech,11-50,Enterprise,VP/C-Level,4.0,6.0,8.47,0,1,19.0,1
+LD-10336,Inbound Demo,E-Commerce,11-50,Medium,Manager,3.0,6.0,8.83,1,3,1.0,1
+LD-10337,Cold Email,SaaS,1-10,High,IC,0.0,5.0,9.59,0,2,21.0,0
+LD-10338,Inbound Demo,Manufacturing,11-50,Low,Manager,7.0,6.0,6.31,1,1,30.0,1
+LD-10339,Webinar,Manufacturing,11-50,Low,Manager,7.0,6.0,15.18,0,3,35.0,0
+LD-10340,Inbound Demo,E-Commerce,201-1000,Low,Manager,5.0,7.0,3.7,0,2,18.0,1
+LD-10341,Webinar,FinTech,201-1000,High,Director,9.0,7.0,6.28,1,1,23.0,1
+LD-10342,Cold Email,SaaS,51-200,High,Manager,2.0,5.0,,0,1,4.0,0
+LD-10343,LinkedIn Ads,E-Commerce,1-10,Low,IC,3.0,4.0,7.01,0,2,15.0,0
+LD-10344,Cold Email,E-Commerce,11-50,Low,Manager,2.0,4.0,22.29,1,2,30.0,0
+LD-10345,Cold Email,EdTech,1000+,Medium,Director,4.0,5.0,8.89,0,0,21.0,0
+LD-10346,Webinar,E-Commerce,1-10,Medium,VP/C-Level,2.0,3.0,8.73,0,3,42.0,0
+LD-10347,Organic Search,SaaS,11-50,High,Manager,5.0,5.0,4.48,0,1,36.0,0
+LD-10348,LinkedIn Ads,SaaS,1000+,High,Manager,3.0,7.0,7.11,1,3,40.0,1
+LD-10349,Inbound Demo,EdTech,1000+,Enterprise,Manager,5.0,13.0,14.77,1,1,22.0,1
+LD-10350,LinkedIn Ads,SaaS,11-50,Medium,Manager,2.0,5.0,5.44,0,1,4.0,0
+LD-10351,Inbound Demo,Manufacturing,51-200,High,IC,3.0,6.0,2.29,0,4,25.0,1
+LD-10352,LinkedIn Ads,SaaS,11-50,Medium,VP/C-Level,7.0,5.0,7.94,0,0,42.0,0
+LD-10353,LinkedIn Ads,EdTech,201-1000,Medium,VP/C-Level,,5.0,9.16,0,0,8.0,1
+LD-10354,LinkedIn Ads,Manufacturing,1-10,Enterprise,Manager,6.0,9.0,6.58,1,1,43.0,1
+LD-10355,LinkedIn Ads,Healthcare,1-10,Low,Manager,3.0,2.0,19.43,0,0,1.0,0
+LD-10356,Cold Email,SaaS,51-200,High,IC,2.0,4.0,29.88,1,0,28.0,0
+LD-10357,Cold Email,Manufacturing,11-50,High,Manager,3.0,7.0,10.16,1,1,41.0,0
+LD-10358,LinkedIn Ads,FinTech,51-200,Enterprise,Manager,,6.0,7.06,0,0,10.0,1
+LD-10359,LinkedIn Ads,E-Commerce,11-50,Medium,Director,5.0,4.0,12.29,1,2,12.0,1
+LD-10360,Webinar,Manufacturing,201-1000,Medium,IC,3.0,11.0,19.51,1,3,36.0,1
+LD-10361,Inbound Demo,EdTech,201-1000,High,Director,5.0,4.0,5.75,0,2,16.0,1
+LD-10362,Inbound Demo,SaaS,51-200,High,IC,5.0,2.0,14.29,0,1,29.0,1
+LD-10363,Inbound Demo,EdTech,201-1000,Medium,Director,3.0,7.0,7.94,1,2,6.0,1
+LD-10364,LinkedIn Ads,SaaS,11-50,High,Director,7.0,6.0,17.18,0,0,30.0,1
+LD-10365,Organic Search,EdTech,51-200,Medium,IC,4.0,4.0,4.48,1,1,23.0,0
+LD-10366,Cold Email,E-Commerce,1-10,Medium,Manager,2.0,4.0,20.98,0,2,23.0,0
+LD-10367,Cold Email,FinTech,201-1000,Enterprise,Director,1.0,5.0,10.37,1,3,33.0,1
+LD-10368,Organic Search,Healthcare,201-1000,Medium,Manager,2.0,4.0,12.27,1,0,20.0,1
+LD-10369,Referral,SaaS,1000+,Medium,IC,2.0,4.0,3.96,0,0,31.0,0
+LD-10370,Cold Email,Manufacturing,201-1000,Enterprise,Manager,3.0,7.0,3.87,0,1,19.0,1
+LD-10371,Organic Search,FinTech,1000+,High,Manager,3.0,3.0,11.05,0,0,38.0,0
+LD-10372,Organic Search,FinTech,11-50,Enterprise,Director,1.0,3.0,12.5,1,2,25.0,1
+LD-10373,Organic Search,E-Commerce,1000+,Medium,Manager,5.0,5.0,7.49,0,1,13.0,0
+LD-10374,Inbound Demo,EdTech,51-200,Enterprise,IC,1.0,3.0,13.33,1,3,39.0,1
+LD-10375,Inbound Demo,E-Commerce,11-50,Low,Manager,2.0,6.0,3.94,0,0,14.0,1
+LD-10376,Webinar,E-Commerce,51-200,Medium,Director,8.0,6.0,3.01,1,1,42.0,1
+LD-10377,Organic Search,E-Commerce,11-50,Medium,Director,4.0,7.0,9.63,0,0,43.0,0
+LD-10378,Organic Search,Manufacturing,11-50,High,IC,6.0,1.0,3.82,1,3,25.0,1
+LD-10379,Cold Email,Healthcare,11-50,Enterprise,Manager,5.0,5.0,2.34,0,3,21.0,1
+LD-10380,LinkedIn Ads,EdTech,1-10,High,Manager,7.0,4.0,4.75,0,2,12.0,1
+LD-10381,Webinar,EdTech,51-200,High,IC,2.0,5.0,12.23,1,2,37.0,1
+LD-10382,Cold Email,Manufacturing,201-1000,Medium,Manager,3.0,6.0,10.24,0,1,12.0,0
+LD-10383,LinkedIn Ads,Manufacturing,51-200,Medium,IC,6.0,11.0,19.66,0,3,27.0,1
+LD-10384,Organic Search,EdTech,51-200,Medium,IC,1.0,4.0,10.68,0,2,36.0,0
+LD-10385,Webinar,FinTech,11-50,Low,Director,8.0,8.0,4.06,0,2,8.0,1
+LD-10386,Cold Email,EdTech,11-50,Medium,IC,5.0,6.0,12.74,1,2,8.0,1
+LD-10387,Webinar,EdTech,11-50,Enterprise,Director,8.0,5.0,5.63,0,3,43.0,0
+LD-10388,Inbound Demo,FinTech,201-1000,High,IC,,2.0,7.39,1,1,44.0,0
+LD-10389,Referral,EdTech,1-10,High,Manager,2.0,5.0,5.71,0,1,15.0,1
+LD-10390,LinkedIn Ads,FinTech,51-200,Medium,Manager,3.0,4.0,3.63,1,0,11.0,1
+LD-10391,Inbound Demo,E-Commerce,201-1000,Medium,Director,14.0,5.0,39.39,0,1,29.0,1
+LD-10392,LinkedIn Ads,EdTech,51-200,Low,Director,8.0,5.0,5.03,1,2,26.0,1
+LD-10393,Cold Email,FinTech,201-1000,Medium,Manager,3.0,3.0,2.08,0,1,12.0,0
+LD-10394,Inbound Demo,Healthcare,11-50,Medium,Director,3.0,5.0,13.7,1,1,10.0,1
+LD-10395,Organic Search,EdTech,201-1000,Medium,IC,3.0,3.0,,0,5,26.0,0
+LD-10396,Referral,Healthcare,51-200,Low,Manager,8.0,2.0,7.98,0,1,13.0,0
+LD-10397,Organic Search,Manufacturing,201-1000,High,IC,3.0,2.0,15.0,1,0,24.0,0
+LD-10398,Organic Search,SaaS,51-200,Medium,Manager,4.0,5.0,3.27,0,0,31.0,0
+LD-10399,Organic Search,EdTech,201-1000,Medium,IC,3.0,4.0,8.9,0,4,12.0,0
+LD-10400,Organic Search,EdTech,1000+,Low,VP/C-Level,3.0,4.0,7.18,0,1,26.0,0
+LD-10401,Referral,Manufacturing,11-50,Medium,Manager,3.0,5.0,4.97,1,1,44.0,1
+LD-10402,Cold Email,SaaS,201-1000,Medium,Manager,2.0,5.0,19.69,1,0,24.0,1
+LD-10403,Inbound Demo,,201-1000,Medium,Manager,7.0,9.0,7.14,0,2,7.0,1
+LD-10404,Webinar,Healthcare,11-50,Medium,IC,2.0,2.0,13.53,1,0,33.0,0
+LD-10405,Referral,Healthcare,1000+,Low,IC,3.0,3.0,,0,1,20.0,0
+LD-10406,Organic Search,Healthcare,11-50,Enterprise,VP/C-Level,4.0,3.0,7.75,0,2,32.0,0
+LD-10407,Referral,E-Commerce,51-200,Low,Director,3.0,8.0,4.12,0,1,2.0,0
+LD-10408,Inbound Demo,E-Commerce,1-10,Medium,IC,5.0,4.0,16.03,0,1,32.0,1
+LD-10409,Webinar,Healthcare,11-50,Low,Director,4.0,7.0,7.99,0,1,31.0,1
+LD-10410,Cold Email,SaaS,201-1000,Medium,Manager,4.0,6.0,8.59,0,4,1.0,1
+LD-10411,LinkedIn Ads,Manufacturing,11-50,Medium,IC,6.0,1.0,,0,1,21.0,0
+LD-10412,Inbound Demo,FinTech,11-50,Enterprise,Manager,6.0,4.0,15.67,0,3,21.0,1
+LD-10413,Referral,SaaS,11-50,Medium,IC,6.0,4.0,3.74,1,1,25.0,1
+LD-10414,Inbound Demo,E-Commerce,51-200,High,IC,1.0,8.0,8.66,0,0,28.0,1
+LD-10415,Organic Search,Healthcare,201-1000,Low,Director,3.0,4.0,4.2,0,2,31.0,0
+LD-10416,Inbound Demo,E-Commerce,201-1000,Low,IC,5.0,5.0,6.81,1,1,41.0,1
+LD-10417,Cold Email,Manufacturing,1-10,Medium,VP/C-Level,3.0,3.0,17.0,0,1,34.0,0
+LD-10418,Inbound Demo,SaaS,51-200,Medium,Director,5.0,6.0,16.87,1,1,14.0,1
+LD-10419,Referral,FinTech,11-50,Medium,Director,5.0,3.0,7.55,0,2,43.0,0
+LD-10420,LinkedIn Ads,E-Commerce,51-200,Enterprise,Manager,4.0,10.0,10.68,0,2,22.0,0
+LD-10421,Inbound Demo,EdTech,11-50,High,VP/C-Level,4.0,5.0,10.54,0,1,39.0,1
+LD-10422,Inbound Demo,E-Commerce,11-50,Enterprise,Manager,1.0,5.0,4.21,0,3,22.0,0
+LD-10423,Inbound Demo,Healthcare,11-50,Medium,Manager,9.0,5.0,12.43,0,2,15.0,1
+LD-10424,LinkedIn Ads,E-Commerce,51-200,High,Manager,2.0,4.0,4.55,1,2,32.0,1
+LD-10425,Cold Email,Manufacturing,51-200,Medium,VP/C-Level,3.0,4.0,6.54,0,0,32.0,0
+LD-10426,Organic Search,Healthcare,11-50,High,IC,8.0,4.0,2.16,0,0,6.0,0
+LD-10427,Referral,Manufacturing,201-1000,Enterprise,Manager,1.0,4.0,13.78,0,0,4.0,1
+LD-10428,Inbound Demo,,201-1000,High,Director,4.0,5.0,15.72,1,0,34.0,1
+LD-10429,Cold Email,FinTech,11-50,Enterprise,Manager,8.0,8.0,10.93,1,2,6.0,1
+LD-10430,Webinar,FinTech,201-1000,High,VP/C-Level,9.0,5.0,8.93,0,0,21.0,1
+LD-10431,Cold Email,EdTech,201-1000,Low,Manager,3.0,7.0,6.3,1,1,21.0,1
+LD-10432,Cold Email,FinTech,1-10,High,IC,6.0,7.0,14.01,1,0,20.0,1
+LD-10433,Referral,Healthcare,51-200,Medium,Manager,2.0,1.0,22.57,0,1,21.0,0
+LD-10434,Inbound Demo,FinTech,11-50,Enterprise,Manager,2.0,5.0,5.03,0,2,42.0,1
+LD-10435,Inbound Demo,E-Commerce,51-200,High,IC,4.0,6.0,7.67,0,0,23.0,0
+LD-10436,Inbound Demo,,11-50,Low,IC,7.0,7.0,4.02,0,1,39.0,0
+LD-10437,LinkedIn Ads,E-Commerce,51-200,Low,IC,7.0,4.0,8.96,1,2,21.0,0
+LD-10438,Cold Email,Manufacturing,11-50,Low,Director,4.0,3.0,6.76,1,1,21.0,0
+LD-10439,LinkedIn Ads,EdTech,51-200,Medium,VP/C-Level,6.0,6.0,8.05,0,2,29.0,1
+LD-10440,Referral,Manufacturing,1000+,Low,Manager,3.0,2.0,14.12,0,0,11.0,0
+LD-10441,Inbound Demo,SaaS,11-50,High,IC,1.0,2.0,16.63,1,3,42.0,1
+LD-10442,Cold Email,Healthcare,201-1000,Medium,Manager,3.0,7.0,3.55,0,1,42.0,0
+LD-10443,Inbound Demo,FinTech,1000+,High,VP/C-Level,4.0,2.0,10.47,0,5,8.0,1
+LD-10444,Organic Search,Manufacturing,201-1000,Medium,Director,4.0,4.0,19.73,1,1,,1
+LD-10445,Cold Email,EdTech,1-10,Medium,IC,7.0,6.0,11.96,0,1,16.0,1
+LD-10446,Webinar,FinTech,201-1000,Low,IC,6.0,9.0,4.28,0,0,9.0,1
+LD-10447,LinkedIn Ads,E-Commerce,1-10,Enterprise,VP/C-Level,6.0,3.0,16.18,1,1,4.0,1
+LD-10448,Inbound Demo,E-Commerce,11-50,Low,VP/C-Level,7.0,6.0,12.48,0,0,36.0,1
+LD-10449,LinkedIn Ads,Healthcare,201-1000,Low,IC,4.0,2.0,11.73,0,1,9.0,1
+LD-10450,Inbound Demo,Healthcare,51-200,Low,Director,2.0,3.0,7.52,1,3,17.0,1
+LD-10451,Referral,SaaS,51-200,High,IC,3.0,7.0,11.28,0,1,44.0,0
+LD-10452,Cold Email,Healthcare,11-50,Low,IC,3.0,1.0,38.0,0,1,18.0,0
+LD-10453,Inbound Demo,Healthcare,201-1000,High,Director,4.0,4.0,1.85,0,0,2.0,1
+LD-10454,Inbound Demo,EdTech,51-200,High,Manager,6.0,4.0,6.49,1,1,11.0,1
+LD-10455,Inbound Demo,Manufacturing,11-50,High,Manager,2.0,6.0,6.94,0,1,10.0,1
+LD-10456,Webinar,EdTech,201-1000,Low,VP/C-Level,6.0,3.0,0.9,0,1,25.0,0
+LD-10457,Organic Search,SaaS,11-50,Low,Director,2.0,3.0,27.74,0,2,19.0,1
+LD-10458,Cold Email,Manufacturing,1-10,Medium,IC,2.0,9.0,4.02,0,0,4.0,1
+LD-10459,LinkedIn Ads,Healthcare,51-200,Low,Manager,6.0,5.0,3.83,1,1,13.0,0
+LD-10460,LinkedIn Ads,Healthcare,1000+,High,Director,4.0,7.0,2.62,1,0,,1
+LD-10461,Inbound Demo,Manufacturing,11-50,Medium,Manager,8.0,2.0,6.44,0,2,24.0,1
+LD-10462,Webinar,Manufacturing,11-50,Medium,VP/C-Level,3.0,6.0,11.7,1,1,19.0,1
+LD-10463,Organic Search,SaaS,1-10,Low,Director,4.0,8.0,8.52,1,1,44.0,1
+LD-10464,LinkedIn Ads,Healthcare,201-1000,Medium,IC,1.0,4.0,4.47,1,1,22.0,1
+LD-10465,Cold Email,EdTech,11-50,Low,IC,6.0,4.0,11.29,0,1,31.0,0
+LD-10466,LinkedIn Ads,E-Commerce,51-200,High,Director,1.0,4.0,8.59,0,3,26.0,1
+LD-10467,Webinar,FinTech,1000+,Low,VP/C-Level,0.0,3.0,18.34,0,2,18.0,0
+LD-10468,Inbound Demo,E-Commerce,1-10,Enterprise,IC,7.0,5.0,5.48,0,0,2.0,1
+LD-10469,LinkedIn Ads,Manufacturing,51-200,High,IC,6.0,3.0,5.12,0,4,31.0,0
+LD-10470,Organic Search,FinTech,51-200,Low,Director,4.0,7.0,14.54,0,0,38.0,0
+LD-10471,LinkedIn Ads,EdTech,201-1000,Low,IC,6.0,1.0,3.9,0,1,39.0,0
+LD-10472,Inbound Demo,EdTech,11-50,Medium,IC,1.0,5.0,2.55,0,2,35.0,0
+LD-10473,Inbound Demo,Manufacturing,11-50,Low,VP/C-Level,6.0,5.0,8.4,0,1,,1
+LD-10474,Organic Search,FinTech,1-10,Low,Director,7.0,5.0,11.94,0,1,20.0,1
+LD-10475,Organic Search,FinTech,201-1000,Enterprise,VP/C-Level,5.0,9.0,2.39,0,0,32.0,0
+LD-10476,Organic Search,E-Commerce,201-1000,High,Director,5.0,2.0,15.54,0,2,33.0,1
+LD-10477,LinkedIn Ads,,1-10,Low,Manager,4.0,4.0,2.18,0,1,28.0,1
+LD-10478,LinkedIn Ads,Healthcare,11-50,Medium,VP/C-Level,2.0,6.0,5.69,1,2,3.0,1
+LD-10479,Organic Search,EdTech,201-1000,Medium,IC,6.0,4.0,8.56,0,1,33.0,0
+LD-10480,Organic Search,EdTech,1-10,Enterprise,IC,4.0,5.0,19.43,0,1,25.0,1
+LD-10481,Inbound Demo,FinTech,11-50,Low,VP/C-Level,3.0,5.0,20.15,1,2,4.0,1
+LD-10482,LinkedIn Ads,EdTech,51-200,High,Director,4.0,5.0,9.66,0,0,24.0,1
+LD-10483,Organic Search,FinTech,11-50,High,VP/C-Level,4.0,8.0,6.39,0,4,33.0,1
+LD-10484,Inbound Demo,Healthcare,11-50,Low,IC,6.0,6.0,6.67,0,2,42.0,0
+LD-10485,Organic Search,SaaS,11-50,Low,VP/C-Level,5.0,5.0,26.11,0,1,35.0,1
+LD-10486,LinkedIn Ads,Healthcare,1-10,Medium,Manager,4.0,5.0,17.44,0,1,12.0,0
+LD-10487,Organic Search,Manufacturing,51-200,Enterprise,Director,4.0,4.0,10.98,0,1,31.0,1
+LD-10488,LinkedIn Ads,Healthcare,51-200,Medium,VP/C-Level,3.0,3.0,9.86,0,2,30.0,1
+LD-10489,LinkedIn Ads,EdTech,51-200,High,Manager,7.0,3.0,9.27,0,1,9.0,1
+LD-10490,Cold Email,SaaS,1-10,High,Director,1.0,6.0,1.76,0,1,,1
+LD-10491,LinkedIn Ads,E-Commerce,201-1000,High,Director,6.0,4.0,0.57,1,2,8.0,1
+LD-10492,LinkedIn Ads,Healthcare,1-10,Medium,Director,2.0,6.0,7.36,0,3,34.0,0
+LD-10493,Organic Search,EdTech,201-1000,Medium,VP/C-Level,7.0,5.0,3.54,0,2,33.0,0
+LD-10494,Cold Email,Manufacturing,11-50,High,Director,5.0,4.0,9.94,0,0,43.0,1
+LD-10495,LinkedIn Ads,E-Commerce,201-1000,Medium,IC,8.0,3.0,9.45,1,1,29.0,1
+LD-10496,Organic Search,SaaS,11-50,Enterprise,IC,3.0,5.0,2.5,0,5,4.0,0
+LD-10497,LinkedIn Ads,Healthcare,1-10,Low,VP/C-Level,,4.0,10.07,1,3,44.0,1
+LD-10498,Organic Search,SaaS,51-200,Low,VP/C-Level,4.0,3.0,10.45,0,0,17.0,0
+LD-10499,LinkedIn Ads,Healthcare,1-10,High,VP/C-Level,8.0,3.0,10.26,1,0,21.0,1
+LD-10500,Cold Email,SaaS,11-50,Medium,IC,8.0,7.0,5.52,0,5,39.0,1
+LD-10501,Referral,E-Commerce,51-200,Low,Manager,4.0,5.0,11.58,1,2,11.0,1
+LD-10502,Webinar,FinTech,201-1000,Low,Director,7.0,10.0,12.06,0,2,30.0,0
+LD-10503,LinkedIn Ads,FinTech,1-10,Medium,Director,2.0,7.0,11.51,0,3,34.0,1
+LD-10504,LinkedIn Ads,SaaS,201-1000,High,IC,6.0,5.0,7.11,1,0,24.0,1
+LD-10505,Cold Email,Manufacturing,201-1000,Low,Manager,5.0,5.0,21.04,1,1,33.0,0
+LD-10506,Organic Search,Manufacturing,201-1000,Low,IC,6.0,2.0,18.41,1,1,32.0,1
+LD-10507,Referral,,51-200,Medium,Manager,4.0,4.0,8.95,0,2,23.0,1
+LD-10508,LinkedIn Ads,SaaS,51-200,Enterprise,IC,6.0,6.0,5.17,0,3,5.0,0
+LD-10509,Inbound Demo,Healthcare,51-200,Medium,IC,5.0,7.0,4.73,0,0,33.0,0
+LD-10510,Inbound Demo,Manufacturing,51-200,Enterprise,IC,3.0,7.0,12.23,0,2,35.0,0
+LD-10511,Referral,E-Commerce,1000+,Enterprise,VP/C-Level,4.0,2.0,3.13,0,2,14.0,1
+LD-10512,Inbound Demo,SaaS,1-10,Medium,Director,1.0,3.0,12.79,0,2,37.0,1
+LD-10513,Organic Search,SaaS,11-50,High,VP/C-Level,4.0,8.0,2.77,0,1,10.0,0
+LD-10514,Organic Search,FinTech,1-10,High,Manager,7.0,9.0,7.98,1,1,8.0,1
+LD-10515,Inbound Demo,Manufacturing,1000+,Medium,Manager,8.0,6.0,12.17,0,0,6.0,1
+LD-10516,Organic Search,FinTech,11-50,Medium,Manager,1.0,3.0,4.88,0,0,25.0,0
+LD-10517,Cold Email,Manufacturing,51-200,High,Manager,4.0,6.0,15.36,0,2,13.0,1
+LD-10518,Inbound Demo,EdTech,201-1000,High,Manager,5.0,6.0,6.54,0,4,31.0,1
+LD-10519,Referral,Manufacturing,1000+,High,Director,3.0,5.0,8.5,0,1,29.0,0
+LD-10520,Referral,EdTech,1-10,Enterprise,Director,5.0,8.0,1.46,1,2,,1
+LD-10521,Organic Search,FinTech,201-1000,Medium,VP/C-Level,4.0,5.0,2.7,0,0,12.0,1
+LD-10522,Inbound Demo,EdTech,201-1000,High,IC,3.0,5.0,1.58,0,3,41.0,0
+LD-10523,LinkedIn Ads,FinTech,1-10,Enterprise,Manager,3.0,7.0,13.62,0,1,39.0,1
+LD-10524,Inbound Demo,FinTech,201-1000,Low,IC,7.0,4.0,,0,3,16.0,1
+LD-10525,Organic Search,FinTech,11-50,Low,IC,5.0,6.0,16.32,0,1,11.0,0
+LD-10526,Webinar,SaaS,51-200,Medium,Director,4.0,4.0,1.04,0,0,36.0,0
+LD-10527,Webinar,SaaS,51-200,Enterprise,Manager,3.0,2.0,11.24,1,2,31.0,1
+LD-10528,Cold Email,FinTech,11-50,Medium,Director,1.0,4.0,1.45,0,1,21.0,0
+LD-10529,Organic Search,SaaS,1-10,High,IC,5.0,7.0,4.47,0,0,24.0,0
+LD-10530,Cold Email,Healthcare,1-10,Low,VP/C-Level,3.0,9.0,7.89,0,1,32.0,0
+LD-10531,Cold Email,SaaS,1-10,Medium,VP/C-Level,3.0,4.0,6.18,0,5,10.0,1
+LD-10532,Organic Search,SaaS,51-200,High,Manager,4.0,7.0,10.26,0,2,44.0,1
+LD-10533,LinkedIn Ads,Manufacturing,11-50,Low,VP/C-Level,3.0,4.0,5.49,0,1,25.0,0
+LD-10534,Inbound Demo,SaaS,11-50,Enterprise,IC,2.0,3.0,7.29,1,3,6.0,1
+LD-10535,Inbound Demo,SaaS,51-200,Low,Director,7.0,6.0,3.86,0,0,43.0,1
+LD-10536,LinkedIn Ads,SaaS,51-200,Enterprise,VP/C-Level,5.0,2.0,12.59,0,1,44.0,0
+LD-10537,Inbound Demo,SaaS,51-200,Low,Director,4.0,5.0,9.18,0,3,42.0,0
+LD-10538,Inbound Demo,E-Commerce,1000+,Enterprise,Director,3.0,6.0,11.16,0,1,31.0,1
+LD-10539,Referral,EdTech,11-50,High,Manager,8.0,1.0,8.31,0,1,13.0,0
+LD-10540,Webinar,EdTech,201-1000,Low,Director,2.0,8.0,14.03,0,1,24.0,0
+LD-10541,LinkedIn Ads,E-Commerce,1-10,Low,Director,3.0,2.0,5.57,0,1,24.0,0
+LD-10542,Referral,SaaS,51-200,Low,IC,8.0,3.0,8.86,0,1,23.0,0
+LD-10543,Webinar,EdTech,1000+,Medium,IC,5.0,3.0,40.81,0,1,7.0,1
+LD-10544,Inbound Demo,SaaS,201-1000,High,Director,5.0,6.0,3.36,0,2,14.0,1
+LD-10545,Organic Search,E-Commerce,51-200,Medium,Director,5.0,6.0,16.88,1,0,21.0,1
+LD-10546,Organic Search,Healthcare,51-200,Medium,Manager,4.0,7.0,30.11,0,4,24.0,1
+LD-10547,Inbound Demo,Manufacturing,11-50,Medium,VP/C-Level,4.0,10.0,11.87,0,3,15.0,1
+LD-10548,Cold Email,FinTech,51-200,Medium,Director,6.0,8.0,0.7,0,3,33.0,0
+LD-10549,Organic Search,E-Commerce,201-1000,High,Manager,10.0,6.0,3.49,0,1,41.0,1
+LD-10550,LinkedIn Ads,,1000+,Medium,Manager,5.0,5.0,10.34,0,1,21.0,1
+LD-10551,Inbound Demo,E-Commerce,51-200,High,Manager,3.0,3.0,,0,1,28.0,0
+LD-10552,Inbound Demo,Manufacturing,1-10,Enterprise,Director,3.0,5.0,21.58,0,0,9.0,1
+LD-10553,Referral,EdTech,51-200,Medium,Manager,3.0,6.0,22.02,0,1,9.0,1
+LD-10554,Inbound Demo,Healthcare,1-10,Low,Manager,4.0,12.0,7.96,0,0,4.0,1
+LD-10555,Organic Search,Healthcare,11-50,Low,Director,1.0,4.0,8.37,0,5,44.0,1
+LD-10556,Organic Search,EdTech,11-50,Medium,Director,3.0,11.0,5.83,0,0,14.0,1
+LD-10557,LinkedIn Ads,Healthcare,51-200,Medium,Director,6.0,2.0,11.51,0,2,31.0,0
+LD-10558,LinkedIn Ads,FinTech,1-10,Enterprise,IC,2.0,1.0,4.28,1,0,28.0,0
+LD-10559,LinkedIn Ads,Healthcare,1-10,High,Director,2.0,3.0,7.74,1,2,6.0,1
+LD-10560,Inbound Demo,SaaS,1-10,Medium,Manager,1.0,5.0,4.52,1,2,8.0,1
+LD-10561,Organic Search,FinTech,201-1000,High,IC,7.0,8.0,9.88,0,2,,1
+LD-10562,Referral,,51-200,Medium,Director,5.0,4.0,16.22,0,1,36.0,1
+LD-10563,LinkedIn Ads,EdTech,1-10,High,Director,2.0,9.0,2.75,1,0,25.0,1
+LD-10564,LinkedIn Ads,EdTech,1-10,Low,Manager,4.0,7.0,7.38,1,4,16.0,1
+LD-10565,Cold Email,FinTech,51-200,High,Director,9.0,2.0,19.44,0,1,18.0,1
+LD-10566,Cold Email,Healthcare,11-50,Enterprise,Manager,1.0,7.0,23.07,1,0,35.0,1
+LD-10567,Inbound Demo,SaaS,51-200,High,IC,4.0,3.0,,0,5,9.0,1
+LD-10568,Organic Search,EdTech,11-50,Enterprise,Manager,2.0,5.0,4.69,1,1,4.0,1
+LD-10569,LinkedIn Ads,FinTech,1000+,Medium,Manager,4.0,2.0,0.45,1,4,13.0,1
+LD-10570,Organic Search,EdTech,11-50,High,Director,3.0,4.0,17.34,1,1,9.0,1
+LD-10571,Referral,Manufacturing,51-200,Medium,VP/C-Level,5.0,7.0,16.64,0,1,8.0,1
+LD-10572,LinkedIn Ads,EdTech,1-10,High,Director,6.0,8.0,9.15,0,2,21.0,1
+LD-10573,Cold Email,FinTech,1000+,Low,IC,4.0,9.0,32.14,0,1,36.0,0
+LD-10574,Referral,Manufacturing,1000+,Low,Manager,3.0,6.0,8.39,0,3,,1
+LD-10575,LinkedIn Ads,EdTech,51-200,Medium,IC,1.0,6.0,17.68,0,2,13.0,0
+LD-10576,Referral,E-Commerce,11-50,Low,Director,1.0,3.0,6.12,0,0,19.0,0
+LD-10577,LinkedIn Ads,Manufacturing,11-50,High,IC,2.0,8.0,7.17,0,1,21.0,0
+LD-10578,Referral,Manufacturing,201-1000,High,Manager,3.0,5.0,10.31,0,1,18.0,1
+LD-10579,Organic Search,SaaS,51-200,Enterprise,Director,3.0,5.0,4.57,1,0,43.0,1
+LD-10580,LinkedIn Ads,Manufacturing,11-50,Low,Director,5.0,3.0,14.73,1,1,42.0,1
+LD-10581,LinkedIn Ads,EdTech,11-50,Enterprise,IC,2.0,4.0,9.37,0,0,44.0,0
+LD-10582,Inbound Demo,FinTech,11-50,Low,Manager,0.0,6.0,1.83,0,0,19.0,0
+LD-10583,Organic Search,FinTech,201-1000,Medium,Director,7.0,8.0,17.94,0,1,35.0,0
+LD-10584,Referral,EdTech,51-200,High,Manager,6.0,8.0,4.27,0,2,33.0,1
+LD-10585,LinkedIn Ads,FinTech,51-200,Low,IC,2.0,3.0,4.61,0,0,36.0,0
+LD-10586,Inbound Demo,Healthcare,51-200,Low,VP/C-Level,5.0,9.0,7.14,1,1,8.0,1
+LD-10587,Organic Search,EdTech,11-50,Low,Manager,3.0,4.0,11.71,1,0,42.0,0
+LD-10588,Inbound Demo,E-Commerce,11-50,Medium,Manager,3.0,5.0,10.74,0,0,42.0,0
+LD-10589,Inbound Demo,Manufacturing,1-10,High,IC,3.0,5.0,21.68,1,2,36.0,1
+LD-10590,Webinar,SaaS,201-1000,Low,Manager,1.0,3.0,10.39,1,0,26.0,1
+LD-10591,Organic Search,FinTech,11-50,Low,Manager,5.0,2.0,2.54,1,1,20.0,1
+LD-10592,Organic Search,Manufacturing,11-50,Medium,IC,2.0,4.0,3.83,1,2,11.0,1
+LD-10593,LinkedIn Ads,E-Commerce,11-50,Low,Manager,,4.0,2.35,0,1,3.0,0
+LD-10594,Inbound Demo,FinTech,11-50,High,Manager,3.0,3.0,2.32,1,2,43.0,1
+LD-10595,Organic Search,FinTech,51-200,Enterprise,VP/C-Level,4.0,6.0,6.55,1,1,10.0,1
+LD-10596,Cold Email,Healthcare,11-50,High,VP/C-Level,4.0,5.0,17.14,0,1,16.0,1
+LD-10597,LinkedIn Ads,E-Commerce,1-10,Enterprise,IC,3.0,1.0,9.34,0,1,20.0,1
+LD-10598,Webinar,FinTech,201-1000,Medium,IC,5.0,6.0,12.01,0,1,30.0,0
+LD-10599,LinkedIn Ads,E-Commerce,11-50,High,Director,1.0,3.0,14.58,0,4,12.0,1
+LD-10600,LinkedIn Ads,Healthcare,11-50,Low,VP/C-Level,8.0,3.0,17.91,1,4,10.0,1
+LD-10601,Cold Email,E-Commerce,11-50,Low,VP/C-Level,8.0,6.0,4.99,0,3,15.0,1
+LD-10602,Referral,SaaS,201-1000,High,IC,4.0,4.0,16.41,1,2,15.0,1
+LD-10603,Cold Email,E-Commerce,11-50,Low,IC,4.0,8.0,15.05,1,1,3.0,1
+LD-10604,Webinar,Manufacturing,201-1000,Enterprise,IC,2.0,5.0,6.36,0,0,18.0,0
+LD-10605,Cold Email,SaaS,1000+,High,Director,3.0,4.0,4.75,0,4,25.0,1
+LD-10606,Referral,FinTech,51-200,Enterprise,Manager,4.0,4.0,7.67,1,4,20.0,1
+LD-10607,Inbound Demo,EdTech,11-50,Medium,Manager,3.0,7.0,21.29,0,2,16.0,0
+LD-10608,Cold Email,E-Commerce,201-1000,Medium,Manager,6.0,8.0,17.72,1,2,41.0,1
+LD-10609,Organic Search,EdTech,11-50,High,IC,1.0,4.0,6.31,1,0,12.0,1
+LD-10610,LinkedIn Ads,E-Commerce,11-50,Low,Manager,4.0,6.0,16.72,0,0,38.0,0
+LD-10611,LinkedIn Ads,EdTech,51-200,Medium,IC,6.0,4.0,13.29,0,1,27.0,1
+LD-10612,Webinar,E-Commerce,11-50,High,Director,4.0,3.0,11.78,1,1,29.0,1
+LD-10613,Webinar,SaaS,1-10,Enterprise,Director,2.0,0.0,20.23,1,0,13.0,1
+LD-10614,Organic Search,EdTech,11-50,High,Director,5.0,8.0,10.65,0,3,43.0,1
+LD-10615,Cold Email,Healthcare,1-10,Low,Manager,5.0,5.0,8.95,1,1,21.0,1
+LD-10616,Cold Email,SaaS,11-50,Medium,Director,1.0,7.0,1.53,0,0,23.0,0
+LD-10617,Organic Search,Healthcare,51-200,Medium,Director,1.0,5.0,14.5,0,0,11.0,1
+LD-10618,Inbound Demo,Healthcare,1000+,Low,IC,8.0,6.0,4.45,0,1,22.0,0
+LD-10619,Inbound Demo,SaaS,1-10,Medium,IC,3.0,1.0,3.92,1,2,30.0,0
+LD-10620,Cold Email,Manufacturing,51-200,Medium,Director,3.0,3.0,9.16,1,2,42.0,1
+LD-10621,LinkedIn Ads,FinTech,11-50,Low,IC,4.0,2.0,3.85,0,2,38.0,0
+LD-10622,Webinar,FinTech,1-10,Medium,IC,4.0,3.0,11.23,0,2,7.0,0
+LD-10623,LinkedIn Ads,Healthcare,11-50,Low,IC,3.0,5.0,9.99,0,4,4.0,1
+LD-10624,Webinar,EdTech,1-10,Medium,IC,3.0,6.0,9.42,1,1,42.0,0
+LD-10625,Organic Search,EdTech,11-50,Low,Manager,4.0,7.0,7.67,1,0,37.0,0
+LD-10626,Cold Email,EdTech,11-50,High,Manager,3.0,2.0,14.21,0,1,,1
+LD-10627,Inbound Demo,FinTech,11-50,Low,IC,7.0,9.0,11.26,1,3,38.0,1
+LD-10628,LinkedIn Ads,,51-200,Enterprise,Director,6.0,3.0,11.14,0,1,34.0,1
+LD-10629,Cold Email,EdTech,1-10,Low,IC,6.0,6.0,4.79,1,1,43.0,1
+LD-10630,Webinar,Healthcare,1-10,Medium,Manager,2.0,2.0,8.16,1,2,8.0,0
+LD-10631,Referral,E-Commerce,1-10,Medium,IC,2.0,4.0,4.73,0,1,37.0,0
+LD-10632,Inbound Demo,SaaS,51-200,Low,Director,2.0,7.0,8.08,1,2,17.0,1
+LD-10633,Organic Search,EdTech,11-50,Medium,VP/C-Level,6.0,8.0,5.29,0,1,25.0,0
+LD-10634,Inbound Demo,Manufacturing,51-200,High,Manager,5.0,3.0,7.94,1,0,12.0,1
+LD-10635,Inbound Demo,Healthcare,11-50,Enterprise,IC,5.0,4.0,8.16,0,1,4.0,1
+LD-10636,Cold Email,E-Commerce,1-10,Medium,IC,5.0,8.0,7.94,1,2,31.0,0
+LD-10637,Cold Email,Healthcare,1000+,Low,IC,6.0,5.0,14.41,0,2,4.0,0
+LD-10638,Cold Email,SaaS,1-10,High,VP/C-Level,3.0,4.0,12.25,0,1,21.0,1
+LD-10639,Referral,E-Commerce,1-10,Medium,IC,3.0,9.0,3.13,1,3,9.0,1
+LD-10640,Cold Email,EdTech,1-10,Low,VP/C-Level,7.0,5.0,7.37,0,2,41.0,0
+LD-10641,Cold Email,Manufacturing,1000+,High,Manager,5.0,5.0,9.4,0,1,20.0,1
+LD-10642,Inbound Demo,Manufacturing,51-200,Medium,Manager,3.0,2.0,5.12,1,0,9.0,0
+LD-10643,Organic Search,Healthcare,51-200,High,VP/C-Level,5.0,6.0,10.01,0,2,43.0,1
+LD-10644,LinkedIn Ads,Manufacturing,1000+,Medium,IC,2.0,7.0,5.57,0,0,31.0,0
+LD-10645,Referral,E-Commerce,1-10,Medium,Director,2.0,8.0,8.53,1,1,8.0,1
+LD-10646,Inbound Demo,E-Commerce,1000+,Low,IC,4.0,5.0,4.36,0,2,16.0,0
+LD-10647,LinkedIn Ads,E-Commerce,11-50,High,VP/C-Level,6.0,3.0,7.91,0,1,24.0,1
+LD-10648,Cold Email,Manufacturing,51-200,Low,Manager,1.0,2.0,12.44,1,1,35.0,0
+LD-10649,Inbound Demo,EdTech,11-50,High,IC,5.0,5.0,13.53,1,0,44.0,0
+LD-10650,Organic Search,SaaS,11-50,High,Director,3.0,8.0,8.64,0,1,37.0,1
+LD-10651,Referral,SaaS,1000+,High,IC,2.0,6.0,,0,0,1.0,1
+LD-10652,Cold Email,Healthcare,1-10,Low,IC,4.0,6.0,10.65,0,2,21.0,0
+LD-10653,Organic Search,E-Commerce,1000+,Medium,Director,4.0,4.0,13.79,0,1,3.0,1
+LD-10654,Referral,EdTech,11-50,Medium,Manager,5.0,8.0,18.35,0,1,14.0,1
+LD-10655,Organic Search,Healthcare,51-200,Medium,VP/C-Level,4.0,6.0,5.19,1,1,12.0,1
+LD-10656,Referral,E-Commerce,1000+,Enterprise,Director,,5.0,12.37,0,4,12.0,1
+LD-10657,Organic Search,Manufacturing,1-10,Medium,Director,4.0,1.0,9.93,0,1,10.0,1
+LD-10658,LinkedIn Ads,Healthcare,1000+,Enterprise,IC,1.0,1.0,12.65,1,0,18.0,1
+LD-10659,Organic Search,Healthcare,51-200,Low,IC,3.0,4.0,15.69,0,2,22.0,0
+LD-10660,Organic Search,E-Commerce,51-200,Medium,VP/C-Level,4.0,2.0,4.57,1,3,43.0,1
+LD-10661,Referral,Healthcare,1-10,Low,IC,7.0,4.0,26.2,1,1,19.0,1
+LD-10662,Inbound Demo,Manufacturing,51-200,High,Manager,5.0,7.0,8.9,0,0,2.0,1
+LD-10663,Inbound Demo,Manufacturing,51-200,Low,IC,1.0,5.0,6.9,0,2,26.0,0
+LD-10664,Organic Search,E-Commerce,11-50,Medium,IC,1.0,5.0,1.11,0,1,14.0,0
+LD-10665,Cold Email,Healthcare,1-10,High,Manager,4.0,5.0,17.61,0,1,7.0,1
+LD-10666,Cold Email,E-Commerce,11-50,Medium,Director,5.0,4.0,15.03,0,2,30.0,1
+LD-10667,Webinar,FinTech,201-1000,Low,Director,4.0,7.0,7.55,0,2,31.0,0
+LD-10668,Organic Search,Healthcare,1-10,Low,VP/C-Level,4.0,6.0,1.92,0,3,16.0,0
+LD-10669,Organic Search,FinTech,51-200,Medium,IC,4.0,8.0,9.14,1,1,10.0,1
+LD-10670,Inbound Demo,SaaS,1000+,Medium,Manager,2.0,4.0,2.85,0,3,22.0,1
+LD-10671,LinkedIn Ads,SaaS,1-10,Low,IC,4.0,8.0,16.52,0,0,,0
+LD-10672,Webinar,E-Commerce,1-10,High,Director,1.0,3.0,7.39,0,2,43.0,1
+LD-10673,Cold Email,SaaS,51-200,Low,Manager,9.0,6.0,4.28,0,1,2.0,0
+LD-10674,LinkedIn Ads,E-Commerce,1-10,Medium,Manager,4.0,4.0,10.18,1,1,8.0,1
+LD-10675,Organic Search,Healthcare,51-200,Medium,IC,4.0,2.0,11.15,1,2,36.0,1
+LD-10676,Referral,Healthcare,51-200,Low,Director,5.0,7.0,12.0,0,3,42.0,0
+LD-10677,LinkedIn Ads,EdTech,51-200,Low,Director,3.0,5.0,4.49,0,0,28.0,0
+LD-10678,Inbound Demo,E-Commerce,11-50,Low,VP/C-Level,6.0,7.0,15.61,0,3,14.0,1
+LD-10679,Organic Search,EdTech,51-200,Low,IC,5.0,5.0,7.51,1,2,10.0,1
+LD-10680,Inbound Demo,,51-200,Medium,VP/C-Level,3.0,6.0,1.45,0,0,38.0,1
+LD-10681,Inbound Demo,SaaS,11-50,Enterprise,IC,7.0,5.0,8.11,1,0,27.0,1
+LD-10682,Inbound Demo,FinTech,51-200,High,Manager,,3.0,8.04,0,0,18.0,0
+LD-10683,Organic Search,E-Commerce,201-1000,Medium,IC,1.0,3.0,7.94,0,0,20.0,0
+LD-10684,LinkedIn Ads,Manufacturing,51-200,Medium,IC,9.0,4.0,10.31,0,1,7.0,1
+LD-10685,Organic Search,SaaS,11-50,Medium,Manager,3.0,4.0,22.85,0,0,37.0,1
+LD-10686,Organic Search,SaaS,11-50,High,IC,4.0,3.0,8.27,0,3,3.0,1
+LD-10687,Webinar,Manufacturing,1-10,Low,Manager,2.0,4.0,8.95,0,1,44.0,0
+LD-10688,Cold Email,Manufacturing,11-50,Medium,Director,8.0,2.0,5.88,0,2,8.0,0
+LD-10689,LinkedIn Ads,FinTech,1-10,Medium,Director,7.0,6.0,8.26,1,3,6.0,1
+LD-10690,Organic Search,Healthcare,1000+,Low,Director,7.0,6.0,12.16,0,4,4.0,1
+LD-10691,Referral,E-Commerce,11-50,Medium,Manager,5.0,2.0,12.35,1,0,22.0,1
+LD-10692,Organic Search,FinTech,201-1000,Enterprise,IC,5.0,4.0,19.21,0,3,3.0,0
+LD-10693,Organic Search,FinTech,1-10,Enterprise,Director,1.0,3.0,1.8,0,1,12.0,0
+LD-10694,Referral,Healthcare,11-50,Low,IC,5.0,9.0,14.58,0,1,36.0,1
+LD-10695,LinkedIn Ads,E-Commerce,11-50,Medium,IC,0.0,3.0,13.26,1,0,33.0,0
+LD-10696,Cold Email,FinTech,11-50,Medium,IC,2.0,5.0,2.55,1,0,16.0,0
+LD-10697,LinkedIn Ads,Healthcare,201-1000,Medium,Director,5.0,9.0,18.96,0,2,2.0,1
+LD-10698,LinkedIn Ads,FinTech,1000+,Medium,Manager,6.0,7.0,3.02,0,1,7.0,1
+LD-10699,Organic Search,EdTech,201-1000,Low,Director,4.0,8.0,12.38,0,5,,1
+LD-10700,Organic Search,SaaS,1-10,High,Manager,3.0,3.0,1.5,1,1,21.0,1
+LD-10701,Organic Search,FinTech,201-1000,Enterprise,Manager,,5.0,4.26,1,3,38.0,0
+LD-10702,Inbound Demo,FinTech,1-10,High,Manager,1.0,6.0,12.61,0,1,22.0,1
+LD-10703,Referral,Manufacturing,1000+,High,IC,4.0,9.0,12.94,1,1,18.0,1
+LD-10704,Organic Search,Manufacturing,51-200,Medium,Manager,1.0,6.0,7.73,0,0,28.0,0
+LD-10705,LinkedIn Ads,E-Commerce,11-50,Medium,Director,2.0,2.0,20.06,0,1,37.0,0
+LD-10706,Cold Email,SaaS,1-10,Low,Manager,3.0,4.0,12.43,0,0,36.0,0
+LD-10707,Cold Email,EdTech,1-10,Medium,IC,3.0,3.0,15.86,0,1,7.0,0
+LD-10708,Organic Search,Healthcare,11-50,Low,Director,5.0,6.0,7.97,0,1,19.0,0
+LD-10709,LinkedIn Ads,Manufacturing,1000+,High,Manager,7.0,5.0,3.79,1,0,41.0,0
+LD-10710,Webinar,Healthcare,201-1000,Medium,IC,2.0,9.0,3.75,1,2,36.0,0
+LD-10711,Cold Email,Manufacturing,1000+,Medium,IC,1.0,3.0,6.81,0,0,35.0,0
+LD-10712,Cold Email,EdTech,1-10,Medium,Manager,6.0,3.0,4.4,0,1,6.0,1
+LD-10713,Referral,FinTech,51-200,Enterprise,Manager,5.0,6.0,4.18,0,0,18.0,1
+LD-10714,Cold Email,EdTech,11-50,Low,Director,4.0,4.0,2.17,0,4,37.0,0
+LD-10715,Inbound Demo,FinTech,51-200,Low,IC,4.0,5.0,7.13,0,0,6.0,1
+LD-10716,LinkedIn Ads,Healthcare,11-50,Low,Director,3.0,8.0,2.12,0,3,32.0,0
+LD-10717,Inbound Demo,FinTech,11-50,High,IC,4.0,5.0,7.02,0,0,23.0,1
+LD-10718,LinkedIn Ads,EdTech,51-200,Enterprise,Director,4.0,8.0,1.66,1,2,33.0,1
+LD-10719,Webinar,FinTech,1-10,Low,Director,3.0,3.0,6.57,0,2,30.0,0
+LD-10720,LinkedIn Ads,E-Commerce,11-50,Enterprise,Manager,9.0,3.0,12.16,0,1,5.0,1
+LD-10721,Organic Search,E-Commerce,51-200,Medium,IC,1.0,7.0,4.28,1,0,6.0,1
+LD-10722,Inbound Demo,EdTech,1-10,High,Manager,5.0,2.0,10.4,0,0,15.0,1
+LD-10723,Webinar,Manufacturing,1000+,Low,VP/C-Level,6.0,3.0,9.96,0,1,42.0,0
+LD-10724,Inbound Demo,SaaS,51-200,Medium,VP/C-Level,,5.0,5.24,0,3,42.0,1
+LD-10725,Inbound Demo,Manufacturing,201-1000,High,IC,5.0,0.0,2.03,0,0,34.0,0
+LD-10726,Organic Search,SaaS,51-200,Medium,Director,3.0,4.0,20.52,1,2,11.0,1
+LD-10727,Inbound Demo,E-Commerce,51-200,Low,Manager,5.0,7.0,14.63,1,0,42.0,1
+LD-10728,Organic Search,Healthcare,51-200,High,IC,5.0,3.0,5.21,0,3,32.0,0
+LD-10729,LinkedIn Ads,E-Commerce,201-1000,Enterprise,Director,6.0,7.0,21.69,0,1,14.0,1
+LD-10730,Organic Search,EdTech,51-200,Medium,Manager,4.0,5.0,14.17,0,1,32.0,0
+LD-10731,Inbound Demo,Manufacturing,11-50,High,Manager,4.0,4.0,12.68,1,0,20.0,1
+LD-10732,Inbound Demo,Healthcare,1-10,High,Director,4.0,6.0,2.97,1,1,22.0,1
+LD-10733,Organic Search,Manufacturing,51-200,Low,Manager,6.0,1.0,12.73,0,2,11.0,1
+LD-10734,Inbound Demo,FinTech,1-10,Enterprise,Director,5.0,8.0,17.0,0,1,29.0,1
+LD-10735,Cold Email,FinTech,11-50,Medium,Manager,6.0,7.0,9.0,1,1,13.0,1
+LD-10736,Inbound Demo,Healthcare,1-10,High,IC,3.0,5.0,10.51,1,1,41.0,1
+LD-10737,Organic Search,E-Commerce,51-200,Low,Manager,6.0,2.0,12.21,0,1,7.0,0
+LD-10738,Organic Search,EdTech,1-10,Medium,VP/C-Level,6.0,5.0,18.2,0,0,12.0,1
+LD-10739,Organic Search,EdTech,51-200,Medium,Manager,5.0,13.0,11.14,0,0,6.0,1
+LD-10740,Inbound Demo,FinTech,201-1000,Medium,IC,3.0,0.0,11.96,0,1,11.0,0
+LD-10741,Inbound Demo,FinTech,201-1000,Enterprise,Director,,4.0,10.17,0,0,30.0,1
+LD-10742,Referral,Manufacturing,11-50,Enterprise,VP/C-Level,5.0,5.0,22.09,0,1,42.0,0
+LD-10743,Inbound Demo,Healthcare,51-200,Low,VP/C-Level,6.0,5.0,,0,0,7.0,0
+LD-10744,LinkedIn Ads,FinTech,51-200,Medium,Manager,4.0,5.0,11.9,0,2,10.0,1
+LD-10745,LinkedIn Ads,Manufacturing,11-50,Medium,Manager,8.0,2.0,18.89,0,0,6.0,1
+LD-10746,Organic Search,Healthcare,51-200,Medium,Manager,4.0,3.0,6.27,0,3,36.0,0
+LD-10747,Organic Search,Manufacturing,11-50,Medium,Director,5.0,5.0,24.58,0,2,24.0,1
+LD-10748,Cold Email,Manufacturing,1000+,Enterprise,VP/C-Level,5.0,3.0,5.82,0,3,17.0,1
+LD-10749,Referral,Manufacturing,1-10,High,Director,1.0,5.0,4.33,1,1,31.0,1
+LD-10750,Organic Search,E-Commerce,201-1000,Low,Manager,2.0,2.0,12.13,0,1,4.0,1
+LD-10751,Organic Search,EdTech,51-200,Medium,IC,7.0,4.0,5.61,1,1,35.0,1
+LD-10752,Organic Search,Manufacturing,11-50,High,Manager,11.0,8.0,21.47,1,0,5.0,1
+LD-10753,LinkedIn Ads,FinTech,201-1000,Medium,IC,2.0,10.0,,1,1,26.0,1
+LD-10754,Cold Email,SaaS,1-10,Low,IC,6.0,8.0,4.46,0,1,2.0,1
+LD-10755,Organic Search,FinTech,201-1000,Medium,Manager,3.0,4.0,4.14,0,3,9.0,1
+LD-10756,Organic Search,E-Commerce,51-200,Medium,Director,8.0,9.0,3.99,1,0,28.0,1
+LD-10757,Webinar,E-Commerce,1-10,Low,VP/C-Level,4.0,5.0,1.45,0,2,26.0,0
+LD-10758,Inbound Demo,SaaS,1-10,High,Director,3.0,9.0,5.49,1,0,20.0,1
+LD-10759,LinkedIn Ads,E-Commerce,201-1000,Medium,VP/C-Level,8.0,7.0,16.55,0,2,28.0,0
+LD-10760,Cold Email,FinTech,11-50,Medium,Director,5.0,7.0,12.53,0,0,37.0,0
+LD-10761,Inbound Demo,E-Commerce,201-1000,Medium,Director,4.0,0.0,,0,0,12.0,0
+LD-10762,Inbound Demo,E-Commerce,201-1000,Enterprise,IC,6.0,10.0,11.61,0,1,43.0,1
+LD-10763,Inbound Demo,E-Commerce,51-200,Low,Director,3.0,3.0,3.16,0,3,7.0,0
+LD-10764,Referral,Healthcare,11-50,Low,IC,7.0,4.0,9.14,1,4,44.0,1
+LD-10765,Inbound Demo,Healthcare,51-200,Medium,IC,4.0,8.0,10.28,1,0,41.0,0
+LD-10766,Inbound Demo,EdTech,1000+,Medium,IC,3.0,9.0,9.87,0,1,19.0,0
+LD-10767,Inbound Demo,EdTech,1-10,Medium,Director,3.0,3.0,5.37,0,1,5.0,0
+LD-10768,Inbound Demo,EdTech,11-50,High,Director,6.0,4.0,5.22,0,3,18.0,1
+LD-10769,LinkedIn Ads,Healthcare,11-50,Low,VP/C-Level,5.0,0.0,13.28,0,0,13.0,0
+LD-10770,Organic Search,Healthcare,11-50,Low,VP/C-Level,1.0,6.0,12.75,1,0,26.0,1
+LD-10771,LinkedIn Ads,FinTech,201-1000,Medium,VP/C-Level,6.0,6.0,1.53,1,1,11.0,1
+LD-10772,LinkedIn Ads,E-Commerce,11-50,High,IC,4.0,1.0,1.5,0,1,3.0,0
+LD-10773,Referral,SaaS,51-200,Enterprise,VP/C-Level,3.0,3.0,27.97,1,3,40.0,1
+LD-10774,Inbound Demo,Healthcare,11-50,High,Director,4.0,2.0,10.5,0,2,39.0,0
+LD-10775,Referral,FinTech,1-10,Medium,VP/C-Level,3.0,5.0,9.89,1,2,23.0,1
+LD-10776,LinkedIn Ads,E-Commerce,11-50,High,IC,3.0,5.0,4.59,1,1,38.0,1
+LD-10777,Inbound Demo,Manufacturing,201-1000,High,IC,,3.0,6.88,0,2,43.0,0
+LD-10778,Cold Email,Manufacturing,51-200,Low,VP/C-Level,6.0,10.0,5.69,1,1,41.0,0
+LD-10779,Referral,Healthcare,11-50,Medium,IC,2.0,4.0,16.63,0,2,37.0,0
+LD-10780,Organic Search,SaaS,201-1000,High,Manager,3.0,6.0,16.15,0,1,2.0,1
+LD-10781,Referral,FinTech,1-10,Medium,Manager,5.0,5.0,10.61,0,0,34.0,0
+LD-10782,Organic Search,SaaS,11-50,High,IC,4.0,1.0,9.56,0,0,41.0,0
+LD-10783,LinkedIn Ads,EdTech,11-50,Medium,IC,7.0,1.0,11.83,0,0,8.0,0
+LD-10784,Webinar,Manufacturing,1000+,Medium,VP/C-Level,6.0,7.0,9.47,0,2,3.0,1
+LD-10785,Organic Search,E-Commerce,51-200,Low,VP/C-Level,3.0,11.0,13.28,0,2,16.0,1
+LD-10786,Cold Email,FinTech,51-200,High,VP/C-Level,4.0,3.0,19.97,1,1,37.0,1
+LD-10787,Organic Search,SaaS,1-10,Enterprise,IC,5.0,3.0,8.28,0,2,37.0,1
+LD-10788,Cold Email,Manufacturing,1-10,Low,IC,6.0,3.0,4.65,0,0,26.0,0
+LD-10789,LinkedIn Ads,FinTech,51-200,Medium,Manager,4.0,6.0,9.63,0,0,44.0,0
+LD-10790,Inbound Demo,SaaS,11-50,Low,Manager,6.0,12.0,5.88,0,1,8.0,1
+LD-10791,Organic Search,,1000+,Low,IC,2.0,4.0,2.57,1,2,39.0,0
+LD-10792,Organic Search,FinTech,201-1000,Enterprise,Director,3.0,6.0,3.75,0,0,39.0,0
+LD-10793,Inbound Demo,E-Commerce,11-50,Medium,VP/C-Level,2.0,5.0,18.27,0,1,42.0,1
+LD-10794,Inbound Demo,Manufacturing,201-1000,Medium,Manager,3.0,9.0,9.28,0,2,13.0,1
+LD-10795,Organic Search,FinTech,1000+,Medium,Manager,8.0,6.0,6.84,0,0,29.0,0
+LD-10796,Inbound Demo,EdTech,11-50,Enterprise,Manager,5.0,10.0,10.23,0,3,13.0,1
+LD-10797,Inbound Demo,SaaS,51-200,Medium,IC,,7.0,6.21,0,2,22.0,0
+LD-10798,Cold Email,SaaS,1000+,High,IC,4.0,6.0,18.62,0,0,43.0,0
+LD-10799,Cold Email,SaaS,11-50,Medium,Manager,10.0,3.0,27.79,1,5,23.0,1
+LD-10800,Cold Email,Manufacturing,201-1000,Low,Manager,10.0,6.0,6.45,0,2,34.0,0
+LD-10801,Organic Search,E-Commerce,1-10,High,Manager,4.0,7.0,8.01,0,0,21.0,1
+LD-10802,Referral,EdTech,51-200,Low,VP/C-Level,8.0,3.0,11.12,0,0,1.0,1
+LD-10803,LinkedIn Ads,SaaS,201-1000,High,IC,3.0,5.0,3.43,0,0,7.0,0
+LD-10804,Inbound Demo,SaaS,51-200,Medium,IC,3.0,4.0,1.73,1,6,30.0,1
+LD-10805,Inbound Demo,Manufacturing,51-200,High,IC,3.0,6.0,17.35,0,0,14.0,1
+LD-10806,Cold Email,SaaS,51-200,High,IC,6.0,8.0,6.73,0,3,14.0,0
+LD-10807,Inbound Demo,SaaS,1-10,High,Manager,7.0,5.0,6.33,0,1,4.0,1
+LD-10808,LinkedIn Ads,E-Commerce,11-50,Low,Director,6.0,5.0,11.61,0,2,37.0,0
+LD-10809,Webinar,E-Commerce,11-50,High,VP/C-Level,8.0,8.0,4.64,0,1,4.0,1
+LD-10810,Inbound Demo,FinTech,51-200,Enterprise,Director,6.0,4.0,6.23,0,2,24.0,1
+LD-10811,Inbound Demo,Healthcare,11-50,Low,Manager,1.0,5.0,3.48,0,5,14.0,1
+LD-10812,Webinar,EdTech,11-50,Medium,IC,9.0,7.0,2.04,0,2,40.0,1
+LD-10813,LinkedIn Ads,Healthcare,201-1000,High,Manager,6.0,7.0,6.16,0,0,30.0,0
+LD-10814,Inbound Demo,Healthcare,11-50,Low,Manager,6.0,4.0,4.6,0,0,4.0,1
+LD-10815,Referral,SaaS,11-50,High,VP/C-Level,5.0,5.0,4.16,0,0,28.0,1
+LD-10816,Referral,Healthcare,11-50,High,Manager,3.0,3.0,8.92,1,1,8.0,1
+LD-10817,LinkedIn Ads,EdTech,1-10,Low,IC,3.0,2.0,14.21,0,1,25.0,0
+LD-10818,LinkedIn Ads,E-Commerce,51-200,Medium,IC,6.0,3.0,14.37,0,0,11.0,1
+LD-10819,Organic Search,Manufacturing,11-50,Medium,IC,4.0,1.0,14.01,0,2,33.0,0
+LD-10820,Inbound Demo,SaaS,1-10,Medium,VP/C-Level,5.0,4.0,5.12,0,1,21.0,1
+LD-10821,LinkedIn Ads,SaaS,1000+,Enterprise,IC,8.0,10.0,,1,1,19.0,1
+LD-10822,Organic Search,E-Commerce,201-1000,Low,IC,2.0,3.0,5.97,0,1,39.0,0
+LD-10823,Cold Email,FinTech,51-200,Medium,IC,3.0,3.0,5.17,0,0,20.0,0
+LD-10824,Referral,E-Commerce,201-1000,High,Director,4.0,3.0,5.41,0,2,11.0,1
+LD-10825,Inbound Demo,Manufacturing,1000+,Low,Manager,5.0,6.0,3.9,1,2,23.0,1
+LD-10826,LinkedIn Ads,Healthcare,11-50,High,Director,3.0,6.0,10.31,1,1,36.0,0
+LD-10827,Organic Search,E-Commerce,51-200,Low,Manager,4.0,5.0,16.78,0,2,3.0,1
+LD-10828,Referral,EdTech,51-200,Medium,IC,6.0,6.0,5.87,0,0,13.0,1
+LD-10829,Organic Search,SaaS,11-50,Low,VP/C-Level,2.0,5.0,5.43,0,1,26.0,0
+LD-10830,LinkedIn Ads,Manufacturing,11-50,High,IC,3.0,0.0,1.68,1,2,11.0,1
+LD-10831,LinkedIn Ads,FinTech,1-10,High,IC,7.0,5.0,12.67,1,1,34.0,0
+LD-10832,Organic Search,EdTech,51-200,High,Manager,2.0,9.0,1.35,0,1,3.0,1
+LD-10833,Cold Email,E-Commerce,201-1000,Enterprise,IC,2.0,3.0,9.2,0,2,12.0,0
+LD-10834,Cold Email,SaaS,201-1000,High,IC,1.0,4.0,4.81,0,2,26.0,0
+LD-10835,LinkedIn Ads,EdTech,11-50,High,Director,2.0,7.0,7.28,0,3,38.0,1
+LD-10836,Cold Email,FinTech,11-50,Medium,Manager,3.0,5.0,9.55,1,0,16.0,0
+LD-10837,Webinar,E-Commerce,11-50,Enterprise,IC,4.0,5.0,9.17,0,3,12.0,1
+LD-10838,Organic Search,Manufacturing,51-200,High,Manager,5.0,4.0,15.55,0,1,41.0,0
+LD-10839,LinkedIn Ads,,1000+,Enterprise,Director,7.0,5.0,1.42,1,1,23.0,1
+LD-10840,Inbound Demo,Manufacturing,201-1000,Low,IC,6.0,4.0,14.41,1,3,9.0,1
+LD-10841,Cold Email,Healthcare,1000+,Medium,IC,3.0,6.0,9.81,0,2,39.0,0
+LD-10842,LinkedIn Ads,E-Commerce,201-1000,High,Manager,5.0,4.0,16.55,0,2,2.0,1
+LD-10843,Organic Search,FinTech,1000+,Low,Manager,4.0,3.0,8.78,1,0,33.0,0
+LD-10844,Inbound Demo,Manufacturing,11-50,Low,VP/C-Level,2.0,5.0,2.78,0,1,40.0,0
+LD-10845,Referral,Healthcare,1-10,Enterprise,Manager,3.0,3.0,7.97,1,4,26.0,1
+LD-10846,Organic Search,EdTech,1-10,Medium,IC,2.0,3.0,12.43,0,1,41.0,0
+LD-10847,Cold Email,Healthcare,11-50,Low,Manager,5.0,8.0,13.84,1,1,28.0,0
+LD-10848,Inbound Demo,EdTech,11-50,Medium,Director,1.0,3.0,8.16,0,2,27.0,1
+LD-10849,Webinar,FinTech,1-10,Medium,IC,4.0,9.0,7.5,0,2,5.0,1
+LD-10850,Inbound Demo,EdTech,1000+,High,Manager,3.0,4.0,9.7,1,3,8.0,1
+LD-10851,Inbound Demo,SaaS,1-10,Enterprise,IC,2.0,6.0,15.25,0,0,31.0,1
+LD-10852,Referral,SaaS,1000+,Enterprise,VP/C-Level,,5.0,6.26,0,0,30.0,1
+LD-10853,Referral,Healthcare,201-1000,High,Director,6.0,9.0,11.17,0,3,27.0,1
+LD-10854,Inbound Demo,Healthcare,51-200,High,Manager,5.0,2.0,23.29,0,1,10.0,1
+LD-10855,LinkedIn Ads,EdTech,51-200,Medium,VP/C-Level,4.0,2.0,32.52,0,1,4.0,1
+LD-10856,Cold Email,Healthcare,11-50,Enterprise,VP/C-Level,4.0,1.0,15.2,0,2,4.0,1
+LD-10857,Referral,SaaS,51-200,Low,IC,3.0,3.0,7.35,0,1,6.0,1
+LD-10858,Organic Search,FinTech,1-10,Low,Manager,4.0,5.0,3.43,0,2,10.0,0
+LD-10859,LinkedIn Ads,Healthcare,1000+,Enterprise,Manager,3.0,5.0,10.8,0,2,43.0,0
+LD-10860,Cold Email,E-Commerce,11-50,Enterprise,IC,4.0,5.0,20.22,1,2,35.0,1
+LD-10861,Cold Email,E-Commerce,11-50,Medium,Manager,2.0,5.0,8.17,0,1,8.0,0
+LD-10862,Cold Email,FinTech,51-200,High,IC,,3.0,16.29,1,1,14.0,0
+LD-10863,LinkedIn Ads,E-Commerce,51-200,Medium,VP/C-Level,4.0,6.0,15.5,0,2,40.0,1
+LD-10864,Inbound Demo,E-Commerce,11-50,Medium,Manager,6.0,7.0,8.76,0,1,20.0,1
+LD-10865,Referral,EdTech,51-200,Medium,Director,12.0,5.0,14.66,0,1,13.0,1
+LD-10866,Referral,E-Commerce,1-10,Low,Manager,2.0,10.0,3.73,0,2,15.0,1
+LD-10867,Cold Email,EdTech,51-200,Medium,IC,4.0,9.0,7.61,0,1,18.0,1
+LD-10868,Inbound Demo,FinTech,11-50,Medium,VP/C-Level,2.0,6.0,11.59,1,3,24.0,1
+LD-10869,Inbound Demo,EdTech,11-50,Medium,IC,0.0,5.0,8.63,0,0,25.0,0
+LD-10870,Cold Email,SaaS,1-10,Low,IC,4.0,10.0,4.03,0,0,24.0,0
+LD-10871,Inbound Demo,SaaS,11-50,Enterprise,Manager,4.0,5.0,14.67,1,0,28.0,1
+LD-10872,Webinar,Manufacturing,11-50,High,Director,6.0,3.0,11.5,0,1,14.0,1
+LD-10873,Organic Search,Healthcare,11-50,Enterprise,Manager,1.0,3.0,9.77,1,0,22.0,0
+LD-10874,Cold Email,E-Commerce,1-10,Low,IC,4.0,6.0,18.4,0,1,37.0,0
+LD-10875,Referral,E-Commerce,1-10,High,Manager,5.0,5.0,14.85,0,3,16.0,1
+LD-10876,Organic Search,EdTech,51-200,High,IC,3.0,7.0,0.97,0,1,44.0,0
+LD-10877,Organic Search,FinTech,1-10,Medium,IC,1.0,3.0,9.88,0,1,22.0,0
+LD-10878,LinkedIn Ads,FinTech,51-200,Low,Manager,4.0,4.0,9.68,0,3,17.0,1
+LD-10879,LinkedIn Ads,SaaS,1000+,Medium,IC,4.0,3.0,6.9,1,1,31.0,0
+LD-10880,Organic Search,Manufacturing,11-50,Medium,IC,6.0,5.0,1.43,0,2,18.0,0
+LD-10881,LinkedIn Ads,FinTech,1000+,Medium,Director,3.0,6.0,4.98,1,0,18.0,1
+LD-10882,Webinar,E-Commerce,1-10,Medium,Director,3.0,5.0,1.12,0,1,17.0,1
+LD-10883,LinkedIn Ads,Healthcare,1-10,Medium,IC,4.0,4.0,28.12,0,2,24.0,1
+LD-10884,Inbound Demo,SaaS,51-200,High,Manager,2.0,5.0,8.65,0,1,2.0,1
+LD-10885,Organic Search,Healthcare,201-1000,Low,IC,3.0,6.0,11.99,1,2,17.0,1
+LD-10886,Organic Search,SaaS,201-1000,Medium,VP/C-Level,7.0,3.0,3.98,0,2,34.0,1
+LD-10887,Inbound Demo,FinTech,1-10,High,IC,4.0,5.0,1.59,1,0,15.0,0
+LD-10888,Inbound Demo,SaaS,201-1000,Low,IC,5.0,7.0,6.56,0,0,24.0,0
+LD-10889,Cold Email,EdTech,11-50,Low,Manager,1.0,5.0,5.93,1,0,14.0,0
+LD-10890,Organic Search,E-Commerce,11-50,Low,IC,9.0,9.0,10.22,1,2,42.0,1
+LD-10891,Webinar,Manufacturing,1-10,Low,IC,2.0,7.0,6.77,1,1,10.0,1
+LD-10892,Organic Search,Healthcare,1000+,Medium,IC,3.0,4.0,31.83,0,0,35.0,0
+LD-10893,Inbound Demo,FinTech,1-10,Low,Director,2.0,5.0,,0,2,34.0,1
+LD-10894,Cold Email,E-Commerce,201-1000,Medium,Manager,5.0,3.0,21.26,1,5,18.0,1
+LD-10895,Referral,,51-200,Enterprise,Director,5.0,7.0,8.69,0,1,44.0,1
+LD-10896,Organic Search,E-Commerce,51-200,Enterprise,Director,1.0,2.0,10.09,0,0,44.0,1
+LD-10897,Inbound Demo,SaaS,51-200,Low,Manager,7.0,4.0,20.09,1,2,2.0,1
+LD-10898,Inbound Demo,FinTech,201-1000,Medium,VP/C-Level,2.0,6.0,,0,2,26.0,1
+LD-10899,LinkedIn Ads,Manufacturing,1-10,Medium,Director,2.0,3.0,11.6,0,0,9.0,0
+LD-10900,LinkedIn Ads,E-Commerce,1-10,High,Director,,5.0,6.77,1,2,44.0,1
+LD-10901,Organic Search,Manufacturing,51-200,High,Director,5.0,5.0,12.02,0,1,43.0,1
+LD-10902,Inbound Demo,E-Commerce,11-50,Low,Manager,,7.0,3.08,0,1,19.0,0
+LD-10903,LinkedIn Ads,SaaS,1-10,Low,IC,1.0,0.0,5.72,0,0,16.0,0
+LD-10904,Webinar,Manufacturing,1-10,Medium,Manager,7.0,2.0,10.23,1,1,37.0,1
+LD-10905,LinkedIn Ads,EdTech,11-50,Enterprise,IC,5.0,3.0,,0,0,18.0,0
+LD-10906,LinkedIn Ads,EdTech,1-10,Enterprise,Manager,1.0,4.0,13.8,1,2,33.0,1
+LD-10907,Inbound Demo,Manufacturing,1-10,Low,IC,3.0,3.0,3.58,0,1,30.0,0
+LD-10908,Organic Search,,1000+,Medium,IC,7.0,4.0,9.97,1,4,13.0,1
+LD-10909,Organic Search,Manufacturing,11-50,Low,VP/C-Level,2.0,7.0,2.38,0,2,16.0,1
+LD-10910,Cold Email,FinTech,1000+,High,Director,5.0,2.0,7.04,0,1,42.0,0
+LD-10911,Referral,Manufacturing,1000+,Enterprise,Manager,4.0,3.0,8.88,1,1,22.0,1
+LD-10912,Referral,FinTech,1-10,Medium,Manager,2.0,5.0,8.01,0,1,19.0,1
+LD-10913,Webinar,E-Commerce,51-200,Low,Manager,1.0,4.0,22.92,1,6,40.0,1
+LD-10914,Webinar,EdTech,51-200,Medium,VP/C-Level,6.0,6.0,8.93,0,1,26.0,1
+LD-10915,Webinar,SaaS,51-200,Medium,Director,1.0,2.0,12.59,0,0,25.0,0
+LD-10916,Inbound Demo,SaaS,1-10,High,Manager,3.0,8.0,10.26,0,1,18.0,1
+LD-10917,Inbound Demo,Manufacturing,1-10,Medium,Manager,4.0,4.0,8.55,1,1,30.0,1
+LD-10918,Organic Search,SaaS,1-10,Enterprise,Manager,6.0,2.0,12.01,0,0,2.0,0
+LD-10919,LinkedIn Ads,E-Commerce,51-200,Medium,Director,4.0,3.0,9.66,1,0,10.0,1
+LD-10920,Inbound Demo,Manufacturing,1000+,Low,VP/C-Level,7.0,0.0,9.12,0,0,37.0,0
+LD-10921,Referral,E-Commerce,51-200,Medium,Manager,2.0,6.0,7.49,0,0,12.0,1
+LD-10922,LinkedIn Ads,Healthcare,51-200,Low,Manager,7.0,9.0,6.4,1,1,44.0,1
+LD-10923,LinkedIn Ads,Healthcare,1000+,Medium,Manager,4.0,4.0,5.78,1,2,40.0,0
+LD-10924,Inbound Demo,E-Commerce,51-200,High,Manager,7.0,3.0,9.13,0,1,17.0,1
+LD-10925,Organic Search,,1-10,Low,VP/C-Level,3.0,10.0,8.71,0,0,41.0,0
+LD-10926,Inbound Demo,E-Commerce,201-1000,Low,Director,5.0,6.0,19.72,0,2,32.0,1
+LD-10927,Referral,SaaS,11-50,Low,Manager,3.0,4.0,2.81,0,1,36.0,0
+LD-10928,LinkedIn Ads,E-Commerce,1-10,Low,Manager,4.0,6.0,24.01,1,0,21.0,0
+LD-10929,Cold Email,EdTech,51-200,Enterprise,Manager,3.0,7.0,3.66,0,0,6.0,1
+LD-10930,Organic Search,EdTech,1000+,Enterprise,IC,0.0,6.0,8.49,0,2,25.0,0
+LD-10931,Organic Search,SaaS,11-50,Low,Manager,2.0,7.0,11.11,1,0,37.0,0
+LD-10932,Organic Search,EdTech,51-200,High,Director,4.0,9.0,4.32,1,0,4.0,1
+LD-10933,Cold Email,EdTech,1-10,High,Director,4.0,10.0,3.59,0,0,1.0,1
+LD-10934,Cold Email,FinTech,1-10,Enterprise,IC,5.0,3.0,7.86,1,3,37.0,0
+LD-10935,Inbound Demo,Manufacturing,1-10,Medium,Director,4.0,3.0,12.79,0,0,27.0,0
+LD-10936,Webinar,E-Commerce,51-200,Medium,Director,7.0,4.0,,0,0,23.0,0
+LD-10937,Inbound Demo,Healthcare,201-1000,Medium,IC,5.0,5.0,3.18,1,3,30.0,1
+LD-10938,Referral,EdTech,1-10,Enterprise,Director,6.0,5.0,7.64,0,2,31.0,1
+LD-10939,Inbound Demo,E-Commerce,11-50,High,Manager,5.0,5.0,2.06,1,1,19.0,1
+LD-10940,Organic Search,E-Commerce,1-10,Medium,Director,6.0,3.0,4.4,0,2,27.0,1
+LD-10941,Referral,FinTech,1-10,Low,IC,6.0,3.0,17.58,1,3,22.0,1
+LD-10942,Inbound Demo,Manufacturing,51-200,High,IC,4.0,4.0,10.71,0,0,10.0,1
+LD-10943,Organic Search,Manufacturing,51-200,Enterprise,Manager,7.0,7.0,4.68,0,3,33.0,0
+LD-10944,Organic Search,SaaS,51-200,Medium,IC,4.0,2.0,16.57,1,2,17.0,1
+LD-10945,Organic Search,EdTech,11-50,High,Manager,7.0,9.0,5.2,1,0,40.0,1
+LD-10946,Cold Email,SaaS,51-200,Medium,Director,3.0,3.0,8.36,1,0,18.0,1
+LD-10947,Referral,Healthcare,1-10,Medium,IC,3.0,7.0,1.69,0,3,9.0,1
+LD-10948,Referral,Manufacturing,1-10,Medium,Manager,3.0,7.0,4.7,0,2,37.0,1
+LD-10949,Organic Search,FinTech,1000+,High,VP/C-Level,7.0,5.0,10.08,0,0,7.0,1
+LD-10950,LinkedIn Ads,Healthcare,201-1000,Enterprise,Manager,3.0,4.0,9.77,0,2,44.0,1
+LD-10951,Organic Search,FinTech,1000+,Medium,Manager,3.0,5.0,6.39,0,1,28.0,0
+LD-10952,Organic Search,EdTech,1000+,Medium,Manager,4.0,6.0,7.81,1,3,22.0,1
+LD-10953,Inbound Demo,Healthcare,51-200,Medium,IC,9.0,3.0,13.4,0,0,11.0,0
+LD-10954,Webinar,E-Commerce,1000+,Low,IC,4.0,3.0,7.4,0,0,9.0,0
+LD-10955,Referral,Manufacturing,11-50,Medium,Director,6.0,2.0,11.12,1,2,9.0,1
+LD-10956,Cold Email,E-Commerce,1-10,Low,Manager,5.0,4.0,5.66,1,2,37.0,0
+LD-10957,LinkedIn Ads,EdTech,1-10,Medium,IC,1.0,4.0,8.28,0,0,9.0,0
+LD-10958,LinkedIn Ads,SaaS,1-10,Low,IC,4.0,7.0,1.58,1,2,2.0,0
+LD-10959,LinkedIn Ads,FinTech,1-10,Medium,VP/C-Level,3.0,7.0,5.97,1,0,9.0,1
+LD-10960,LinkedIn Ads,Manufacturing,11-50,High,IC,2.0,8.0,8.92,0,0,27.0,1
+LD-10961,Organic Search,Manufacturing,51-200,Low,Director,0.0,5.0,,1,1,21.0,1
+LD-10962,Inbound Demo,E-Commerce,201-1000,High,Manager,3.0,7.0,5.66,1,1,17.0,1
+LD-10963,Inbound Demo,Healthcare,51-200,Enterprise,Manager,4.0,5.0,,1,2,43.0,0
+LD-10964,Webinar,FinTech,1-10,Medium,IC,5.0,9.0,9.12,0,4,16.0,1
+LD-10965,LinkedIn Ads,Manufacturing,201-1000,Low,IC,5.0,3.0,7.79,0,1,37.0,0
+LD-10966,Webinar,EdTech,11-50,Medium,Manager,4.0,8.0,10.43,1,2,6.0,1
+LD-10967,Inbound Demo,FinTech,1-10,Medium,Director,8.0,6.0,5.08,0,1,24.0,1
+LD-10968,LinkedIn Ads,E-Commerce,11-50,Medium,IC,6.0,5.0,12.13,0,1,6.0,1
+LD-10969,Inbound Demo,E-Commerce,11-50,Low,Manager,6.0,9.0,3.53,0,1,4.0,1
+LD-10970,Organic Search,Healthcare,11-50,Medium,Manager,3.0,4.0,2.57,1,0,30.0,0
+LD-10971,Inbound Demo,Manufacturing,201-1000,Medium,IC,3.0,7.0,17.67,0,0,30.0,0
+LD-10972,Inbound Demo,SaaS,201-1000,Medium,Manager,5.0,6.0,3.7,1,3,,1
+LD-10973,Referral,FinTech,51-200,High,IC,8.0,7.0,9.17,0,4,20.0,1
+LD-10974,Organic Search,SaaS,1-10,Low,Manager,1.0,7.0,6.85,1,1,12.0,0
+LD-10975,LinkedIn Ads,EdTech,201-1000,Medium,IC,4.0,3.0,17.93,0,1,35.0,1
+LD-10976,LinkedIn Ads,E-Commerce,51-200,High,Manager,8.0,7.0,12.42,1,3,9.0,1
+LD-10977,Organic Search,Manufacturing,1-10,Medium,Manager,4.0,2.0,2.64,1,4,22.0,1
+LD-10978,LinkedIn Ads,E-Commerce,51-200,High,Manager,3.0,7.0,21.17,0,5,42.0,1
+LD-10979,Inbound Demo,SaaS,51-200,Medium,Manager,3.0,5.0,15.17,0,0,30.0,1
+LD-10980,Webinar,Healthcare,11-50,Medium,VP/C-Level,3.0,6.0,6.29,1,0,38.0,1
+LD-10981,Cold Email,SaaS,1-10,Enterprise,Manager,5.0,4.0,3.5,1,3,9.0,0
+LD-10982,Cold Email,EdTech,51-200,Medium,Director,1.0,4.0,9.59,0,2,2.0,1
+LD-10983,LinkedIn Ads,EdTech,1-10,Low,IC,4.0,6.0,9.94,0,2,37.0,0
+LD-10984,Inbound Demo,Manufacturing,1-10,Enterprise,Manager,2.0,4.0,1.83,1,2,25.0,1
+LD-10985,Webinar,Healthcare,1-10,High,IC,4.0,9.0,9.15,1,2,35.0,1
+LD-10986,Organic Search,FinTech,1000+,High,Manager,5.0,5.0,14.41,0,2,38.0,1
+LD-10987,Inbound Demo,SaaS,11-50,Low,Director,12.0,3.0,8.83,0,1,17.0,1
+LD-10988,Organic Search,Healthcare,11-50,Low,Director,4.0,3.0,7.91,0,0,5.0,0
+LD-10989,Cold Email,Healthcare,11-50,High,Manager,8.0,3.0,7.29,1,0,43.0,1
+LD-10990,LinkedIn Ads,EdTech,201-1000,Low,Director,6.0,3.0,4.64,1,2,14.0,1
+LD-10991,Cold Email,EdTech,51-200,Low,IC,3.0,2.0,16.22,0,1,8.0,0
+LD-10992,Cold Email,SaaS,1000+,High,IC,5.0,10.0,6.53,0,3,26.0,1
+LD-10993,Inbound Demo,FinTech,11-50,Medium,Director,6.0,5.0,9.59,0,2,1.0,1
+LD-10994,Webinar,E-Commerce,1-10,Low,IC,4.0,6.0,2.99,0,1,3.0,0
+LD-10995,Organic Search,Healthcare,51-200,Low,IC,3.0,9.0,7.73,1,2,34.0,0
+LD-10996,LinkedIn Ads,SaaS,11-50,Medium,VP/C-Level,5.0,6.0,11.46,1,0,4.0,1
+LD-10997,Inbound Demo,Manufacturing,201-1000,High,VP/C-Level,2.0,4.0,6.43,0,2,27.0,0
+LD-10998,Webinar,EdTech,201-1000,Enterprise,Manager,4.0,7.0,6.56,0,0,20.0,0
+LD-10999,Organic Search,E-Commerce,11-50,Low,Manager,2.0,4.0,8.27,0,2,5.0,1
+LD-11000,Inbound Demo,FinTech,1000+,Low,Director,3.0,7.0,11.18,1,1,42.0,1
+LD-11001,Organic Search,Manufacturing,51-200,Medium,IC,4.0,6.0,9.11,0,0,8.0,1
+LD-11002,Inbound Demo,SaaS,11-50,Medium,Manager,4.0,5.0,25.88,0,3,29.0,1
+LD-11003,Inbound Demo,Healthcare,51-200,Medium,Manager,2.0,2.0,17.68,1,0,6.0,1
+LD-11004,LinkedIn Ads,EdTech,1-10,Enterprise,VP/C-Level,3.0,9.0,5.59,0,1,26.0,1
+LD-11005,Organic Search,Manufacturing,201-1000,Medium,VP/C-Level,5.0,6.0,15.68,1,1,8.0,1
+LD-11006,Webinar,FinTech,1-10,Medium,Director,,10.0,1.8,0,2,40.0,0
+LD-11007,Organic Search,E-Commerce,11-50,Enterprise,IC,5.0,8.0,6.83,0,2,21.0,0
+LD-11008,Cold Email,FinTech,51-200,Low,Manager,1.0,5.0,2.46,1,3,1.0,1
+LD-11009,LinkedIn Ads,SaaS,1-10,Enterprise,IC,6.0,2.0,11.97,1,1,3.0,1
+LD-11010,LinkedIn Ads,Healthcare,1-10,Medium,VP/C-Level,5.0,2.0,6.43,1,3,24.0,1
+LD-11011,LinkedIn Ads,Manufacturing,51-200,Medium,IC,4.0,7.0,3.34,0,0,23.0,0
+LD-11012,LinkedIn Ads,EdTech,1-10,Enterprise,IC,2.0,8.0,13.54,0,0,15.0,0
+LD-11013,Webinar,Healthcare,11-50,Medium,Director,6.0,3.0,3.71,0,1,27.0,0
+LD-11014,Organic Search,FinTech,11-50,Medium,Manager,4.0,7.0,12.74,0,1,36.0,0
+LD-11015,Inbound Demo,SaaS,11-50,Medium,Director,5.0,6.0,9.78,0,0,33.0,1
+LD-11016,Cold Email,FinTech,1-10,High,IC,5.0,4.0,7.26,0,0,33.0,0
+LD-11017,Referral,SaaS,201-1000,Medium,Director,4.0,4.0,14.66,0,1,42.0,0
+LD-11018,Inbound Demo,FinTech,1000+,Low,IC,5.0,6.0,4.27,0,2,10.0,0
+LD-11019,Organic Search,EdTech,1-10,High,IC,,9.0,2.06,0,1,4.0,0
+LD-11020,Referral,SaaS,1000+,High,Manager,3.0,7.0,3.53,0,4,6.0,1
+LD-11021,Cold Email,SaaS,51-200,Medium,IC,4.0,4.0,25.68,1,1,2.0,1
+LD-11022,Webinar,E-Commerce,51-200,Low,Manager,3.0,6.0,4.68,1,1,13.0,1
+LD-11023,LinkedIn Ads,FinTech,51-200,Medium,IC,6.0,3.0,6.18,0,0,7.0,0
+LD-11024,LinkedIn Ads,Healthcare,51-200,Low,IC,1.0,9.0,20.1,0,2,41.0,0
+LD-11025,Organic Search,SaaS,201-1000,Low,Director,5.0,5.0,6.19,1,2,15.0,1
+LD-11026,Webinar,FinTech,51-200,Medium,IC,3.0,5.0,12.18,0,4,10.0,0
+LD-11027,Organic Search,Healthcare,51-200,Low,Director,6.0,7.0,21.5,1,2,,1
+LD-11028,Cold Email,EdTech,11-50,Medium,Director,4.0,3.0,10.97,0,1,19.0,1
+LD-11029,Organic Search,Healthcare,1-10,High,IC,8.0,5.0,8.13,0,2,1.0,1
+LD-11030,LinkedIn Ads,E-Commerce,51-200,Medium,Director,4.0,5.0,13.82,0,1,,1
+LD-11031,Cold Email,E-Commerce,1-10,Enterprise,IC,,2.0,1.28,1,1,31.0,0
+LD-11032,LinkedIn Ads,FinTech,11-50,Enterprise,Manager,7.0,3.0,6.13,0,2,37.0,1
+LD-11033,Referral,FinTech,1-10,Medium,IC,2.0,3.0,17.86,0,1,43.0,0
+LD-11034,Organic Search,Healthcare,1-10,Enterprise,Director,2.0,5.0,4.73,0,0,39.0,0
+LD-11035,LinkedIn Ads,SaaS,51-200,Enterprise,Manager,3.0,7.0,0.75,0,0,11.0,1
+LD-11036,Organic Search,,51-200,Medium,Manager,6.0,3.0,9.08,1,2,34.0,1
+LD-11037,Organic Search,E-Commerce,11-50,High,VP/C-Level,5.0,5.0,12.27,0,1,1.0,1
+LD-11038,Organic Search,FinTech,1-10,Low,Manager,4.0,4.0,6.71,0,1,16.0,1
+LD-11039,Inbound Demo,Healthcare,11-50,High,VP/C-Level,2.0,2.0,12.37,0,3,34.0,1
+LD-11040,Inbound Demo,FinTech,11-50,Medium,Director,2.0,4.0,9.83,0,0,31.0,0
+LD-11041,Cold Email,E-Commerce,51-200,Low,VP/C-Level,2.0,4.0,38.12,1,1,34.0,1
+LD-11042,LinkedIn Ads,EdTech,51-200,Medium,VP/C-Level,4.0,0.0,13.98,1,1,34.0,1
+LD-11043,Cold Email,SaaS,51-200,Enterprise,VP/C-Level,7.0,6.0,9.83,0,0,2.0,1
+LD-11044,Inbound Demo,Healthcare,51-200,Medium,IC,2.0,3.0,1.58,0,0,26.0,0
+LD-11045,Organic Search,SaaS,1000+,Low,Director,4.0,7.0,5.02,1,3,28.0,1
+LD-11046,Inbound Demo,Healthcare,201-1000,Low,Director,7.0,9.0,3.77,0,1,7.0,1
+LD-11047,Cold Email,FinTech,51-200,Medium,Director,1.0,9.0,19.77,0,0,11.0,1
+LD-11048,Referral,Healthcare,11-50,High,IC,6.0,6.0,3.41,0,1,22.0,0
+LD-11049,Organic Search,Healthcare,1-10,High,VP/C-Level,8.0,6.0,6.63,0,3,28.0,1
+LD-11050,Cold Email,FinTech,1000+,Medium,IC,7.0,5.0,10.59,0,2,,0
+LD-11051,Inbound Demo,Healthcare,11-50,Low,Manager,2.0,6.0,5.7,0,1,32.0,0
+LD-11052,Organic Search,EdTech,11-50,Low,Manager,3.0,10.0,6.38,1,2,43.0,0
+LD-11053,Inbound Demo,EdTech,1000+,Medium,IC,5.0,4.0,9.83,0,2,10.0,1
+LD-11054,Organic Search,SaaS,51-200,High,Director,3.0,9.0,4.73,1,1,18.0,1
+LD-11055,Cold Email,Healthcare,1-10,High,IC,1.0,10.0,9.05,0,1,12.0,0
+LD-11056,Referral,,1-10,Medium,Director,3.0,6.0,13.53,0,0,40.0,0
+LD-11057,Inbound Demo,E-Commerce,1-10,Medium,VP/C-Level,6.0,7.0,5.27,0,2,27.0,1
+LD-11058,LinkedIn Ads,FinTech,51-200,Medium,Manager,6.0,6.0,3.66,0,2,23.0,0
+LD-11059,Cold Email,E-Commerce,1-10,Medium,Director,6.0,7.0,22.4,0,1,26.0,1
+LD-11060,Webinar,SaaS,1000+,Medium,IC,3.0,5.0,22.6,0,2,15.0,1
+LD-11061,LinkedIn Ads,SaaS,1000+,High,VP/C-Level,2.0,4.0,7.9,0,1,39.0,0
+LD-11062,Organic Search,E-Commerce,51-200,Medium,VP/C-Level,7.0,4.0,8.87,0,1,28.0,0
+LD-11063,LinkedIn Ads,E-Commerce,51-200,Enterprise,IC,5.0,6.0,8.82,0,1,23.0,0
+LD-11064,Organic Search,EdTech,11-50,Medium,Director,6.0,4.0,6.09,0,1,32.0,0
+LD-11065,Webinar,Healthcare,1-10,Low,Manager,4.0,4.0,7.76,0,1,36.0,0
+LD-11066,Organic Search,Manufacturing,51-200,Low,Manager,4.0,5.0,1.61,0,1,18.0,0
+LD-11067,Cold Email,Healthcare,1-10,Medium,Director,2.0,9.0,2.81,1,1,33.0,1
+LD-11068,Inbound Demo,EdTech,1-10,Medium,Manager,4.0,7.0,6.41,1,0,36.0,1
+LD-11069,Organic Search,SaaS,11-50,Medium,Manager,5.0,4.0,5.31,1,1,30.0,1
+LD-11070,Referral,SaaS,1-10,High,IC,4.0,4.0,3.16,1,0,6.0,1
+LD-11071,LinkedIn Ads,EdTech,11-50,Medium,Manager,5.0,6.0,7.74,0,1,9.0,1
+LD-11072,Organic Search,Manufacturing,51-200,High,VP/C-Level,4.0,2.0,12.61,0,3,2.0,1
+LD-11073,Webinar,Manufacturing,201-1000,High,IC,6.0,8.0,4.73,0,1,13.0,1
+LD-11074,Referral,FinTech,51-200,Medium,Manager,3.0,6.0,1.1,0,1,8.0,1
+LD-11075,Organic Search,SaaS,201-1000,Medium,IC,2.0,8.0,9.83,1,0,25.0,1
+LD-11076,LinkedIn Ads,Manufacturing,11-50,Low,VP/C-Level,6.0,3.0,6.53,1,0,41.0,1
+LD-11077,LinkedIn Ads,E-Commerce,201-1000,Medium,Manager,5.0,6.0,13.95,0,1,3.0,1
+LD-11078,LinkedIn Ads,FinTech,51-200,High,Manager,3.0,6.0,2.62,1,1,13.0,1
+LD-11079,Organic Search,EdTech,11-50,Enterprise,IC,2.0,5.0,3.53,1,1,2.0,0
+LD-11080,Organic Search,Manufacturing,1000+,Medium,Manager,3.0,4.0,6.26,0,0,4.0,0
+LD-11081,Referral,FinTech,11-50,Medium,VP/C-Level,7.0,3.0,4.14,0,1,3.0,1
+LD-11082,Webinar,EdTech,1-10,High,Manager,8.0,4.0,16.66,1,2,27.0,1
+LD-11083,Referral,EdTech,11-50,High,Manager,3.0,9.0,2.75,1,0,41.0,1
+LD-11084,Webinar,E-Commerce,11-50,Medium,Director,1.0,6.0,6.11,0,0,,0
+LD-11085,Cold Email,E-Commerce,11-50,High,Manager,1.0,0.0,25.47,0,1,31.0,0
+LD-11086,Cold Email,FinTech,51-200,Low,Manager,6.0,7.0,2.57,1,1,7.0,1
+LD-11087,Cold Email,Manufacturing,201-1000,Low,Manager,4.0,3.0,8.27,1,1,37.0,1
+LD-11088,LinkedIn Ads,Manufacturing,11-50,Low,IC,5.0,6.0,6.61,0,2,26.0,0
+LD-11089,Organic Search,Manufacturing,51-200,Low,Director,5.0,4.0,10.79,1,0,43.0,0
+LD-11090,Organic Search,EdTech,11-50,Enterprise,VP/C-Level,6.0,2.0,10.09,0,1,18.0,1
+LD-11091,LinkedIn Ads,SaaS,201-1000,Medium,VP/C-Level,4.0,3.0,9.67,1,3,31.0,1
+LD-11092,Organic Search,Healthcare,1-10,Medium,VP/C-Level,1.0,7.0,14.55,0,4,22.0,0
+LD-11093,Organic Search,Healthcare,1-10,Medium,Manager,4.0,7.0,14.32,1,1,23.0,1
+LD-11094,LinkedIn Ads,Manufacturing,51-200,Medium,IC,3.0,6.0,5.26,1,1,5.0,1
+LD-11095,Organic Search,E-Commerce,51-200,Medium,Director,2.0,3.0,5.11,1,5,22.0,0
+LD-11096,Inbound Demo,E-Commerce,201-1000,Low,VP/C-Level,6.0,3.0,12.25,0,0,8.0,1
+LD-11097,Cold Email,SaaS,51-200,High,Director,6.0,6.0,9.1,1,1,33.0,1
+LD-11098,Referral,EdTech,201-1000,Low,Manager,0.0,6.0,10.24,0,4,32.0,0
+LD-11099,Inbound Demo,Healthcare,11-50,High,Director,6.0,7.0,8.36,0,3,39.0,1
+LD-11100,Inbound Demo,SaaS,1-10,Low,Director,3.0,6.0,5.81,0,3,21.0,0
+LD-11101,Organic Search,Manufacturing,1-10,High,VP/C-Level,3.0,4.0,11.85,0,5,37.0,1
+LD-11102,Cold Email,FinTech,1-10,High,Director,4.0,3.0,4.57,0,0,40.0,0
+LD-11103,Referral,SaaS,11-50,Low,Manager,4.0,7.0,25.81,0,1,22.0,1
+LD-11104,Inbound Demo,SaaS,51-200,Low,IC,3.0,6.0,24.3,0,1,42.0,1
+LD-11105,Cold Email,Healthcare,11-50,Enterprise,Manager,5.0,7.0,29.39,0,2,35.0,1
+LD-11106,Inbound Demo,SaaS,51-200,Medium,Manager,1.0,6.0,9.5,1,3,13.0,1
+LD-11107,Organic Search,Manufacturing,51-200,High,VP/C-Level,3.0,10.0,6.36,0,1,21.0,0
+LD-11108,Webinar,E-Commerce,51-200,Low,Manager,5.0,7.0,19.1,0,3,5.0,1
+LD-11109,Inbound Demo,FinTech,51-200,Medium,Manager,4.0,4.0,8.49,0,1,17.0,1
+LD-11110,Inbound Demo,SaaS,11-50,Medium,Manager,5.0,3.0,13.94,0,1,16.0,1
+LD-11111,Organic Search,Healthcare,11-50,Enterprise,Director,6.0,7.0,13.88,0,0,14.0,1
+LD-11112,LinkedIn Ads,SaaS,51-200,Medium,Manager,3.0,7.0,4.66,0,0,16.0,0
+LD-11113,Webinar,Manufacturing,51-200,High,IC,5.0,7.0,11.68,1,3,3.0,1
+LD-11114,Webinar,FinTech,11-50,High,VP/C-Level,7.0,6.0,13.49,1,2,20.0,1
+LD-11115,Inbound Demo,Healthcare,11-50,Low,Manager,5.0,4.0,7.81,0,2,9.0,1
+LD-11116,Inbound Demo,SaaS,51-200,Medium,Manager,3.0,3.0,2.78,0,2,11.0,1
+LD-11117,Cold Email,SaaS,51-200,Low,IC,2.0,4.0,19.37,0,1,33.0,0
+LD-11118,Organic Search,FinTech,1-10,Medium,Manager,8.0,4.0,25.46,0,1,40.0,0
+LD-11119,Referral,SaaS,11-50,High,Director,7.0,12.0,8.85,0,0,8.0,1
+LD-11120,Cold Email,EdTech,201-1000,Medium,VP/C-Level,7.0,6.0,6.78,0,1,25.0,1
+LD-11121,Inbound Demo,Manufacturing,1-10,Low,IC,2.0,4.0,2.38,0,0,,0
+LD-11122,Referral,Manufacturing,201-1000,High,VP/C-Level,8.0,5.0,9.18,0,1,27.0,1
+LD-11123,Inbound Demo,FinTech,1-10,Medium,Director,6.0,5.0,6.04,1,1,4.0,1
+LD-11124,Organic Search,EdTech,51-200,Medium,IC,5.0,4.0,2.37,0,1,35.0,0
+LD-11125,LinkedIn Ads,E-Commerce,11-50,Medium,IC,6.0,8.0,14.68,0,2,3.0,1
+LD-11126,LinkedIn Ads,SaaS,1-10,Low,IC,4.0,4.0,12.08,1,1,28.0,0
+LD-11127,Cold Email,SaaS,1000+,High,VP/C-Level,3.0,7.0,5.49,0,2,22.0,1
+LD-11128,LinkedIn Ads,E-Commerce,11-50,Medium,IC,4.0,5.0,,0,0,24.0,0
+LD-11129,Webinar,Healthcare,1000+,Medium,Manager,6.0,7.0,8.05,0,3,10.0,1
+LD-11130,Webinar,SaaS,11-50,Low,Director,3.0,6.0,8.96,1,3,39.0,0
+LD-11131,LinkedIn Ads,,201-1000,Medium,VP/C-Level,5.0,5.0,7.29,0,1,,1
+LD-11132,Inbound Demo,EdTech,1000+,High,Director,2.0,5.0,15.95,0,1,42.0,1
+LD-11133,Cold Email,E-Commerce,51-200,Medium,Director,4.0,11.0,11.8,0,0,3.0,1
+LD-11134,Webinar,Manufacturing,11-50,Enterprise,IC,2.0,13.0,1.59,0,1,14.0,0
+LD-11135,Organic Search,Manufacturing,51-200,High,VP/C-Level,4.0,4.0,8.46,0,1,24.0,1
+LD-11136,LinkedIn Ads,Manufacturing,51-200,Low,IC,8.0,1.0,13.79,0,4,23.0,1
+LD-11137,Organic Search,FinTech,1000+,High,IC,6.0,2.0,2.38,0,0,12.0,0
+LD-11138,Inbound Demo,Manufacturing,11-50,Medium,VP/C-Level,2.0,2.0,13.7,0,0,13.0,1
+LD-11139,Cold Email,E-Commerce,11-50,Enterprise,IC,4.0,7.0,,1,1,25.0,1
+LD-11140,Organic Search,EdTech,1-10,Low,IC,4.0,3.0,4.05,0,1,1.0,0
+LD-11141,Cold Email,Manufacturing,51-200,Medium,Director,2.0,5.0,7.12,0,1,7.0,0
+LD-11142,Referral,SaaS,1000+,Medium,Manager,2.0,9.0,3.11,0,3,18.0,1
+LD-11143,Referral,Healthcare,1-10,Medium,IC,6.0,5.0,5.55,0,3,2.0,1
+LD-11144,Organic Search,SaaS,201-1000,High,Manager,8.0,5.0,7.04,0,3,4.0,1
+LD-11145,Organic Search,FinTech,1000+,Medium,Director,3.0,5.0,12.67,0,2,2.0,1
+LD-11146,Cold Email,Healthcare,1-10,Low,Director,5.0,3.0,14.29,1,2,,1
+LD-11147,Cold Email,,1-10,Medium,IC,4.0,7.0,9.76,0,3,5.0,0
+LD-11148,LinkedIn Ads,Manufacturing,51-200,Enterprise,Manager,5.0,6.0,6.83,0,1,,1
+LD-11149,Referral,Healthcare,51-200,High,Director,3.0,4.0,13.43,1,1,36.0,1
+LD-11150,Inbound Demo,FinTech,1-10,Medium,IC,3.0,2.0,8.98,0,1,,0
+LD-11151,Referral,E-Commerce,201-1000,Medium,IC,2.0,3.0,10.48,0,1,20.0,0
+LD-11152,Inbound Demo,Manufacturing,51-200,Low,IC,2.0,7.0,14.74,1,1,29.0,1
+LD-11153,Inbound Demo,Manufacturing,1000+,Enterprise,Manager,1.0,4.0,12.93,0,1,28.0,0
+LD-11154,LinkedIn Ads,FinTech,201-1000,High,IC,5.0,6.0,10.43,0,5,19.0,1
+LD-11155,Inbound Demo,FinTech,201-1000,Medium,Director,6.0,4.0,11.79,0,0,39.0,1
+LD-11156,Inbound Demo,EdTech,51-200,Enterprise,VP/C-Level,1.0,6.0,5.47,0,1,11.0,1
+LD-11157,Inbound Demo,FinTech,11-50,Low,IC,3.0,5.0,,0,2,10.0,0
+LD-11158,Organic Search,FinTech,51-200,High,Director,,5.0,25.24,1,0,23.0,1
+LD-11159,Cold Email,SaaS,1-10,Low,IC,8.0,5.0,4.74,1,0,39.0,0
+LD-11160,Inbound Demo,Healthcare,51-200,Low,IC,5.0,4.0,14.83,0,3,40.0,1
+LD-11161,LinkedIn Ads,Healthcare,1-10,Medium,Director,3.0,4.0,6.76,1,0,33.0,1
+LD-11162,Referral,E-Commerce,51-200,Medium,Manager,6.0,7.0,12.61,1,0,1.0,1
+LD-11163,Inbound Demo,FinTech,1-10,Enterprise,VP/C-Level,2.0,7.0,1.44,0,1,33.0,1
+LD-11164,Inbound Demo,EdTech,11-50,Medium,Manager,2.0,5.0,2.92,0,3,,0
+LD-11165,Referral,EdTech,11-50,High,IC,7.0,8.0,15.38,0,1,39.0,0
+LD-11166,Referral,Healthcare,51-200,High,Manager,4.0,7.0,2.16,0,0,5.0,1
+LD-11167,LinkedIn Ads,FinTech,201-1000,High,IC,5.0,3.0,5.53,1,0,,1
+LD-11168,Cold Email,E-Commerce,1-10,Enterprise,VP/C-Level,2.0,9.0,19.63,1,1,23.0,1
+LD-11169,Inbound Demo,EdTech,201-1000,Medium,Director,5.0,1.0,14.3,1,0,24.0,1
+LD-11170,Organic Search,Healthcare,201-1000,Medium,Manager,4.0,4.0,6.51,0,2,15.0,1
+LD-11171,Cold Email,FinTech,11-50,Low,Manager,3.0,10.0,4.76,0,1,22.0,1
+LD-11172,Organic Search,E-Commerce,51-200,Medium,Director,5.0,9.0,21.48,0,2,32.0,1
+LD-11173,Cold Email,Healthcare,11-50,Enterprise,Director,3.0,8.0,5.07,0,2,30.0,0
+LD-11174,LinkedIn Ads,Healthcare,1-10,Medium,IC,7.0,2.0,10.19,0,1,32.0,0
+LD-11175,Cold Email,Healthcare,51-200,Medium,IC,4.0,0.0,18.59,0,0,11.0,1
+LD-11176,LinkedIn Ads,FinTech,1-10,Low,IC,4.0,9.0,11.35,0,1,25.0,0
+LD-11177,Organic Search,EdTech,201-1000,Medium,Manager,,8.0,18.62,0,2,6.0,1
+LD-11178,Inbound Demo,Healthcare,1000+,High,Manager,1.0,7.0,6.32,0,4,11.0,1
+LD-11179,Inbound Demo,,201-1000,Medium,IC,3.0,4.0,3.75,0,4,43.0,1
+LD-11180,Cold Email,E-Commerce,51-200,High,Manager,7.0,5.0,12.94,1,2,2.0,1
+LD-11181,Inbound Demo,Healthcare,51-200,High,Manager,3.0,5.0,17.35,0,0,21.0,1
+LD-11182,Inbound Demo,SaaS,1000+,High,IC,1.0,3.0,11.81,0,1,22.0,0
+LD-11183,Inbound Demo,Manufacturing,11-50,Medium,VP/C-Level,7.0,2.0,4.27,0,0,11.0,1
+LD-11184,Inbound Demo,SaaS,1-10,High,Manager,6.0,5.0,31.94,0,1,3.0,1
+LD-11185,Referral,,51-200,Low,Manager,4.0,12.0,3.11,0,0,6.0,1
+LD-11186,Organic Search,FinTech,11-50,Medium,Manager,3.0,4.0,9.49,1,3,33.0,0
+LD-11187,Webinar,FinTech,11-50,High,Manager,6.0,5.0,18.54,0,0,27.0,0
+LD-11188,Inbound Demo,SaaS,1-10,High,VP/C-Level,6.0,7.0,8.89,0,3,25.0,1
+LD-11189,LinkedIn Ads,Manufacturing,51-200,Low,Manager,1.0,8.0,13.07,0,5,7.0,1
+LD-11190,Organic Search,Healthcare,11-50,Enterprise,Manager,2.0,9.0,2.02,0,0,24.0,0
+LD-11191,Organic Search,Healthcare,1-10,Low,VP/C-Level,3.0,5.0,,1,0,9.0,1
+LD-11192,Referral,EdTech,1-10,Medium,Director,4.0,5.0,4.08,1,0,14.0,1
+LD-11193,Webinar,SaaS,11-50,Enterprise,Director,3.0,7.0,9.6,0,0,42.0,0
+LD-11194,Referral,E-Commerce,201-1000,Medium,IC,3.0,4.0,3.04,0,0,20.0,0
+LD-11195,Inbound Demo,Healthcare,11-50,High,IC,4.0,5.0,13.53,0,2,2.0,1
+LD-11196,Organic Search,E-Commerce,51-200,Medium,Director,7.0,5.0,11.69,0,2,27.0,1
+LD-11197,LinkedIn Ads,SaaS,201-1000,High,Manager,7.0,4.0,9.52,0,0,9.0,1
+LD-11198,Organic Search,Manufacturing,11-50,High,Director,5.0,6.0,15.65,1,3,1.0,1
+LD-11199,Cold Email,FinTech,201-1000,High,Director,5.0,2.0,12.46,1,2,30.0,1
+LD-11200,LinkedIn Ads,EdTech,51-200,Low,IC,2.0,1.0,2.95,0,2,28.0,0
+LD-11201,LinkedIn Ads,EdTech,51-200,High,IC,2.0,6.0,15.37,1,1,10.0,1
+LD-11202,Referral,Healthcare,1-10,Low,Manager,2.0,7.0,12.58,0,2,33.0,0
+LD-11203,Cold Email,SaaS,1-10,Enterprise,IC,2.0,4.0,4.74,0,1,9.0,0
+LD-11204,Inbound Demo,FinTech,1000+,Low,Director,0.0,4.0,8.62,0,0,23.0,0
+LD-11205,Inbound Demo,EdTech,201-1000,Low,Director,7.0,5.0,6.14,0,1,25.0,1
+LD-11206,LinkedIn Ads,Manufacturing,1000+,Enterprise,Manager,6.0,3.0,27.27,0,1,5.0,1
+LD-11207,LinkedIn Ads,Manufacturing,1000+,Low,Director,3.0,4.0,3.7,1,3,31.0,1
+LD-11208,Organic Search,FinTech,1-10,Medium,Manager,2.0,5.0,6.35,0,1,23.0,0
+LD-11209,Organic Search,E-Commerce,201-1000,High,Director,7.0,1.0,8.22,0,1,19.0,1
+LD-11210,Cold Email,SaaS,11-50,Low,IC,0.0,2.0,9.31,0,2,33.0,0
+LD-11211,Referral,EdTech,201-1000,Low,Director,5.0,2.0,6.51,0,3,35.0,1
+LD-11212,LinkedIn Ads,Healthcare,1-10,Medium,Director,2.0,3.0,9.14,0,1,22.0,0
+LD-11213,Organic Search,EdTech,11-50,Low,IC,7.0,5.0,11.83,0,1,36.0,0
+LD-11214,Organic Search,EdTech,201-1000,Low,Manager,4.0,5.0,5.11,0,1,3.0,0
+LD-11215,LinkedIn Ads,Manufacturing,201-1000,Low,VP/C-Level,7.0,5.0,,0,2,28.0,1
+LD-11216,Organic Search,Healthcare,51-200,Medium,IC,1.0,3.0,23.7,0,3,13.0,1
+LD-11217,LinkedIn Ads,Healthcare,11-50,Medium,Director,2.0,2.0,15.59,0,2,26.0,0
+LD-11218,Cold Email,E-Commerce,11-50,Low,VP/C-Level,4.0,7.0,15.36,1,2,28.0,1
+LD-11219,Inbound Demo,SaaS,1000+,High,VP/C-Level,4.0,8.0,2.84,0,0,36.0,1
+LD-11220,Inbound Demo,SaaS,11-50,High,Manager,1.0,4.0,26.05,1,3,25.0,1
+LD-11221,Inbound Demo,E-Commerce,11-50,Low,Manager,1.0,3.0,8.01,0,0,1.0,1
+LD-11222,Referral,EdTech,51-200,Medium,VP/C-Level,6.0,7.0,16.45,0,0,44.0,1
+LD-11223,LinkedIn Ads,E-Commerce,11-50,Enterprise,Manager,6.0,7.0,9.66,1,1,23.0,1
+LD-11224,Inbound Demo,EdTech,51-200,Medium,IC,4.0,6.0,1.97,0,3,6.0,1
+LD-11225,Referral,FinTech,11-50,Medium,IC,2.0,9.0,6.75,1,1,6.0,1
+LD-11226,LinkedIn Ads,Healthcare,201-1000,Medium,Director,4.0,4.0,15.74,0,2,2.0,1
+LD-11227,LinkedIn Ads,E-Commerce,1000+,Low,Manager,3.0,3.0,16.02,0,1,,1
+LD-11228,Webinar,Healthcare,1000+,High,IC,4.0,9.0,9.92,0,0,12.0,1
+LD-11229,Inbound Demo,SaaS,51-200,Enterprise,Manager,8.0,4.0,3.59,1,2,42.0,1
+LD-11230,Inbound Demo,SaaS,11-50,Enterprise,Director,1.0,6.0,16.74,0,1,36.0,0
+LD-11231,LinkedIn Ads,Manufacturing,51-200,Low,Manager,4.0,3.0,5.1,1,1,1.0,0
+LD-11232,Inbound Demo,E-Commerce,201-1000,Medium,VP/C-Level,4.0,8.0,9.6,0,0,15.0,0
+LD-11233,Cold Email,FinTech,51-200,Low,Director,3.0,2.0,12.3,1,2,14.0,1
+LD-11234,Inbound Demo,FinTech,51-200,Medium,VP/C-Level,6.0,6.0,13.07,1,1,20.0,1
+LD-11235,Inbound Demo,SaaS,201-1000,Medium,VP/C-Level,3.0,4.0,12.03,1,1,7.0,1
+LD-11236,Inbound Demo,Manufacturing,51-200,High,IC,1.0,7.0,4.52,0,1,12.0,1
+LD-11237,Organic Search,SaaS,201-1000,Low,Director,4.0,7.0,6.32,1,0,26.0,1
+LD-11238,Inbound Demo,EdTech,11-50,Enterprise,IC,,0.0,4.43,0,0,23.0,1
+LD-11239,Inbound Demo,FinTech,51-200,Low,VP/C-Level,2.0,3.0,13.73,1,0,38.0,0
+LD-11240,Referral,Healthcare,51-200,Low,IC,4.0,4.0,12.55,1,1,41.0,1
+LD-11241,Organic Search,FinTech,1-10,Enterprise,Director,8.0,7.0,,0,1,18.0,1
+LD-11242,Organic Search,EdTech,201-1000,High,VP/C-Level,7.0,1.0,15.04,0,1,36.0,1
+LD-11243,Inbound Demo,SaaS,51-200,Medium,IC,4.0,5.0,14.98,0,0,37.0,0
+LD-11244,Organic Search,Healthcare,1-10,Medium,VP/C-Level,6.0,4.0,18.19,0,0,16.0,1
+LD-11245,Organic Search,FinTech,201-1000,Low,IC,3.0,5.0,12.27,0,0,20.0,0
+LD-11246,LinkedIn Ads,FinTech,51-200,Low,Manager,3.0,1.0,12.78,0,0,28.0,1
+LD-11247,Inbound Demo,FinTech,201-1000,Medium,Manager,5.0,4.0,6.65,1,1,40.0,1
+LD-11248,Referral,Manufacturing,11-50,Medium,Manager,1.0,5.0,7.81,1,1,35.0,1
+LD-11249,Webinar,Healthcare,201-1000,High,Manager,3.0,4.0,17.11,0,1,38.0,1
+LD-11250,Inbound Demo,Healthcare,11-50,Low,VP/C-Level,3.0,6.0,5.68,1,1,35.0,1
+LD-11251,Inbound Demo,Healthcare,51-200,High,Manager,2.0,4.0,4.68,1,1,8.0,1
+LD-11252,Inbound Demo,Manufacturing,1-10,High,Manager,4.0,2.0,12.86,1,0,10.0,1
+LD-11253,LinkedIn Ads,Healthcare,51-200,Low,VP/C-Level,5.0,2.0,1.68,0,1,39.0,0
+LD-11254,Inbound Demo,Healthcare,51-200,Low,Director,7.0,8.0,5.44,1,0,20.0,1
+LD-11255,Referral,FinTech,51-200,Medium,IC,11.0,4.0,18.62,0,3,9.0,1
+LD-11256,Cold Email,FinTech,51-200,High,VP/C-Level,0.0,3.0,20.94,0,0,14.0,0
+LD-11257,Cold Email,SaaS,201-1000,High,IC,3.0,10.0,16.05,0,0,22.0,0
+LD-11258,LinkedIn Ads,E-Commerce,51-200,High,Manager,8.0,1.0,9.32,1,2,25.0,1
+LD-11259,Webinar,SaaS,11-50,Medium,Manager,4.0,10.0,4.7,0,2,9.0,1
+LD-11260,Inbound Demo,FinTech,1000+,Low,Director,3.0,3.0,2.96,1,4,12.0,1
+LD-11261,Organic Search,FinTech,51-200,Medium,IC,2.0,7.0,7.0,1,1,18.0,1
+LD-11262,Organic Search,FinTech,1000+,Low,IC,1.0,4.0,,0,2,10.0,1
+LD-11263,Webinar,EdTech,1000+,High,Director,6.0,2.0,25.4,0,1,44.0,0
+LD-11264,LinkedIn Ads,E-Commerce,1000+,Low,IC,4.0,5.0,6.75,0,2,1.0,0
+LD-11265,Cold Email,Manufacturing,201-1000,Medium,Manager,4.0,4.0,7.34,0,2,34.0,1
+LD-11266,Inbound Demo,Healthcare,51-200,Medium,Director,1.0,4.0,14.44,1,1,13.0,1
+LD-11267,Webinar,Manufacturing,1-10,Medium,Director,1.0,11.0,2.58,0,1,25.0,1
+LD-11268,LinkedIn Ads,SaaS,51-200,High,IC,1.0,5.0,7.48,0,2,14.0,1
+LD-11269,LinkedIn Ads,E-Commerce,201-1000,Medium,Manager,11.0,10.0,8.81,0,0,42.0,1
+LD-11270,Webinar,,51-200,Enterprise,VP/C-Level,2.0,4.0,3.08,0,0,43.0,0
+LD-11271,Organic Search,E-Commerce,201-1000,High,Manager,1.0,7.0,4.45,0,0,16.0,1
+LD-11272,Organic Search,Manufacturing,1-10,Enterprise,IC,4.0,6.0,5.76,0,0,2.0,1
+LD-11273,LinkedIn Ads,FinTech,11-50,High,IC,3.0,8.0,16.43,0,0,8.0,1
+LD-11274,Inbound Demo,SaaS,51-200,High,Manager,2.0,3.0,20.55,0,4,32.0,1
+LD-11275,Organic Search,EdTech,11-50,High,VP/C-Level,7.0,3.0,11.83,1,1,37.0,1
+LD-11276,Inbound Demo,SaaS,1-10,Medium,Manager,1.0,6.0,,0,3,2.0,1
+LD-11277,Inbound Demo,EdTech,1-10,Medium,IC,9.0,5.0,18.66,0,2,1.0,1
+LD-11278,Referral,EdTech,201-1000,Medium,Manager,2.0,4.0,15.09,0,0,22.0,1
+LD-11279,LinkedIn Ads,Manufacturing,51-200,Low,IC,3.0,5.0,30.09,1,1,36.0,0
+LD-11280,Organic Search,Healthcare,1-10,Low,IC,3.0,7.0,2.21,0,0,34.0,0
+LD-11281,Organic Search,Manufacturing,1-10,Enterprise,VP/C-Level,3.0,9.0,9.01,0,0,1.0,1
+LD-11282,Organic Search,FinTech,11-50,Low,Director,4.0,3.0,5.99,0,5,44.0,0
+LD-11283,LinkedIn Ads,Healthcare,1-10,Medium,IC,4.0,3.0,2.55,0,1,13.0,0
+LD-11284,Webinar,SaaS,51-200,High,Manager,6.0,12.0,9.08,1,0,11.0,1
+LD-11285,Webinar,EdTech,201-1000,Low,IC,6.0,2.0,28.25,1,2,16.0,1
+LD-11286,Organic Search,EdTech,11-50,Enterprise,IC,5.0,5.0,3.87,0,0,34.0,0
+LD-11287,Organic Search,EdTech,51-200,Low,Manager,2.0,4.0,36.82,1,0,15.0,1
+LD-11288,Organic Search,EdTech,1-10,Enterprise,Manager,5.0,2.0,15.32,0,1,29.0,0
+LD-11289,LinkedIn Ads,FinTech,11-50,High,Director,3.0,3.0,19.11,0,2,11.0,1
+LD-11290,LinkedIn Ads,SaaS,201-1000,Low,VP/C-Level,4.0,1.0,19.03,0,2,6.0,0
+LD-11291,LinkedIn Ads,Manufacturing,51-200,Low,IC,3.0,8.0,11.88,0,1,5.0,0
+LD-11292,LinkedIn Ads,Healthcare,201-1000,Medium,VP/C-Level,4.0,2.0,6.7,1,2,20.0,0
+LD-11293,Organic Search,SaaS,11-50,Medium,Manager,3.0,4.0,2.99,0,2,1.0,0
+LD-11294,Organic Search,Manufacturing,11-50,Low,IC,3.0,9.0,3.92,0,1,25.0,0
+LD-11295,Organic Search,Manufacturing,11-50,Enterprise,VP/C-Level,7.0,5.0,12.89,1,1,35.0,1
+LD-11296,Inbound Demo,Healthcare,51-200,Low,IC,3.0,9.0,6.9,0,1,25.0,1
+LD-11297,Inbound Demo,EdTech,1000+,High,Manager,4.0,6.0,4.29,0,3,21.0,1
+LD-11298,Cold Email,SaaS,1-10,Low,Director,6.0,8.0,10.61,0,1,8.0,1
+LD-11299,Organic Search,SaaS,201-1000,Enterprise,IC,4.0,5.0,11.42,1,2,8.0,1
+LD-11300,Inbound Demo,FinTech,201-1000,Low,VP/C-Level,3.0,5.0,14.48,1,1,6.0,1
+LD-11301,LinkedIn Ads,E-Commerce,51-200,Medium,IC,6.0,3.0,5.01,0,3,4.0,0
+LD-11302,Cold Email,SaaS,11-50,Medium,Director,3.0,8.0,8.35,0,3,25.0,0
+LD-11303,Organic Search,SaaS,51-200,Low,IC,5.0,4.0,5.12,0,2,13.0,0
+LD-11304,Referral,EdTech,11-50,High,IC,3.0,6.0,3.42,1,1,30.0,1
+LD-11305,Webinar,EdTech,201-1000,Medium,Manager,4.0,8.0,17.16,0,3,16.0,1
+LD-11306,LinkedIn Ads,EdTech,51-200,Medium,VP/C-Level,7.0,3.0,16.44,0,1,15.0,1
+LD-11307,Cold Email,EdTech,1000+,Medium,IC,3.0,5.0,2.28,0,0,21.0,0
+LD-11308,Inbound Demo,EdTech,51-200,High,VP/C-Level,5.0,4.0,9.37,0,0,16.0,1
+LD-11309,Webinar,E-Commerce,51-200,Low,IC,4.0,5.0,18.72,0,1,5.0,1
+LD-11310,Organic Search,,51-200,Low,Manager,4.0,5.0,14.8,1,0,2.0,0
+LD-11311,Webinar,Manufacturing,51-200,Low,Manager,3.0,3.0,4.6,1,0,44.0,0
+LD-11312,LinkedIn Ads,Healthcare,1000+,Medium,IC,5.0,1.0,20.02,0,0,5.0,1
+LD-11313,Inbound Demo,,1-10,Low,VP/C-Level,5.0,8.0,18.74,1,0,12.0,1
+LD-11314,Inbound Demo,EdTech,1000+,Enterprise,Manager,6.0,5.0,11.17,0,2,18.0,1
+LD-11315,Cold Email,FinTech,201-1000,Medium,Director,6.0,6.0,7.52,1,1,20.0,1
+LD-11316,LinkedIn Ads,Manufacturing,201-1000,High,Manager,5.0,2.0,4.55,1,0,33.0,1
+LD-11317,Inbound Demo,Healthcare,51-200,Medium,Manager,,1.0,9.03,0,3,32.0,1
+LD-11318,Cold Email,Manufacturing,201-1000,Medium,Manager,3.0,1.0,21.81,0,2,27.0,0
+LD-11319,Referral,,11-50,Medium,VP/C-Level,0.0,6.0,4.68,0,2,14.0,1
+LD-11320,LinkedIn Ads,E-Commerce,201-1000,Medium,Director,8.0,4.0,23.0,0,0,42.0,1
+LD-11321,LinkedIn Ads,Healthcare,1-10,Medium,Manager,2.0,9.0,14.35,0,2,4.0,1
+LD-11322,Inbound Demo,Healthcare,11-50,Medium,Director,5.0,4.0,9.02,0,1,14.0,1
+LD-11323,Cold Email,FinTech,11-50,Medium,Manager,5.0,5.0,18.84,0,4,17.0,0
+LD-11324,Organic Search,Manufacturing,11-50,Enterprise,Manager,4.0,5.0,8.84,1,3,16.0,1
+LD-11325,Referral,Healthcare,11-50,Low,Director,0.0,7.0,7.93,1,2,25.0,0
+LD-11326,Organic Search,Manufacturing,201-1000,Medium,Manager,3.0,5.0,16.69,0,0,3.0,1
+LD-11327,LinkedIn Ads,Healthcare,11-50,Low,Director,3.0,6.0,0.51,0,3,38.0,0
+LD-11328,Organic Search,SaaS,201-1000,Medium,VP/C-Level,5.0,7.0,9.28,1,1,,1
+LD-11329,Inbound Demo,Manufacturing,1-10,High,VP/C-Level,3.0,4.0,8.86,0,0,17.0,1
+LD-11330,Cold Email,FinTech,201-1000,Low,Director,4.0,7.0,5.89,1,0,26.0,1
+LD-11331,LinkedIn Ads,FinTech,201-1000,Medium,Manager,8.0,2.0,7.82,0,3,40.0,1
+LD-11332,LinkedIn Ads,Manufacturing,11-50,Medium,Director,5.0,6.0,24.72,0,2,25.0,1
+LD-11333,Webinar,Manufacturing,51-200,Low,IC,4.0,5.0,1.02,0,2,25.0,0
+LD-11334,Webinar,Manufacturing,1000+,Enterprise,Manager,2.0,7.0,4.58,0,1,11.0,1
+LD-11335,Referral,Healthcare,201-1000,Medium,IC,4.0,6.0,5.24,0,0,32.0,0
+LD-11336,Inbound Demo,EdTech,11-50,High,IC,2.0,1.0,8.39,1,0,25.0,1
+LD-11337,LinkedIn Ads,FinTech,51-200,Medium,VP/C-Level,3.0,9.0,7.47,0,0,2.0,1
+LD-11338,Referral,EdTech,201-1000,Enterprise,VP/C-Level,3.0,6.0,10.27,0,1,19.0,1
+LD-11339,Organic Search,E-Commerce,11-50,Medium,Manager,3.0,11.0,1.55,0,3,,0
+LD-11340,Inbound Demo,,201-1000,Medium,IC,3.0,3.0,10.16,0,0,38.0,1
+LD-11341,Cold Email,Healthcare,11-50,High,Director,3.0,2.0,24.6,0,1,10.0,1
+LD-11342,LinkedIn Ads,Healthcare,201-1000,Medium,Manager,5.0,5.0,9.28,0,1,33.0,0
+LD-11343,LinkedIn Ads,FinTech,1-10,Medium,Director,2.0,3.0,7.65,0,1,15.0,1
+LD-11344,Webinar,Healthcare,1-10,Enterprise,VP/C-Level,8.0,6.0,8.54,1,0,34.0,1
+LD-11345,LinkedIn Ads,E-Commerce,1000+,Medium,Manager,8.0,2.0,6.95,1,4,24.0,0
+LD-11346,Organic Search,SaaS,201-1000,High,IC,10.0,6.0,14.35,0,0,15.0,1
+LD-11347,Organic Search,SaaS,201-1000,High,IC,5.0,8.0,11.26,1,1,43.0,1
+LD-11348,Organic Search,EdTech,1000+,High,IC,5.0,7.0,10.76,1,1,11.0,1
+LD-11349,Inbound Demo,Healthcare,11-50,Enterprise,Manager,5.0,7.0,18.84,0,3,16.0,1
+LD-11350,Cold Email,E-Commerce,11-50,Medium,IC,5.0,4.0,14.44,0,2,42.0,0
+LD-11351,Referral,E-Commerce,1-10,Medium,IC,5.0,5.0,1.02,0,1,10.0,1
+LD-11352,Organic Search,E-Commerce,51-200,Low,IC,4.0,10.0,6.85,0,1,9.0,1
+LD-11353,Organic Search,Healthcare,11-50,High,IC,4.0,5.0,3.27,0,1,43.0,0
+LD-11354,Referral,Healthcare,1000+,High,Director,5.0,7.0,5.11,0,2,22.0,1
+LD-11355,Inbound Demo,EdTech,1-10,Medium,IC,2.0,10.0,5.97,0,0,36.0,0
+LD-11356,LinkedIn Ads,Manufacturing,1-10,Low,VP/C-Level,4.0,4.0,,0,1,4.0,0
+LD-11357,LinkedIn Ads,FinTech,11-50,Medium,IC,2.0,4.0,14.85,0,1,30.0,1
+LD-11358,Cold Email,EdTech,1-10,Medium,IC,1.0,3.0,13.35,0,1,5.0,0
+LD-11359,Inbound Demo,Manufacturing,11-50,High,IC,6.0,4.0,6.83,0,1,19.0,1
+LD-11360,Cold Email,SaaS,51-200,Low,Director,9.0,3.0,13.03,0,1,9.0,1
+LD-11361,Organic Search,,11-50,High,IC,4.0,3.0,11.97,0,1,19.0,0
+LD-11362,LinkedIn Ads,Healthcare,51-200,High,Manager,1.0,6.0,9.79,0,1,18.0,1
+LD-11363,Inbound Demo,Manufacturing,201-1000,Enterprise,IC,8.0,5.0,8.18,1,2,42.0,1
+LD-11364,LinkedIn Ads,E-Commerce,51-200,Low,VP/C-Level,6.0,3.0,15.82,0,1,30.0,0
+LD-11365,LinkedIn Ads,Manufacturing,51-200,Enterprise,IC,4.0,6.0,8.85,0,4,4.0,1
+LD-11366,Inbound Demo,SaaS,11-50,High,Manager,4.0,4.0,10.55,1,3,22.0,1
+LD-11367,Inbound Demo,SaaS,1-10,High,VP/C-Level,6.0,6.0,,0,1,34.0,1
+LD-11368,Inbound Demo,Manufacturing,11-50,Low,IC,3.0,2.0,6.13,0,1,22.0,0
+LD-11369,Organic Search,E-Commerce,1000+,Medium,IC,7.0,1.0,5.89,0,1,27.0,0
+LD-11370,Inbound Demo,E-Commerce,51-200,High,Director,4.0,11.0,7.81,0,1,23.0,1
+LD-11371,Webinar,FinTech,11-50,Medium,IC,7.0,6.0,14.69,1,4,43.0,1
+LD-11372,Organic Search,FinTech,11-50,Medium,IC,7.0,4.0,8.37,1,0,29.0,1
+LD-11373,Cold Email,EdTech,201-1000,Medium,Manager,6.0,2.0,1.89,0,0,25.0,0
+LD-11374,Webinar,FinTech,51-200,Medium,IC,6.0,3.0,11.23,0,2,42.0,0
+LD-11375,Inbound Demo,E-Commerce,51-200,Low,VP/C-Level,4.0,4.0,6.33,1,2,13.0,0
+LD-11376,LinkedIn Ads,FinTech,201-1000,Medium,Director,8.0,4.0,4.94,0,3,34.0,0
+LD-11377,Referral,FinTech,51-200,Low,Manager,6.0,4.0,13.83,0,3,35.0,1
+LD-11378,LinkedIn Ads,SaaS,51-200,Enterprise,IC,8.0,4.0,13.76,1,1,17.0,1
+LD-11379,Organic Search,Manufacturing,1-10,Enterprise,Director,2.0,2.0,9.85,0,0,44.0,0
+LD-11380,Organic Search,Manufacturing,1-10,Medium,Director,2.0,5.0,7.43,1,1,13.0,1
+LD-11381,Inbound Demo,SaaS,1000+,Low,IC,9.0,4.0,6.52,1,2,40.0,1
+LD-11382,LinkedIn Ads,Healthcare,51-200,Low,VP/C-Level,5.0,3.0,3.3,0,3,1.0,1
+LD-11383,Webinar,E-Commerce,11-50,Medium,Manager,7.0,5.0,1.04,0,1,13.0,1
+LD-11384,Webinar,Healthcare,51-200,Enterprise,Director,,7.0,6.84,0,1,14.0,0
+LD-11385,Inbound Demo,EdTech,1-10,Medium,IC,7.0,6.0,6.95,1,0,16.0,1
+LD-11386,Cold Email,FinTech,201-1000,Low,IC,4.0,4.0,4.69,0,1,20.0,0
+LD-11387,Organic Search,SaaS,11-50,Low,Director,4.0,2.0,18.79,0,3,34.0,1
+LD-11388,Referral,Healthcare,201-1000,Low,Director,4.0,6.0,6.17,0,4,19.0,0
+LD-11389,Inbound Demo,E-Commerce,51-200,High,Manager,5.0,9.0,9.77,0,1,27.0,1
+LD-11390,Webinar,FinTech,11-50,High,IC,1.0,6.0,11.11,0,4,6.0,1
+LD-11391,Referral,EdTech,1-10,Medium,Director,12.0,3.0,12.1,1,2,1.0,1
+LD-11392,Inbound Demo,SaaS,201-1000,Medium,IC,5.0,9.0,5.62,0,1,18.0,1
+LD-11393,Inbound Demo,SaaS,1-10,Enterprise,Manager,7.0,4.0,,0,3,7.0,1
+LD-11394,Referral,E-Commerce,1-10,Medium,Director,5.0,5.0,9.14,0,1,5.0,1
+LD-11395,Inbound Demo,E-Commerce,201-1000,High,IC,10.0,4.0,5.65,0,2,4.0,1
+LD-11396,LinkedIn Ads,FinTech,11-50,Enterprise,IC,1.0,6.0,,0,2,13.0,0
+LD-11397,Referral,FinTech,11-50,Medium,IC,,4.0,31.22,0,0,8.0,1
+LD-11398,LinkedIn Ads,SaaS,11-50,Enterprise,VP/C-Level,3.0,2.0,10.91,1,1,7.0,1
+LD-11399,Organic Search,E-Commerce,201-1000,Medium,Manager,3.0,4.0,10.84,0,1,14.0,0
+LD-11400,Organic Search,Healthcare,11-50,High,Director,,4.0,16.93,0,1,,1
+LD-11401,Inbound Demo,SaaS,11-50,Low,VP/C-Level,4.0,5.0,14.74,1,2,43.0,0
+LD-11402,Webinar,,11-50,Medium,Director,3.0,5.0,8.88,0,2,29.0,0
+LD-11403,Organic Search,Manufacturing,11-50,Low,Manager,3.0,6.0,23.62,1,2,30.0,1
+LD-11404,Inbound Demo,,11-50,Low,Manager,2.0,6.0,5.84,0,1,31.0,0
+LD-11405,Organic Search,Manufacturing,1-10,Low,Manager,4.0,7.0,13.91,0,2,,1
+LD-11406,Webinar,FinTech,1-10,Medium,Manager,5.0,3.0,7.25,0,2,22.0,1
+LD-11407,Inbound Demo,FinTech,11-50,Medium,VP/C-Level,6.0,4.0,11.73,0,0,27.0,1
+LD-11408,Referral,FinTech,201-1000,Medium,Director,5.0,5.0,6.76,1,2,42.0,1
+LD-11409,Cold Email,FinTech,1-10,Medium,Manager,3.0,7.0,23.16,1,0,20.0,1
+LD-11410,Referral,SaaS,11-50,Enterprise,Manager,4.0,8.0,17.44,0,2,13.0,0
+LD-11411,Webinar,E-Commerce,1000+,Enterprise,VP/C-Level,7.0,6.0,11.35,0,1,34.0,0
+LD-11412,Referral,Healthcare,201-1000,Low,IC,9.0,3.0,14.89,0,0,9.0,1
+LD-11413,Webinar,EdTech,51-200,Medium,VP/C-Level,6.0,5.0,4.7,0,0,39.0,0
+LD-11414,Inbound Demo,Healthcare,11-50,High,IC,5.0,10.0,2.85,0,1,16.0,1
+LD-11415,Cold Email,Healthcare,11-50,High,Director,10.0,6.0,5.69,0,2,3.0,1
+LD-11416,LinkedIn Ads,,11-50,Medium,Director,6.0,3.0,22.76,0,4,16.0,1
+LD-11417,LinkedIn Ads,SaaS,1-10,High,Manager,6.0,4.0,6.74,0,1,44.0,0
+LD-11418,Referral,EdTech,11-50,Low,IC,4.0,5.0,15.49,1,0,20.0,1
+LD-11419,Webinar,SaaS,51-200,Medium,VP/C-Level,,12.0,7.71,0,2,3.0,1
+LD-11420,Cold Email,EdTech,11-50,High,Manager,6.0,3.0,,0,1,17.0,1
+LD-11421,LinkedIn Ads,Manufacturing,51-200,High,Manager,8.0,6.0,6.81,0,1,33.0,0
+LD-11422,Organic Search,EdTech,11-50,High,Manager,3.0,5.0,6.49,1,1,3.0,1
+LD-11423,Organic Search,Healthcare,11-50,Low,Manager,3.0,4.0,14.8,0,2,40.0,0
+LD-11424,Organic Search,FinTech,201-1000,Low,Director,5.0,8.0,6.56,0,2,34.0,1
+LD-11425,Organic Search,Manufacturing,201-1000,Low,IC,6.0,5.0,6.44,1,2,34.0,1
+LD-11426,Inbound Demo,FinTech,11-50,Low,Manager,5.0,2.0,8.95,0,1,,0
+LD-11427,Inbound Demo,Healthcare,51-200,Low,VP/C-Level,4.0,4.0,7.3,0,0,7.0,1
+LD-11428,Cold Email,EdTech,11-50,Medium,IC,1.0,3.0,5.0,0,1,36.0,0
+LD-11429,Organic Search,Manufacturing,1-10,Medium,Manager,1.0,5.0,13.8,1,1,10.0,1
+LD-11430,Webinar,Manufacturing,51-200,High,Director,5.0,6.0,10.32,0,0,7.0,0
+LD-11431,LinkedIn Ads,SaaS,1-10,Medium,VP/C-Level,0.0,6.0,,0,2,2.0,1
+LD-11432,Inbound Demo,Manufacturing,11-50,Low,Manager,4.0,3.0,5.01,0,1,7.0,0
+LD-11433,Inbound Demo,SaaS,51-200,High,Director,2.0,3.0,17.14,0,0,6.0,1
+LD-11434,Inbound Demo,E-Commerce,1-10,Low,IC,5.0,4.0,3.59,1,0,39.0,0
+LD-11435,Webinar,Manufacturing,1-10,Enterprise,Manager,5.0,6.0,12.68,1,1,3.0,1
+LD-11436,Inbound Demo,E-Commerce,11-50,Low,VP/C-Level,8.0,6.0,1.83,1,3,29.0,1
+LD-11437,LinkedIn Ads,Manufacturing,1000+,Medium,VP/C-Level,5.0,4.0,9.54,0,2,3.0,1
+LD-11438,Webinar,Healthcare,51-200,Enterprise,Manager,3.0,3.0,9.72,1,1,43.0,1
+LD-11439,Webinar,FinTech,11-50,Medium,Manager,6.0,4.0,3.1,0,1,25.0,0
+LD-11440,Organic Search,FinTech,1-10,High,Manager,3.0,10.0,3.31,1,0,23.0,1
+LD-11441,Inbound Demo,Healthcare,51-200,High,IC,7.0,4.0,9.94,0,0,4.0,1
+LD-11442,Inbound Demo,EdTech,1-10,Low,VP/C-Level,3.0,7.0,3.23,0,1,39.0,0
+LD-11443,Inbound Demo,Healthcare,51-200,High,Director,4.0,0.0,19.37,1,2,19.0,1
+LD-11444,Inbound Demo,EdTech,201-1000,Enterprise,Manager,8.0,4.0,6.33,1,1,7.0,1
+LD-11445,LinkedIn Ads,Healthcare,11-50,Enterprise,IC,4.0,4.0,21.43,0,1,32.0,0
+LD-11446,Referral,FinTech,11-50,Medium,Manager,2.0,5.0,18.65,0,1,42.0,1
+LD-11447,LinkedIn Ads,FinTech,1-10,Medium,IC,1.0,2.0,8.25,0,1,1.0,0
+LD-11448,LinkedIn Ads,E-Commerce,1-10,High,Director,,9.0,10.16,0,0,9.0,1
+LD-11449,Inbound Demo,Manufacturing,11-50,Medium,Manager,4.0,3.0,16.51,0,1,29.0,1
+LD-11450,Cold Email,Manufacturing,201-1000,Medium,IC,1.0,4.0,4.07,0,3,3.0,0
+LD-11451,LinkedIn Ads,FinTech,11-50,Low,Director,3.0,5.0,6.73,0,0,34.0,0
+LD-11452,Referral,Healthcare,51-200,Low,VP/C-Level,5.0,3.0,21.11,1,2,27.0,1
+LD-11453,Webinar,,51-200,Medium,IC,,4.0,15.35,1,0,24.0,1
+LD-11454,Organic Search,E-Commerce,1-10,Low,Manager,5.0,6.0,7.57,1,1,15.0,1
+LD-11455,Inbound Demo,SaaS,1-10,Low,Manager,7.0,3.0,10.21,1,1,21.0,1
+LD-11456,Organic Search,E-Commerce,11-50,Low,IC,6.0,4.0,5.56,0,3,4.0,1
+LD-11457,Organic Search,SaaS,51-200,Enterprise,Manager,2.0,5.0,7.14,0,2,33.0,1
+LD-11458,Webinar,SaaS,11-50,Low,Manager,4.0,9.0,12.56,0,1,28.0,0
+LD-11459,Organic Search,E-Commerce,51-200,Low,IC,6.0,5.0,7.15,0,2,24.0,0
+LD-11460,Cold Email,SaaS,201-1000,Medium,IC,3.0,2.0,13.83,0,1,35.0,1
+LD-11461,LinkedIn Ads,Healthcare,201-1000,Low,VP/C-Level,7.0,5.0,3.23,0,2,23.0,1
+LD-11462,Inbound Demo,E-Commerce,1000+,Enterprise,Manager,2.0,5.0,12.47,1,1,18.0,1
+LD-11463,Organic Search,E-Commerce,201-1000,Enterprise,Director,2.0,4.0,4.43,0,0,36.0,0
+LD-11464,LinkedIn Ads,Healthcare,201-1000,Medium,Director,7.0,2.0,8.1,0,1,42.0,1
+LD-11465,Cold Email,SaaS,201-1000,Medium,Director,3.0,4.0,5.32,1,0,37.0,0
+LD-11466,Organic Search,EdTech,51-200,Medium,Director,3.0,10.0,12.49,0,0,23.0,1
+LD-11467,Organic Search,Manufacturing,201-1000,Low,VP/C-Level,5.0,1.0,3.5,0,1,17.0,0
+LD-11468,Cold Email,Manufacturing,1000+,Medium,Director,5.0,2.0,13.93,0,1,6.0,1
+LD-11469,Inbound Demo,EdTech,11-50,Low,Manager,,8.0,,0,1,19.0,1
+LD-11470,Webinar,Healthcare,51-200,Low,Manager,6.0,8.0,7.64,0,4,37.0,0
+LD-11471,Inbound Demo,Manufacturing,51-200,Medium,Manager,3.0,0.0,5.85,0,0,36.0,0
+LD-11472,Inbound Demo,Healthcare,201-1000,Low,Manager,6.0,9.0,6.65,1,1,6.0,1
+LD-11473,LinkedIn Ads,SaaS,11-50,Low,IC,4.0,4.0,18.4,0,1,24.0,0
+LD-11474,LinkedIn Ads,Manufacturing,201-1000,Medium,Manager,1.0,5.0,5.76,0,1,30.0,0
+LD-11475,LinkedIn Ads,FinTech,201-1000,Medium,Manager,4.0,4.0,18.48,0,2,31.0,0
+LD-11476,Organic Search,Manufacturing,1000+,Low,IC,7.0,2.0,22.12,0,0,39.0,0
+LD-11477,Webinar,Healthcare,11-50,Low,IC,4.0,2.0,7.52,1,0,,1
+LD-11478,LinkedIn Ads,Manufacturing,51-200,Low,Director,7.0,7.0,2.85,0,1,21.0,1
+LD-11479,LinkedIn Ads,E-Commerce,201-1000,Low,Manager,6.0,2.0,,1,4,5.0,0
+LD-11480,Organic Search,Healthcare,1000+,High,Director,6.0,3.0,15.67,1,2,32.0,1
+LD-11481,Inbound Demo,FinTech,1000+,Enterprise,Manager,3.0,4.0,18.65,0,2,24.0,1
+LD-11482,LinkedIn Ads,Manufacturing,51-200,Medium,VP/C-Level,3.0,3.0,8.48,1,1,20.0,1
+LD-11483,Organic Search,SaaS,51-200,Medium,Director,7.0,8.0,10.87,1,0,37.0,1
+LD-11484,LinkedIn Ads,Healthcare,1-10,High,IC,2.0,4.0,6.59,1,0,38.0,0
+LD-11485,Inbound Demo,Healthcare,1000+,High,VP/C-Level,11.0,11.0,6.4,0,1,14.0,1
+LD-11486,Webinar,E-Commerce,11-50,Low,IC,2.0,3.0,10.52,0,0,36.0,0
+LD-11487,LinkedIn Ads,FinTech,51-200,Low,Manager,1.0,2.0,16.6,0,1,43.0,0
+LD-11488,Referral,E-Commerce,201-1000,Medium,Director,2.0,2.0,14.43,0,1,3.0,1
+LD-11489,LinkedIn Ads,Healthcare,11-50,Medium,Manager,3.0,6.0,9.14,0,0,34.0,0
+LD-11490,Inbound Demo,FinTech,11-50,Low,Manager,6.0,6.0,17.45,0,0,6.0,1
+LD-11491,Referral,FinTech,1-10,Medium,Manager,4.0,5.0,3.57,1,1,35.0,1
+LD-11492,LinkedIn Ads,EdTech,201-1000,Medium,IC,5.0,1.0,33.07,1,1,30.0,0
+LD-11493,Cold Email,FinTech,51-200,Medium,IC,2.0,6.0,3.87,0,0,37.0,0
+LD-11494,Organic Search,FinTech,1-10,Medium,IC,3.0,5.0,8.66,1,0,26.0,1
+LD-11495,LinkedIn Ads,E-Commerce,51-200,High,IC,6.0,6.0,10.42,0,1,12.0,0
+LD-11496,Referral,FinTech,11-50,Medium,Manager,7.0,6.0,10.67,0,2,31.0,1
+LD-11497,LinkedIn Ads,Healthcare,201-1000,Low,Manager,9.0,2.0,16.41,1,2,15.0,1
+LD-11498,Organic Search,FinTech,11-50,Low,Manager,3.0,7.0,4.92,0,2,2.0,1
+LD-11499,Cold Email,Healthcare,11-50,High,Director,4.0,6.0,11.12,0,1,6.0,1

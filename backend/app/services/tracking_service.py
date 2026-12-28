@@ -18,6 +18,7 @@ from backend.app.database.models import (
 from backend.app.database.schemas import (
     ClassificationTrainRequest,
     ClusteringTrainRequest,
+    LeadScoringTrainRequest,
     RegressionTrainRequest,
 )
 from backend.app.mlflow.experiment_tracker import get_tracking_uri_for_training
@@ -74,6 +75,8 @@ def _persist_run_results(
         for artifact_key, artifact_type in [
             ("saved_model_path", "model"),
             ("diagnostics_path", "evaluation"),
+            ("feature_plot_path", "plot"),
+            ("scored_csv_path", "scored_csv"),
         ]:
             path_str = res.get(artifact_key)
             if path_str and Path(path_str).exists():
@@ -251,6 +254,50 @@ def execute_clustering_training(
         )
         db.commit()
         raise HTTPException(status_code=500, detail=f"Clustering training failed: {exc}")
+
+
+def execute_lead_scoring_training(
+    db: Session, payload: LeadScoringTrainRequest, user_id: Optional[int] = None
+) -> Dict[str, Any]:
+    from ml_models.experiments.experiment_04_lead_scoring import run_lead_scoring_experiment
+
+    exp = get_or_create_experiment_record(
+        db, payload.experiment_id, payload.experiment_name, "classification", user_id
+    )
+    csv_path = _resolve_dataset_csv(db, payload.dataset_id)
+    tracking_uri = get_tracking_uri_for_training()
+
+    try:
+        results = run_lead_scoring_experiment(
+            tracking_uri=tracking_uri,
+            experiment_name=exp.name,
+            algorithms=payload.algorithms,
+            test_size=payload.test_size,
+            random_state=payload.random_state,
+            n_estimators=payload.n_estimators,
+            max_depth=payload.max_depth,
+            csv_path=csv_path,
+        )
+        saved_runs = _persist_run_results(db, exp.id, results, "lead_scoring", user_id)
+        exp.updated_at = datetime.now(timezone.utc)
+        db.commit()
+        best = max(saved_runs, key=lambda r: r["primary_metric_value"] or 0.0) if saved_runs else None
+        logger.info(f"CRM Lead Scoring training completed: {len(saved_runs)} runs logged.")
+        return {"experiment_id": exp.id, "experiment_name": exp.name, "runs": saved_runs, "best_run": best}
+    except Exception as exc:
+        logger.error(f"CRM Lead Scoring training failed: {exc}")
+        db.add(
+            ActivityLog(
+                user_id=user_id,
+                action="RUN_FAILED_LEAD_SCORING",
+                entity_type="experiment",
+                entity_id=str(exp.id),
+                details=f"Lead scoring training error: {exc}",
+                status="failed",
+            )
+        )
+        db.commit()
+        raise HTTPException(status_code=500, detail=f"Lead scoring training failed: {exc}")
 
 
 def list_runs(

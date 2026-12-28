@@ -36,6 +36,10 @@ export default function CreateExperiment() {
   const [nClusters, setNClusters] = useState(4)
   const [nSamples, setNSamples] = useState(500)
 
+  // Experiment 4: CRM Lead Scoring state
+  const [leadExpName, setLeadExpName] = useState('CRM_Lead_Scoring_Experiment')
+  const [leadEstimators, setLeadEstimators] = useState(120)
+
   const { addToast } = useToast()
   const navigate = useNavigate()
 
@@ -125,6 +129,25 @@ export default function CreateExperiment() {
     }
   }
 
+  const runLeadScoring = async () => {
+    setTrainingTask('lead_scoring')
+    try {
+      const res = await experimentService.trainLeadScoring({
+        experiment_name: leadExpName,
+        n_estimators: Number(leadEstimators),
+      })
+      setLastResult(res)
+      addToast(
+        `CRM Lead Scoring complete! Best ROC-AUC: ${Number(res.best_run?.primary_metric_value || 0).toFixed(4)}`,
+        'success'
+      )
+    } catch (err) {
+      addToast(err.message, 'error')
+    } finally {
+      setTrainingTask(null)
+    }
+  }
+
   return (
     <div className="space-y-6">
       <div>
@@ -170,7 +193,7 @@ export default function CreateExperiment() {
         </div>
       )}
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-4 gap-6">
         {/* Experiment 1: Classification */}
         <div className="card-surface p-5 flex flex-col justify-between gap-4">
           <div className="space-y-3">
@@ -350,6 +373,49 @@ export default function CreateExperiment() {
           >
             <Play className="w-3.5 h-3.5" />
             {trainingTask === 'clustering' ? 'Clustering...' : 'Execute Clustering'}
+          </button>
+        </div>
+
+        {/* Experiment 4: CRM Lead Scoring */}
+        <div className="card-surface p-5 flex flex-col justify-between gap-4">
+          <div className="space-y-3">
+            <div className="flex items-center gap-2.5">
+              <div className="p-2 rounded-lg bg-amber-500/10 text-amber-500">
+                <Sparkles className="w-5 h-5" />
+              </div>
+              <div>
+                <h2 className="text-sm font-bold">Exp 4: CRM Lead Scoring</h2>
+                <p className="text-xs text-slate-500">ROC-AUC (&ge;0.78), Scored CSV &amp; Plot</p>
+              </div>
+            </div>
+            <input
+              type="text"
+              value={leadExpName}
+              onChange={(e) => setLeadExpName(e.target.value)}
+              className="w-full px-3 py-2 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+            />
+            <div className="text-xs">
+              <label className="text-slate-400">n_estimators (Random Forest)</label>
+              <input
+                type="number"
+                min={20}
+                max={300}
+                value={leadEstimators}
+                onChange={(e) => setLeadEstimators(e.target.value)}
+                className="w-full mt-1 px-2.5 py-1.5 rounded border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900"
+              />
+            </div>
+            <p className="text-[11px] text-slate-400">
+              Trains Logistic Regression &amp; Random Forest on CRM leads CSV and exports scored_leads.csv &amp; feature_importance.png to Artifacts.
+            </p>
+          </div>
+          <button
+            onClick={runLeadScoring}
+            disabled={trainingTask !== null}
+            className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 disabled:opacity-50 text-white text-xs font-semibold"
+          >
+            <Play className="w-3.5 h-3.5" />
+            {trainingTask === 'lead_scoring' ? 'Scoring Leads...' : 'Execute Lead Scoring'}
           </button>
         </div>
       </div>

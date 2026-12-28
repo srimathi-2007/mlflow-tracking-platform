@@ -16,4 +16,6 @@ export const experimentService = {
     api.post('/ml/train/regression', payload).then((r) => r.data),
   trainClustering: (payload) =>
     api.post('/ml/train/clustering', payload).then((r) => r.data),
+  trainLeadScoring: (payload) =>
+    api.post('/ml/train/lead-scoring', payload).then((r) => r.data),
 }

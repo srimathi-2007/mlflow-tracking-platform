@@ -9,6 +9,7 @@ if str(ROOT_DIR) not in sys.path:
 from ml_models.experiments.experiment_01_classification import run_classification_experiment
 from ml_models.experiments.experiment_02_regression import run_regression_experiment
 from ml_models.experiments.experiment_03_clustering import run_clustering_experiment
+from ml_models.experiments.experiment_04_lead_scoring import run_lead_scoring_experiment
 
 LOCAL_MLFLOW_URI = f"sqlite:///{(ROOT_DIR / 'mlflow' / 'mlflow_backend.db').as_posix()}"
 
@@ -48,3 +49,15 @@ def test_clustering_pipeline_mlflow():
     assert results[0]["status"] == "FINISHED"
     assert results[0]["metrics"]["silhouette_score"] > 0.3
     assert Path(results[0]["saved_model_path"]).exists()
+
+
+def test_lead_scoring_pipeline_mlflow():
+    results = run_lead_scoring_experiment(
+        tracking_uri=LOCAL_MLFLOW_URI,
+        experiment_name="Testing_Lead_Scoring_Suite",
+    )
+    assert len(results) == 2
+    best_auc = max(r["metrics"]["roc_auc"] for r in results)
+    assert best_auc >= 0.78
+    assert (ROOT_DIR / "outputs" / "scored_leads.csv").exists()
+    assert (ROOT_DIR / "outputs" / "feature_importance.png").exists()

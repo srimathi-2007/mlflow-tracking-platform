@@ -1,30 +1,26 @@
-# MLflow Experiment Tracking Platform
+# MLflow Experiment Tracking Platform & CRM Lead Scoring
 
-A full-stack, industry-style MLOps platform for tracking, comparing, visualizing, and registering machine learning experiments using **MLflow**, **FastAPI**, **SQLAlchemy**, **Scikit-learn**, and **React + Tailwind CSS**.
+A full-stack MLOps platform for tracking, comparing, visualizing, and registering machine learning experiments using **MLflow**, **FastAPI**, **SQLAlchemy**, **Scikit-learn**, and **React + Tailwind CSS** — including an end-to-end **CRM Lead Scoring** pipeline (`ROC-AUC = 0.8537 >= 0.78`) with a Jupyter Notebook, feature-importance visualization, and scored leads export.
+
+- **Live Deployed Demo (HTTPS)**: https://mlflow-tracking-platform.onrender.com
+- **Demo Credentials**: `admin@mlflowplatform.ai` / `Admin@123`
 
 ---
 
-## Features
+## Key Features & Deliverables
 
-- **Authentication-First Flow**: JWT-secured login and registration redirecting straight to the Main Overview Dashboard (`admin@mlflowplatform.ai` / `Admin@123`).
-- **3 Real MLflow-Tracked Experiments**:
-  1. **Iris Classification** (`LogisticRegression`, `RandomForestClassifier`, `DecisionTreeClassifier`) — tracks Accuracy, Precision, Recall, and F1-score.
-  2. **California Housing Regression** (`LinearRegression`, `RandomForestRegressor`) — tracks MAE, MSE, RMSE, and R² Score.
-  3. **Synthetic K-Means Clustering** (`KMeans`) — tracks Silhouette Score, Inertia, Davies-Bouldin, and Calinski-Harabasz scores.
-- **Live MLflow Integration & Model Registry**: Logs parameters, metrics, tags, serialized `.joblib` models, evaluation JSON artifacts, and MLflow sklearn models; supports registering the best model and transitioning versions (`None`, `Staging`, `Production`, `Archived`).
-- **11+ Interactive SaaS Dashboards**:
-  - Main Overview & Activity Feed
-  - Experiment Tracking & Run Creation
-  - Run Details & Logs Viewer
-  - Side-by-Side Model Comparison & Parameter Diffs
-  - Model Registry & Version Lifecycle
-  - Analytics & Performance Leaderboard
-  - Dataset Management (CSV upload, missing-value analysis, preview)
-  - Artifact Management & File Downloads
-  - System Monitoring & Error Logs
-  - Experiment Reports (CSV & ReportLab PDF export)
-  - Settings & User Profile (Dark / Light themes)
-- **PostgreSQL-Ready SQLAlchemy Database**: 10 normalized tables (`users`, `experiments`, `experiment_runs`, `parameters`, `metrics`, `registered_models`, `model_versions`, `datasets`, `artifacts`, `activity_logs`) with SQLite default for local development.
+- **Authentication-First Flow**: JWT-secured login and registration redirecting to the Main Overview Dashboard.
+- **4 Real MLflow-Tracked Experiments**:
+  1. **CRM Lead Scoring** (`ml_models/experiments/experiment_04_lead_scoring.py`, `ml_models/datasets/crm_leads.csv`):
+     - Preprocesses 1,500 B2B CRM leads (missing-value imputation, one-hot categorical encoding, stratified 80/20 split, standardization).
+     - Trains `LogisticRegression` (**ROC-AUC = 0.8537**, Accuracy = 0.8067) and `RandomForestClassifier` (**ROC-AUC = 0.8214**).
+     - Exports ranked lead predictions to [`outputs/scored_leads.csv`](outputs/scored_leads.csv) (`Hot`/`Warm`/`Cold` tiers) and feature importances to [`outputs/feature_importance.png`](outputs/feature_importance.png).
+     - Full interactive walkthrough in [`notebooks/lead_scoring_pipeline.ipynb`](notebooks/lead_scoring_pipeline.ipynb).
+  2. **Iris Classification** (`LogisticRegression`, `RandomForestClassifier`, `DecisionTreeClassifier`) — Accuracy, Precision, Recall, F1-score.
+  3. **California Housing Regression** (`LinearRegression`, `RandomForestRegressor`) — MAE, MSE, RMSE, R² Score.
+  4. **Synthetic K-Means Clustering** (`KMeans`) — Silhouette Score, Inertia, Davies-Bouldin, Calinski-Harabasz.
+- **Live MLflow Integration & Model Registry**: Logs parameters, metrics, tags, serialized `.joblib` models, evaluation JSONs, feature-importance plots, and scored CSV artifacts; registers winning models and transitions stages (`Staging`, `Production`, `Archived`).
+- **11+ Interactive SaaS Dashboards**: Main Overview, Experiment Tracking, Run & Create, Run Details, Model Comparison (with parameter diffs), Model Registry, Analytics Leaderboard, CSV Dataset Upload & Missing-Value Analysis, Artifact Downloads, System Monitoring, CSV/PDF Report Exports, and Dark/Light Settings.
 
 ---
 
@@ -34,9 +30,9 @@ A full-stack, industry-style MLOps platform for tracking, comparing, visualizing
 |---|---|
 | **Frontend** | React 18, Vite, Tailwind CSS, React Router, Axios, Recharts, Lucide React |
 | **Backend** | Python 3.11+, FastAPI, Uvicorn, Pydantic, ReportLab |
-| **ML & Tracking** | MLflow Tracking Server & Model Registry, Scikit-learn, Pandas, NumPy, Joblib |
-| **Database** | SQLAlchemy ORM, SQLite (dev), PostgreSQL-ready (`psycopg2-binary`, Alembic) |
-| **DevOps & Tests** | Docker, Docker Compose, Pytest, REST API |
+| **ML & Tracking** | MLflow Tracking Server & Model Registry, Scikit-learn, Pandas, NumPy, Matplotlib, Joblib |
+| **Database** | SQLAlchemy ORM (10 relational tables), SQLite (dev), PostgreSQL-ready |
+| **Notebooks & Tests** | Jupyter Notebook (`.ipynb`), Pytest (`testing/` & `backend/tests/`), Docker, Render |
 
 ---
 
@@ -44,13 +40,25 @@ A full-stack, industry-style MLOps platform for tracking, comparing, visualizing
 
 ```text
 mlflow-tracking-platform/
-├── frontend/               # React + Vite + Tailwind CSS application
-├── backend/                # FastAPI REST API, services, MLflow wrappers, pytest suite
-├── ml_models/              # Preprocessing, evaluation, training, and 3 ML experiments
-├── mlflow/                 # MLflow config, artifacts store, standalone Docker Compose
-├── database/               # SQLite initialization script & SQL schema migrations
-├── documentation/          # Architecture, API reference, installation, and user guides
-├── docker-compose.yml      # Multi-container orchestration (Postgres, MLflow, Backend, Frontend)
+├── notebooks/
+│   └── lead_scoring_pipeline.ipynb        # Executed CRM Lead Scoring notebook (AUC >= 0.78)
+├── outputs/
+│   ├── feature_importance.png             # Top lead-scoring feature importance chart
+│   └── scored_leads.csv                   # Ranked CRM leads with probability & Hot/Warm/Cold tier
+├── frontend/                              # React + Vite + Tailwind CSS application
+├── backend/                               # FastAPI REST API, services, MLflow wrappers, tests
+├── ml_models/
+│   ├── datasets/                          # crm_leads.csv, iris_dataset.csv, housing_regression.csv, synthetic_clustering.csv
+│   ├── experiments/                       # Classification, Regression, Clustering & Lead Scoring pipelines
+│   ├── preprocessing/                     # Data cleaning, feature engineering, scaling
+│   └── evaluation/                        # Evaluation metrics & diagnostics
+├── testing/                               # Standalone ML pipeline & API integration test suite
+├── mlflow/                                # MLflow config, artifacts store, Docker Compose
+├── database/                              # SQLite init script & SQL schema migrations
+├── documentation/                         # Architecture, API reference, installation, user guide
+├── Dockerfile                             # Single-container production build (SPA + FastAPI + MLflow)
+├── render.yaml                            # Render Blueprint (Free Docker Web Service)
+├── docker-compose.yml
 ├── requirements.txt
 └── package.json
 ```
@@ -59,14 +67,19 @@ mlflow-tracking-platform/
 
 ## Quick Start (Local Development)
 
-### 1. Install Dependencies
+### 1. Install Dependencies & Initialize Database
 ```powershell
 pip install -r requirements.txt
 python database/init_db.py
 npm --prefix frontend install
 ```
 
-### 2. Run All 3 Services (3 Separate Terminals)
+### 2. Run the Lead Scoring Experiment (CLI / Notebook)
+```powershell
+python -m ml_models.experiments.experiment_04_lead_scoring
+```
+
+### 3. Run All 3 Services Locally (3 Terminals)
 
 **Terminal 1 — MLflow Tracking Server (`http://127.0.0.1:5000`)**
 ```powershell
@@ -83,24 +96,23 @@ python -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000
 npm --prefix frontend run dev
 ```
 
-### 3. Open the Platform
-- **Web App**: http://127.0.0.1:5173 (Default login: `admin@mlflowplatform.ai` / `Admin@123`)
-- **API Docs (Swagger)**: http://127.0.0.1:8000/docs
-- **MLflow UI**: http://127.0.0.1:5000
+---
+
+## Cloud Deployment (Render / Docker)
+
+- **Render Blueprint**: Connect this repository on Render (`render.yaml` + multi-stage `Dockerfile`) to deploy the React SPA, FastAPI backend, SQLite/PostgreSQL storage, and MLflow pipelines together over HTTPS (`https://mlflow-tracking-platform.onrender.com`).
+- **Docker Compose**:
+  ```powershell
+  docker compose up --build
+  ```
 
 ---
 
-## Running Tests & Docker
+## Running Tests
 
 ```powershell
-# Run backend integration tests
-python -m pytest backend/tests -v
-
-# Build production frontend bundle
+python -m pytest testing backend/tests -v
 npm --prefix frontend run build
-
-# Run full stack with Docker Compose
-docker compose up --build
 ```
 
 ---
